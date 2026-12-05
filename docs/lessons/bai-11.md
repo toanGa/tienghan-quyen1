@@ -78,6 +78,27 @@ vietnamese: "Thời tiết"
 
     Xem thêm: [-(으)ㄹ 거예요](../grammar/eul-geoyeyo.md)
 
+    ## 4. 부터~까지
+
+    Gắn 부터 vào mốc bắt đầu và 까지 vào mốc kết thúc, thường dùng với thời gian. 에서~까지 thường dùng cho điểm đi và điểm đến.
+
+    - 월요일부터 금요일까지 일해요. → Tôi làm việc từ thứ Hai đến thứ Sáu.
+    - 아홉 시부터 다섯 시까지 공부해요. → Tôi học từ 9 giờ đến 5 giờ.
+
+    Xem thêm: [부터~까지](../grammar/buteo-kkaji.md)
+
+    ## 5. Bất quy tắc ㅂ
+
+    Một số thân từ tận cùng ㅂ đổi ㅂ thành 우 trước đuôi bắt đầu bằng nguyên âm; với -아/어요 thường thành 워요. 돕다 và 곱다 có dạng 와요. Không phải mọi từ tận cùng ㅂ đều bất quy tắc.
+
+    - 춥다 → 추워요.
+    - 덥다 → 더워요.
+    - 어렵다 → 어려워요.
+    - 돕다 → 도와요.
+    - 입다 → 입어요 (chia đều).
+
+    Xem thêm: [Bất quy tắc ㅂ](../grammar/bieup-irregular.md)
+
 === "Mẫu câu"
 
     | Tiếng Hàn | Nghĩa |
@@ -123,3 +144,8 @@ vietnamese: "Thời tiết"
     3. 오늘은 더워요.
     4. 내일 추울 거예요.
     5. 한국은 베트남보다 추워요.
+
+    ## Ngữ pháp trọng tâm bổ sung / củng cố
+
+    - [부터~까지](../grammar/buteo-kkaji.md)
+    - [Bất quy tắc ㅂ](../grammar/bieup-irregular.md)
