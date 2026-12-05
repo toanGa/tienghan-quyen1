@@ -61,6 +61,7 @@ extra:
 extra_css:
   - stylesheets/korean-audio.css
   - stylesheets/listening-quiz.css
+  - stylesheets/readable-tables.css
 
 extra_javascript:
   - javascripts/korean-audio.js
