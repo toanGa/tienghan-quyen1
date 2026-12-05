@@ -114,6 +114,16 @@ description: "Gọi món, nói về đồ ăn, khẩu vị và dùng cấu trúc
 
     Xem thêm: [-(으)세요](../grammar/euseyo.md)
 
+    ## 3. -겠- chỉ ý định
+
+    Gắn -겠- vào thân động từ rồi thêm đuôi câu. Có thể biểu thị ý định của người nói hoặc hỏi ý muốn người nghe. Không phải mọi trường hợp -겠- đều chỉ ý định.
+
+    - 비빔밥을 먹겠습니다. → Tôi sẽ ăn cơm trộn.
+    - 뭘 드시겠어요? → Quý khách muốn dùng món gì?
+    - 잘 먹겠습니다. → Tôi xin phép dùng bữa.
+
+    Xem thêm: [-겠- chỉ ý định](../grammar/get-intention.md)
+
 === "Mẫu câu"
 
     ## Hỏi món ăn
@@ -238,3 +248,7 @@ description: "Gọi món, nói về đồ ăn, khẩu vị và dùng cấu trúc
     - [ ] Biết hỏi món ăn có ngon/cay không.
     - [ ] Biết dùng `-지 않다` để phủ định.
     - [ ] Biết dùng `-(으)세요` để mời hoặc yêu cầu lịch sự.
+
+    ## Ngữ pháp trọng tâm bổ sung / củng cố
+
+    - [-겠- chỉ ý định](../grammar/get-intention.md)
