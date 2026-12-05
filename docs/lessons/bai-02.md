@@ -197,11 +197,6 @@ vietnamese: "Trường học"
 
     ## 🎧 Trường học — 듣기
 
-    Nghe trước khi mở hỗ trợ, chọn câu trả lời rồi bấm **Kiểm tra đáp án**. Có thể điều chỉnh tốc độ hoặc nghe lại từng track.
-
-    !!! info "📚 Đối chiếu giáo trình"
-        CD1 Track 014–020, trang in 59–61; lời bài nghe trang 332–333; đáp án trang 347. Câu hỏi trắc nghiệm tự biên soạn dựa trên nội dung nghe; chuyển tranh, nối và điền khuyết thành lựa chọn. Chưa nghe trực tiếp kiểm chứng file MP3. Từ khóa và tóm tắt không phải transcript nguyên văn.
-
     ### 🎵 Track 014 — Nhận diện đồ vật
 
     Nghe và chọn thông tin phù hợp với từng câu hỏi.

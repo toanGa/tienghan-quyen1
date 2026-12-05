@@ -227,11 +227,6 @@ vietnamese: "Sở thích"
 
     ## 🎧 Sở thích — 듣기
 
-    Nghe trước khi mở hỗ trợ. Chọn đáp án rồi bấm **Kiểm tra đáp án**. Có thể giảm tốc độ hoặc nghe lại từng track.
-
-    !!! info "📚 Đối chiếu giáo trình"
-        CD2 Track 049–055, trang in 299–301; lời nghe trang 342–343. Câu hỏi tự biên soạn dựa trên thông tin trong phần lời nghe; chuyển tranh, nối và điền khuyết thành lựa chọn. Chưa nghe xác nhận trực tiếp từng file MP3. Từ khóa và tóm tắt không phải transcript nguyên văn.
-
     ### 🎵 Track 133 — Nhận diện sở thích
 
     Nghe và chọn thông tin phù hợp.

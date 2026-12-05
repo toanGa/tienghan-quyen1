@@ -204,11 +204,6 @@ vietnamese: "Giao thông"
 
     ## 🎧 Giao thông — 듣기
 
-    Nghe trước khi mở hỗ trợ. Chọn đáp án rồi bấm **Kiểm tra đáp án**. Có thể giảm tốc độ hoặc nghe lại từng track.
-
-    !!! info "📚 Đối chiếu giáo trình"
-        CD2 Track 059–066, trang in 319–321; lời nghe trang 343–345. Câu hỏi tự biên soạn dựa trên thông tin trong phần lời nghe; chuyển tranh, nối và điền khuyết thành lựa chọn. Chưa nghe xác nhận trực tiếp từng file MP3. Từ khóa và tóm tắt không phải transcript nguyên văn.
-
     ### 🎵 Track 143 — Nhận diện phương tiện
 
     Nghe và chọn thông tin phù hợp.

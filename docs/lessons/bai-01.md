@@ -255,11 +255,6 @@ description: "Giới thiệu bản thân, quốc tịch, nghề nghiệp và l�
 
     ## 🎧 Giới thiệu — 듣기
 
-    Nghe lần đầu không nhìn hỗ trợ, chọn câu trả lời, bấm **Kiểm tra đáp án** rồi mở từ khóa và phần tóm tắt để ôn lại. Mỗi track có trình phát riêng; không cần chọn file.
-
-    !!! info "📚 Đối chiếu giáo trình"
-        CD1 Track 05–10, trang in 39–41; lời bài nghe trang 332; đáp án trang 346. Các câu hỏi trên web được diễn đạt lại, chuyển tranh và điền khuyết sang trắc nghiệm; nội dung đáp án đối chiếu theo sách. Chưa nghe kiểm chứng trực tiếp từng file MP3. Phần hỗ trợ là từ khóa và tóm tắt nghĩa, không đăng nguyên văn toàn bộ lời thoại.
-
     ### 🎵 Track 005 — Nhận diện nghề nghiệp
 
     *Làm quen · tr. 39*

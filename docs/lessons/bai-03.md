@@ -206,11 +206,6 @@ vietnamese: "Sinh hoạt hằng ngày"
 
     ## 🎧 Sinh hoạt hằng ngày — 듣기
 
-    Nghe trước khi mở hỗ trợ, chọn câu trả lời rồi bấm **Kiểm tra đáp án**. Có thể điều chỉnh tốc độ hoặc nghe lại từng track.
-
-    !!! info "📚 Đối chiếu giáo trình"
-        CD1 Track 024–030, trang in 79–81; lời bài nghe trang 333–334; đáp án trang 348–349. Câu hỏi trắc nghiệm tự biên soạn dựa trên nội dung nghe; chuyển tranh, nối và điền khuyết thành lựa chọn. Chưa nghe trực tiếp kiểm chứng file MP3. Từ khóa và tóm tắt không phải transcript nguyên văn.
-
     ### 🎵 Track 024 — Nghe hành động
 
     Nghe và chọn thông tin phù hợp với từng câu hỏi.

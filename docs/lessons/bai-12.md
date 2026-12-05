@@ -179,11 +179,6 @@ vietnamese: "Điện thoại"
 
     ## 🎧 Điện thoại — 듣기
 
-    Nghe trước khi mở hỗ trợ. Chọn đáp án rồi bấm **Kiểm tra đáp án**. Có thể giảm tốc độ hoặc nghe lại từng track.
-
-    !!! info "📚 Đối chiếu giáo trình"
-        CD2 Track 029–036, trang in 259–261; lời nghe trang 340–341. Câu hỏi tự biên soạn dựa trên thông tin trong phần lời nghe; chuyển tranh, nối và điền khuyết thành lựa chọn. Chưa nghe xác nhận trực tiếp từng file MP3. Từ khóa và tóm tắt không phải transcript nguyên văn.
-
     ### 🎵 Track 113 — Nghe dự định theo thời điểm
 
     Nghe và chọn thông tin phù hợp.
