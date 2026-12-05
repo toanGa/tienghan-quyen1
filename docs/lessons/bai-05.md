@@ -53,6 +53,67 @@ description: "Nói về lịch trình hằng ngày, giờ giấc và các hoạt
     | 도서관 | thư viện |
     | 식당 | nhà hàng |
 
+    ## Thời gian và đơn vị
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 낮 | ban ngày |
+    | 새벽 | rạng sáng |
+    | 시 | giờ |
+    | 분 | phút |
+    | 초 | giây |
+
+
+    ## Hoạt động sinh hoạt
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 이를 닦다 | đánh răng |
+    | 세수하다 | rửa mặt |
+    | 읽다 | đọc |
+    | 다니다 | đi lại thường xuyên |
+    | 배우다 | học |
+    | 숙제하다 | làm bài tập |
+    | 청소하다 | dọn dẹp |
+    | 목욕하다 | tắm |
+    | 출근하다 | đi làm |
+    | 퇴근하다 | tan làm |
+    | 시작하다 | bắt đầu |
+    | 끝나다 | kết thúc |
+
+    ## Từ mới cuối bài (새 단어) — bổ sung
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 겨울 | mùa đông |
+    | 고향 | quê hương |
+    | 공항 | sân bay |
+    | 날 | ngày |
+    | 남자 | nam giới |
+    | 노래방 | quán karaoke |
+    | 받다 | nhận |
+    | 밥 | cơm |
+    | 부모님 | bố mẹ |
+    | 수업 | buổi học |
+    | 수영 | bơi lội |
+    | 시험을 보다 | dự thi |
+    | 여자 | phụ nữ |
+    | 영문과 | khoa tiếng Anh |
+    | 영어 | tiếng Anh |
+    | 운전하다 | lái xe |
+    | 인터넷 | internet |
+    | 일기 | nhật ký |
+    | 출근 | việc đi làm |
+    | 출발하다 | xuất phát |
+    | 후 | sau |
+    | 회의 | cuộc họp |
+    | PC방 | quán internet |
+
+    !!! tip "Thời gian và bữa ăn"
+        `아침`, `점심`, `저녁` cũng có thể chỉ bữa sáng, trưa, tối tùy ngữ cảnh.
+
+    *Đối chiếu giáo trình Tiếng Hàn Tổng Hợp Sơ cấp 1, trang sách 112; 130.*
+
 === "Ngữ pháp"
 
     ## 1. -아/어요
