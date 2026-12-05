@@ -35,6 +35,78 @@ vietnamese: "Sinh nhật"
     | 초대하다 | mời |
     | 준비하다 | chuẩn bị |
 
+    ## Sinh nhật và tuổi (bổ sung)
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 축하 노래 | bài hát chúc mừng |
+    | 잔치 | buổi tiệc |
+    | 카드 | thiệp |
+    | 초대 | lời mời |
+    | 나이 | tuổi |
+    | 살 | tuổi (đơn vị đếm thuần Hàn) |
+    | 생신 | sinh nhật (kính ngữ) |
+    | 연세 | tuổi (kính ngữ) |
+    | 세 | tuổi (đơn vị Hán Hàn) |
+
+    ## Quà tặng
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 지갑 | ví tiền |
+    | 화장품 | mỹ phẩm |
+    | 손수건 | khăn tay |
+    | 넥타이 | cà vạt |
+    | 귀걸이 | khuyên tai |
+    | 목걸이 | dây chuyền |
+    | 반지 | nhẫn |
+    | 꽃다발 | bó hoa |
+    | 선물을 주다 | tặng quà |
+    | 선물을 드리다 | kính tặng quà |
+    | 선물을 받다 | nhận quà |
+    | 선물을 고르다 | chọn quà |
+
+    ## Từ mới cuối bài (새 단어) — bổ sung
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 가볍다 | nhẹ |
+    | 금반지 | nhẫn vàng |
+    | 길다 | dài |
+    | 꼭 | nhất định |
+    | 끝나다 | kết thúc |
+    | 되다 | trở thành |
+    | 레스토랑 | nhà hàng |
+    | 먼저 | trước |
+    | 무겁다 | nặng |
+    | 번째 | thứ, lần (thứ tự) |
+    | 부르다 | gọi, hát |
+    | 불편하다 | bất tiện |
+    | 생활 | sinh hoạt |
+    | 스웨터 | áo len |
+    | 스파게티 | mì Ý |
+    | 시청 | tòa thị chính |
+    | 아빠 | bố |
+    | 엄마 | mẹ |
+    | 오래간만 | lâu ngày |
+    | 웃다 | cười |
+    | 이탈리아 | Ý |
+    | 장미 | hoa hồng |
+    | 짧다 | ngắn |
+    | 참 | thật là, rất |
+    | 첫 | đầu tiên |
+    | 피자 | pizza |
+    | 한식당 | nhà hàng món Hàn |
+    | 행복하다 | hạnh phúc |
+    | 향수 | nước hoa |
+    | 화장하다 | trang điểm |
+    | 환갑 | lễ mừng thọ 60 tuổi |
+
+    !!! tip "Nói tuổi"
+        Dùng số thuần Hàn với `살` (스무 살), số Hán Hàn với `세` (이십 세).
+
+    *Đối chiếu giáo trình Tiếng Hàn Tổng Hợp Sơ cấp 1, trang sách 272, 290.*
+
 === "Ngữ pháp"
 
     ## 1. -아/어서
