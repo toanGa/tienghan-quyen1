@@ -109,7 +109,7 @@ Phase 3: phát âm theo từng bài và luyện nghe; ưu tiên nguồn audio h�
 - [x] Trình phát HTML5, lựa chọn MP3 cá nhân, tốc độ và nghe lại, hỗ trợ đường dẫn audio cùng repo.
 - [x] Bổ sung phần phát âm và luyện nghe cho 15 bài (ví dụ và nhiệm vụ luyện tập tự biên soạn theo chủ đề, chưa xác nhận từng chủ điểm với trang sách).
 - [ ] Nghe xác nhận nội dung từng MP3 và mapping; đối chiếu chính xác chủ điểm phát âm từng bài.
-- [ ] Quyền phân phối audio; chưa đưa MP3 lên repo public.
+- [ ] Xác minh quyền phân phối audio (chủ repo đã đưa MP3 lên repo public).
 - [ ] Transcript, câu hỏi và đáp án đúng theo audio hoặc tự biên soạn cho audio mới.
 - [ ] Kiểm thử build, desktop/mobile và playback.
 
@@ -117,4 +117,11 @@ Phase 3: phát âm theo từng bài và luyện nghe; ưu tiên nguồn audio h�
 
 - [x] Chuẩn bị nguồn audio mặc định theo manifest và dự phòng file cá nhân.
 - [x] Script nhập ZIP 96 kbps, xác thực đủ 153 tên file, CRC và header MP3, tạo manifest.
-- [ ] Commit 153 file MP3 và manifest sau khi nhập bằng Git; kiểm thử playback sau deploy. Chủ repo yêu cầu triển khai, cho biết audio đã được chia sẻ công khai trên Google Drive; chưa xác minh quyền phân phối lại.
+- [x] Chủ repo đã commit 153 file MP3 và manifest; workflow deploy #69 thành công.
+- [ ] Kiểm thử playback sau deploy. Chủ repo yêu cầu triển khai, cho biết audio đã được chia sẻ công khai trên Google Drive; chưa xác minh quyền phân phối lại.
+
+### Phase 3 — Tinh gọn trình phát online
+
+- [x] Bỏ giao diện chọn file cá nhân và nút chọn nguồn audio; dùng MP3 trên website.
+- [x] Đồng bộ biểu tượng cho phần nghe/phát âm của 15 bài, nhập môn, trang luyện nghe và trang chủ.
+- [ ] Kiểm thử build và playback của thay đổi giao diện mới.

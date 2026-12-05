@@ -209,29 +209,29 @@ vietnamese: "Sở thích"
 
     B: 주말마다 수영해요.
 
-=== "Phát âm"
+=== "🗣️ Phát âm"
 
     ## Âm mũi — luyện tập bổ trợ
 
     Ôn biến đổi âm cuối trước ㄴ, ㅁ; nghe và bắt chước thay vì đọc rời từng chữ.
 
-    **Ví dụ tự biên soạn:** 읽는 [잉는]; 운동 [운동]; 국물 [궁물].
+    **📝 Ví dụ tự biên soạn:** 읽는 [잉는]; 운동 [운동]; 국물 [궁물].
 
     Nghe track phát âm của bài, sau đó đọc chậm từng âm tiết rồi đọc liền. So sánh cách đọc với mẫu audio. Chủ điểm bổ trợ này chưa được xác nhận khớp chính xác nội dung track.
 
-    <div class="korean-audio" data-start="140" data-end="142"><p>Track 140–142. Chọn MP3 cá nhân để nghe; không tải file lên máy chủ.</p></div>
+    <div class="korean-audio" data-start="140" data-end="142"><p>Track 140–142. Chọn track và bấm Play để nghe trực tiếp.</p></div>
 
-=== "Luyện nghe"
+=== "🎧 Luyện nghe"
 
-    ## Nghe theo chủ đề: Sở thích
+    ## 🎧 Nghe theo chủ đề: Sở thích
 
     Track in sách (đĩa 2): 049–055. Tên file MP3 dự kiến: 133–139.
 
-    <div class="korean-audio" data-start="133" data-end="139"><p>Track 133–139. Chọn MP3 cá nhân để nghe; không tải file lên máy chủ.</p></div>
+    <div class="korean-audio" data-start="133" data-end="139"><p>Track 133–139. Chọn track và bấm Play để nghe trực tiếp.</p></div>
 
-    **Thực hành:** nghe lần đầu để nhận diện bối cảnh, lần hai ghi từ khóa và thông tin chính, lần ba đối chiếu bài nghe trong giáo trình. Hãy ghi lại ba từ nghe được và một câu hoàn chỉnh nếu có thể.
+    **🎯 Thực hành:** nghe lần đầu để nhận diện bối cảnh, lần hai ghi từ khóa và thông tin chính, lần ba đối chiếu bài nghe trong giáo trình. Hãy ghi lại ba từ nghe được và một câu hoàn chỉnh nếu có thể.
 
-    [Hướng dẫn chọn MP3 và bảng mapping](../listening/index.md). Chưa có transcript và đáp án xác thực theo từng file.
+    [🎧 Hướng dẫn luyện nghe và bảng mapping](../listening/index.md). Chưa có transcript và đáp án xác thực theo từng file.
 
 === "Luyện tập"
 

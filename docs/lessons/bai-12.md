@@ -161,29 +161,29 @@ vietnamese: "Điện thoại"
 
     B: 그럼 다시 전화할게요.
 
-=== "Phát âm"
+=== "🗣️ Phát âm"
 
     ## Âm lướt — luyện tập bổ trợ
 
     Nhận diện các nguyên âm có âm lướt y hoặc w; luyện liền âm tiết.
 
-    **Ví dụ tự biên soạn:** 야 / 여 / 요 / 유; 와 / 워 / 위.
+    **📝 Ví dụ tự biên soạn:** 야 / 여 / 요 / 유; 와 / 워 / 위.
 
     Nghe track phát âm của bài, sau đó đọc chậm từng âm tiết rồi đọc liền. So sánh cách đọc với mẫu audio. Chủ điểm bổ trợ này chưa được xác nhận khớp chính xác nội dung track.
 
-    <div class="korean-audio" data-start="121" data-end="123"><p>Track 121–123. Chọn MP3 cá nhân để nghe; không tải file lên máy chủ.</p></div>
+    <div class="korean-audio" data-start="121" data-end="123"><p>Track 121–123. Chọn track và bấm Play để nghe trực tiếp.</p></div>
 
-=== "Luyện nghe"
+=== "🎧 Luyện nghe"
 
-    ## Nghe theo chủ đề: Điện thoại
+    ## 🎧 Nghe theo chủ đề: Điện thoại
 
     Track in sách (đĩa 2): 029–036. Tên file MP3 dự kiến: 113–120.
 
-    <div class="korean-audio" data-start="113" data-end="120"><p>Track 113–120. Chọn MP3 cá nhân để nghe; không tải file lên máy chủ.</p></div>
+    <div class="korean-audio" data-start="113" data-end="120"><p>Track 113–120. Chọn track và bấm Play để nghe trực tiếp.</p></div>
 
-    **Thực hành:** nghe lần đầu để nhận diện bối cảnh, lần hai ghi từ khóa và thông tin chính, lần ba đối chiếu bài nghe trong giáo trình. Hãy ghi lại ba từ nghe được và một câu hoàn chỉnh nếu có thể.
+    **🎯 Thực hành:** nghe lần đầu để nhận diện bối cảnh, lần hai ghi từ khóa và thông tin chính, lần ba đối chiếu bài nghe trong giáo trình. Hãy ghi lại ba từ nghe được và một câu hoàn chỉnh nếu có thể.
 
-    [Hướng dẫn chọn MP3 và bảng mapping](../listening/index.md). Chưa có transcript và đáp án xác thực theo từng file.
+    [🎧 Hướng dẫn luyện nghe và bảng mapping](../listening/index.md). Chưa có transcript và đáp án xác thực theo từng file.
 
 === "Luyện tập"
 

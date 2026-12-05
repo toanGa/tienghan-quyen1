@@ -244,29 +244,29 @@ description: "Nói về hoạt động cuối tuần, kể việc đã làm và 
     A: 그럼 같이 영화 봅시다.  
     B: 좋아요. 같이 봅시다.
 
-=== "Phát âm"
+=== "🗣️ Phát âm"
 
     ## Âm bật hơi — luyện tập bổ trợ
 
     Luyện đọc âm bật hơi và nhận ra sự biến đổi khi có ㅎ.
 
-    **Ví dụ tự biên soạn:** 축하 [추카]; 많다 [만타]; 입학 [이팍].
+    **📝 Ví dụ tự biên soạn:** 축하 [추카]; 많다 [만타]; 입학 [이팍].
 
     Nghe track phát âm của bài, sau đó đọc chậm từng âm tiết rồi đọc liền. So sánh cách đọc với mẫu audio. Chủ điểm bổ trợ này chưa được xác nhận khớp chính xác nội dung track.
 
-    <div class="korean-audio" data-start="63" data-end="65"><p>Track 063–065. Chọn MP3 cá nhân để nghe; không tải file lên máy chủ.</p></div>
+    <div class="korean-audio" data-start="63" data-end="65"><p>Track 063–065. Chọn track và bấm Play để nghe trực tiếp.</p></div>
 
-=== "Luyện nghe"
+=== "🎧 Luyện nghe"
 
-    ## Nghe theo chủ đề: Cuối tuần
+    ## 🎧 Nghe theo chủ đề: Cuối tuần
 
     Track in sách (đĩa 1): 056–062. Tên file MP3 dự kiến: 056–062.
 
-    <div class="korean-audio" data-start="56" data-end="62"><p>Track 056–062. Chọn MP3 cá nhân để nghe; không tải file lên máy chủ.</p></div>
+    <div class="korean-audio" data-start="56" data-end="62"><p>Track 056–062. Chọn track và bấm Play để nghe trực tiếp.</p></div>
 
-    **Thực hành:** nghe lần đầu để nhận diện bối cảnh, lần hai ghi từ khóa và thông tin chính, lần ba đối chiếu bài nghe trong giáo trình. Hãy ghi lại ba từ nghe được và một câu hoàn chỉnh nếu có thể.
+    **🎯 Thực hành:** nghe lần đầu để nhận diện bối cảnh, lần hai ghi từ khóa và thông tin chính, lần ba đối chiếu bài nghe trong giáo trình. Hãy ghi lại ba từ nghe được và một câu hoàn chỉnh nếu có thể.
 
-    [Hướng dẫn chọn MP3 và bảng mapping](../listening/index.md). Chưa có transcript và đáp án xác thực theo từng file.
+    [🎧 Hướng dẫn luyện nghe và bảng mapping](../listening/index.md). Chưa có transcript và đáp án xác thực theo từng file.
 
 === "Luyện tập"
 

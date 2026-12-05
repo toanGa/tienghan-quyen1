@@ -1,22 +1,22 @@
 # Luyện nghe và phát âm
 
-Bộ audio tham chiếu: giáo trình Tiếng Hàn Tổng Hợp Sơ cấp 1. Có 153 track đánh số liên tục trong bộ MP3 cá nhân; sách đánh số lại ở đĩa 2. Bảng dưới là mapping theo số thứ tự đã đối chiếu trước đó, **chưa nghe xác nhận nội dung từng track**.
+Bộ audio tham chiếu: giáo trình Tiếng Hàn Tổng Hợp Sơ cấp 1. Có 153 track đánh số liên tục trong bộ MP3 trên website; sách đánh số lại ở đĩa 2. Bảng dưới là mapping theo số thứ tự đã đối chiếu trước đó, **chưa nghe xác nhận nội dung từng track**.
 
-## Cách sử dụng
+## 🚀 Cách sử dụng
 
-1. Chọn track cần nghe và tốc độ, sau đó bấm Play. Khi bộ MP3 đã được triển khai, trình phát tự sử dụng audio trên website.
-2. Nếu chưa có audio trên website, mở mục **Dùng file MP3 cá nhân (tùy chọn)** và chọn các file đã giải nén (có thể chọn cả 153 file).
-3. File cá nhân chỉ được đọc trong trình duyệt, không gửi lên máy chủ. Khi chuyển trang có thể cần chọn lại.
+1. Chọn track cần nghe và tốc độ phù hợp.
+2. Bấm **Play** trên trình phát để nghe trực tiếp.
+3. Bấm **🔁 Nghe lại** để phát từ đầu.
 4. Mở bài tương ứng và đối chiếu bài tập trong giáo trình.
 
-!!! note "Nguồn audio"
-    Audio giáo trình, bản MP3 96 kbps. Trình phát kiểm tra danh sách file đã triển khai; nếu chưa có, vẫn hỗ trợ file cá nhân. Quyền phân phối lại chưa được xác minh độc lập.
+!!! note "🎵 Nguồn audio"
+    Audio giáo trình, bản MP3 96 kbps gồm 153 track lưu cùng website. Quyền phân phối lại chưa được xác minh độc lập.
 
-## Nghe theo track
+## 🎧 Nghe theo track { #nghe-theo-track }
 
 <div class="korean-audio" data-start="1" data-end="153"><p>Track 001–153. Chọn track và bấm Play.</p></div>
 
-## Bảng mapping
+## 🗂️ Bảng mapping { #bang-mapping }
 
 | Bài | Đĩa | Track nghe in sách | MP3 nghe | Track phát âm in sách | MP3 phát âm |
 |---|---:|---|---|---|---|
@@ -37,7 +37,7 @@ Bộ audio tham chiếu: giáo trình Tiếng Hàn Tổng Hợp Sơ cấp 1. Có
 | [Bài 14 – Sở thích](../lessons/bai-14.md) | 2 | 049–055 | 133–139 | 056–058 | 140–142 |
 | [Bài 15 – Giao thông](../lessons/bai-15.md) | 2 | 059–066 | 143–150 | 067–069 | 151–153 |
 
-## Cách luyện nghe
+## 💡 Cách luyện nghe { #cach-luyen-nghe }
 
 - Lần 1: nghe để xác định tình huống và chủ đề.
 - Lần 2: ghi lại từ khóa, số liệu, tên riêng hoặc thông tin chính.
