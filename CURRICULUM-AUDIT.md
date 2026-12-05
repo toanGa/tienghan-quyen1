@@ -149,3 +149,12 @@ Phase 3: phát âm theo từng bài và luyện nghe; ưu tiên nguồn audio h�
 - [x] Rà soát phát âm: bật hơi khi gặp ㅎ, âm bật hơi/căng, căng hóa sau âm cuối tắc, ba cách đọc ㄹ, mũi hóa nhóm [ㄷ].
 - [x] Tái sử dụng player và quiz hiện tại, không đổi MP3. PR #12 deploy workflow #72 thành công.
 - [ ] Nghe kiểm chứng từng file, kiểm thử browser/build branch này. Nội dung hỗ trợ không phải transcript đầy đủ.
+
+### Phase 3 — Luyện nghe Bài 11–15
+
+- [x] Đối chiếu trang in 239–241, 248; 259–261, 268; 279–281, 288; 299–301, 308; 319–321, 328; lời nghe trang 339–345. CD2 offset +84.
+- [x] Bài 11: 6 track/21 câu; Bài 12: 8 track/27 câu; Bài 13: 6 track/24 câu; Bài 14: 7 track/26 câu; Bài 15: 8 track/32 câu. Tổng 35 track, 130 câu mới; lũy kế 104 track/390 câu.
+- [x] Rà soát phát âm: căng hóa sau -(으)ㄹ, đồng hóa ㄴ/ㄹ, vòm hóa, mũi hóa, bật hơi khi 받침 ㅎ gặp phụ âm.
+- [x] Bao phủ đủ 15 bài: 104 track nghe có quiz, 45 track phát âm, 4 track nhập môn (153 file). PR #13 deploy #73 thành công.
+- [ ] Kiểm thử playback thực tế và build của PR mới; nghe kiểm chứng nội dung từng MP3, rà lại đáp án với audio. Không đăng transcript/bản dịch đầy đủ. Chưa xác minh quyền phân phối lại.
+- [ ] Phase 4: nói, đọc, viết, văn hóa; tiếp tục sau khi kiểm tra phần nghe.

@@ -164,27 +164,298 @@ vietnamese: "Sinh nhật"
 
 === "🗣️ Phát âm"
 
-    ## Vòm hóa — luyện tập bổ trợ
+    ## 🔊 Vòm hóa ㄷ, ㅌ trước 이 (구개음화)
 
-    ㄷ, ㅌ cuối thân từ khi gặp một số hậu tố bắt đầu bằng 이 có thể chuyển thành ㅈ, ㅊ.
+    Khi 받침 ㄷ hoặc ㅌ kết hợp với hậu tố bắt đầu bằng 이, chúng thường được phát âm thành ㅈ hoặc ㅊ tương ứng. Chú ý phân biệt với nối âm thông thường.
 
-    **📝 Ví dụ tự biên soạn:** 굳이 [구지]; 같이 [가치]; 밭이 [바치].
+    **📝 Ví dụ luyện thêm:** 굳이 [구지]; 해돋이 [해도지]; 같이 [가치].
 
-    Nghe track phát âm của bài, sau đó đọc chậm từng âm tiết rồi đọc liền. So sánh cách đọc với mẫu audio. Chủ điểm bổ trợ này chưa được xác nhận khớp chính xác nội dung track.
+    **🎯 Cách luyện:** Track 130 nghe và nhận diện biến âm; 131 nghe rồi đọc theo; 132 luyện đọc đoạn văn.
 
-    <div class="korean-audio" data-start="130" data-end="132"><p>Track 130–132. Chọn track và bấm Play để nghe trực tiếp.</p></div>
+    <div class="korean-audio" data-start="130" data-end="132"><p>Track 130–132. Bấm Play để nghe.</p></div>
+
+    *Chủ điểm và số track đối chiếu giáo trình, trang in 288; ví dụ luyện thêm.*
 
 === "🎧 Luyện nghe"
 
-    ## 🎧 Nghe theo chủ đề: Sinh nhật
+    ## 🎧 Sinh nhật — 듣기
 
-    Track in sách (đĩa 2): 040–045. Tên file MP3 dự kiến: 124–129.
+    Nghe trước khi mở hỗ trợ. Chọn đáp án rồi bấm **Kiểm tra đáp án**. Có thể giảm tốc độ hoặc nghe lại từng track.
 
-    <div class="korean-audio" data-start="124" data-end="129"><p>Track 124–129. Chọn track và bấm Play để nghe trực tiếp.</p></div>
+    !!! info "📚 Đối chiếu giáo trình"
+        CD2 Track 040–045, trang in 279–281; lời nghe trang 341–342. Câu hỏi tự biên soạn dựa trên thông tin trong phần lời nghe; chuyển tranh, nối và điền khuyết thành lựa chọn. Chưa nghe xác nhận trực tiếp từng file MP3. Từ khóa và tóm tắt không phải transcript nguyên văn.
 
-    **🎯 Thực hành:** nghe lần đầu để nhận diện bối cảnh, lần hai ghi từ khóa và thông tin chính, lần ba đối chiếu bài nghe trong giáo trình. Hãy ghi lại ba từ nghe được và một câu hoàn chỉnh nếu có thể.
+    ### 🎵 Track 124 — Chọn quà theo người nhận
 
-    [🎧 Hướng dẫn luyện nghe và bảng mapping](../listening/index.md). Chưa có transcript và đáp án xác thực theo từng file.
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="124" data-end="124"><p>Track 124. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="124">
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Quà gợi ý cho mẹ là gì?</legend>
+        <label><input type="radio" name="l13-124-1" value="0"> Sách</label>
+        <label><input type="radio" name="l13-124-1" value="1"> Mỹ phẩm</label>
+        <label><input type="radio" name="l13-124-1" value="2"> Ví</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Mỹ phẩm.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Quà gợi ý cho bạn là gì?</legend>
+        <label><input type="radio" name="l13-124-2" value="0"> Quần áo</label>
+        <label><input type="radio" name="l13-124-2" value="1"> Mỹ phẩm</label>
+        <label><input type="radio" name="l13-124-2" value="2"> Ví</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Ví.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Quà gợi ý cho em là gì?</legend>
+        <label><input type="radio" name="l13-124-3" value="0"> Khuyên tai</label>
+        <label><input type="radio" name="l13-124-3" value="1"> Sách</label>
+        <label><input type="radio" name="l13-124-3" value="2"> Ví</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Khuyên tai.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Quà gợi ý cho ông là gì?</legend>
+        <label><input type="radio" name="l13-124-4" value="0"> Mỹ phẩm</label>
+        <label><input type="radio" name="l13-124-4" value="1"> Quần áo</label>
+        <label><input type="radio" name="l13-124-4" value="2"> Sách</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Quần áo.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Quà gợi ý cho giáo viên là gì?</legend>
+        <label><input type="radio" name="l13-124-5" value="0"> Ví</label>
+        <label><input type="radio" name="l13-124-5" value="1"> Khuyên tai</label>
+        <label><input type="radio" name="l13-124-5" value="2"> Sách</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Sách.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        화장품 · 지갑 · 귀걸이 · 옷 · 책
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        Quà gợi ý cho mẹ là gì: Mỹ phẩm. Quà gợi ý cho bạn là gì: Ví. Quà gợi ý cho em là gì: Khuyên tai. Quà gợi ý cho ông là gì: Quần áo. Quà gợi ý cho giáo viên là gì: Sách.
+
+    ### 🎵 Track 125 — Lý do không mua
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="125" data-end="125"><p>Track 125. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="125">
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Vì sao không mua váy?</legend>
+        <label><input type="radio" name="l13-125-6" value="0"> Quá dài</label>
+        <label><input type="radio" name="l13-125-6" value="1"> Quá ngắn</label>
+        <label><input type="radio" name="l13-125-6" value="2"> Quá rẻ</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Quá ngắn.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Vì sao không mua túi?</legend>
+        <label><input type="radio" name="l13-125-7" value="0"> Quá nhẹ</label>
+        <label><input type="radio" name="l13-125-7" value="1"> Quá dài</label>
+        <label><input type="radio" name="l13-125-7" value="2"> Quá nặng</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Quá nặng.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Vì sao không mua nhẫn?</legend>
+        <label><input type="radio" name="l13-125-8" value="0"> Quá đắt</label>
+        <label><input type="radio" name="l13-125-8" value="1"> Quá lớn</label>
+        <label><input type="radio" name="l13-125-8" value="2"> Không đẹp</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Quá đắt.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        짧다 · 무겁다 · 비싸다
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        Vì sao không mua váy: Quá ngắn. Vì sao không mua túi: Quá nặng. Vì sao không mua nhẫn: Quá đắt.
+
+    ### 🎵 Track 126 — Lời đề nghị và cuộc hẹn
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="126" data-end="126"><p>Track 126. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="126">
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Hai người đồng ý làm gì ngày mai?</legend>
+        <label><input type="radio" name="l13-126-9" value="0"> Leo núi</label>
+        <label><input type="radio" name="l13-126-9" value="1"> Đi học</label>
+        <label><input type="radio" name="l13-126-9" value="2"> Xem phim</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Xem phim.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Ai đã mua bánh kem?</legend>
+        <label><input type="radio" name="l13-126-10" value="0"> 바트</label>
+        <label><input type="radio" name="l13-126-10" value="1"> 유진</label>
+        <label><input type="radio" name="l13-126-10" value="2"> 준영</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: 바트.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Họ hẹn gặp mấy giờ?</legend>
+        <label><input type="radio" name="l13-126-11" value="0"> 2 giờ</label>
+        <label><input type="radio" name="l13-126-11" value="1"> 4 giờ</label>
+        <label><input type="radio" name="l13-126-11" value="2"> 6 giờ</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: 4 giờ.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Cuối cùng họ đề nghị ăn gì?</legend>
+        <label><input type="radio" name="l13-126-12" value="0"> Bánh mì</label>
+        <label><input type="radio" name="l13-126-12" value="1"> Bánh kem</label>
+        <label><input type="radio" name="l13-126-12" value="2"> Cơm</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Cơm.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        영화 · 케이크 · 네 시 · 밥
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        Hai người đồng ý làm gì ngày mai: Xem phim. Ai đã mua bánh kem: 바트. Họ hẹn gặp mấy giờ: 4 giờ. Cuối cùng họ đề nghị ăn gì: Cơm.
+
+    ### 🎵 Track 127 — Mua quà cho bố
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="127" data-end="127"><p>Track 127. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="127">
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Uống cà phê xong họ sẽ đi đâu?</legend>
+        <label><input type="radio" name="l13-127-13" value="0"> Ngân hàng</label>
+        <label><input type="radio" name="l13-127-13" value="1"> Trung tâm bách hóa</label>
+        <label><input type="radio" name="l13-127-13" value="2"> Công viên</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Trung tâm bách hóa.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Vì sao không chọn khăn quàng?</legend>
+        <label><input type="radio" name="l13-127-14" value="0"> Khăn quá dài</label>
+        <label><input type="radio" name="l13-127-14" value="1"> Khăn quá đắt</label>
+        <label><input type="radio" name="l13-127-14" value="2"> Bố đã có nhiều</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Bố đã có nhiều.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Sinh nhật bố vào lúc nào?</legend>
+        <label><input type="radio" name="l13-127-15" value="0"> Thứ hai tuần tới</label>
+        <label><input type="radio" name="l13-127-15" value="1"> Chủ nhật tuần này</label>
+        <label><input type="radio" name="l13-127-15" value="2"> Thứ ba tuần tới</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Thứ hai tuần tới.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Món quà cuối cùng được gợi ý?</legend>
+        <label><input type="radio" name="l13-127-16" value="0"> Áo khoác</label>
+        <label><input type="radio" name="l13-127-16" value="1"> Giày thể thao</label>
+        <label><input type="radio" name="l13-127-16" value="2"> Ví</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Giày thể thao.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        백화점 · 생신 · 목도리 · 운동화
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        Uống cà phê xong họ sẽ đi đâu: Trung tâm bách hóa. Vì sao không chọn khăn quàng: Bố đã có nhiều. Sinh nhật bố vào lúc nào: Thứ hai tuần tới. Món quà cuối cùng được gợi ý: Giày thể thao.
+
+    ### 🎵 Track 128 — Chọn quà cho người thân
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="128" data-end="128"><p>Track 128. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="128">
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Đoạn 1: Bố mới bắt đầu làm gì?</legend>
+        <label><input type="radio" name="l13-128-17" value="0"> Tập thể dục</label>
+        <label><input type="radio" name="l13-128-17" value="1"> Học ngoại ngữ</label>
+        <label><input type="radio" name="l13-128-17" value="2"> Nấu ăn</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Tập thể dục.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Đoạn 2: Người cần mua quà cho ai?</legend>
+        <label><input type="radio" name="l13-128-18" value="0"> Anh trai</label>
+        <label><input type="radio" name="l13-128-18" value="1"> Em gái</label>
+        <label><input type="radio" name="l13-128-18" value="2"> Mẹ</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Em gái.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Vì sao không chọn mỹ phẩm?</legend>
+        <label><input type="radio" name="l13-128-19" value="0"> Em đã có nhiều</label>
+        <label><input type="radio" name="l13-128-19" value="1"> Mỹ phẩm quá nặng</label>
+        <label><input type="radio" name="l13-128-19" value="2"> Em còn là học sinh, chưa trang điểm</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Em còn là học sinh, chưa trang điểm.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Quà phù hợp với sở thích em gái là gì?</legend>
+        <label><input type="radio" name="l13-128-20" value="0"> Sách nấu ăn</label>
+        <label><input type="radio" name="l13-128-20" value="1"> Giày thể thao</label>
+        <label><input type="radio" name="l13-128-20" value="2"> Khăn quàng</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Sách nấu ăn.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        운동화 · 여동생 · 화장품 · 요리책
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        Đoạn 1: Bố mới bắt đầu làm gì: Tập thể dục. Đoạn 2: Người cần mua quà cho ai: Em gái. Vì sao không chọn mỹ phẩm: Em còn là học sinh, chưa trang điểm. Quà phù hợp với sở thích em gái là gì: Sách nấu ăn.
+
+    ### 🎵 Track 129 — Chọn quà cho bạn gái
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="129" data-end="129"><p>Track 129. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="129">
+      <fieldset class="kl-question" data-answer="2">
+        <legend>민준 mua quà cho ai?</legend>
+        <label><input type="radio" name="l13-129-21" value="0"> Mẹ</label>
+        <label><input type="radio" name="l13-129-21" value="1"> Em gái</label>
+        <label><input type="radio" name="l13-129-21" value="2"> Bạn gái</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Bạn gái.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Vì sao không mua dây chuyền?</legend>
+        <label><input type="radio" name="l13-129-22" value="0"> Quá đắt</label>
+        <label><input type="radio" name="l13-129-22" value="1"> Quá ngắn</label>
+        <label><input type="radio" name="l13-129-22" value="2"> Không đẹp</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Quá đắt.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Vì sao không mua túi?</legend>
+        <label><input type="radio" name="l13-129-23" value="0"> Quá nhỏ</label>
+        <label><input type="radio" name="l13-129-23" value="1"> Quá nặng</label>
+        <label><input type="radio" name="l13-129-23" value="2"> Quá rẻ</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Quá nặng.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Cuối cùng mua gì?</legend>
+        <label><input type="radio" name="l13-129-24" value="0"> Dây chuyền</label>
+        <label><input type="radio" name="l13-129-24" value="1"> Túi</label>
+        <label><input type="radio" name="l13-129-24" value="2"> Đồng hồ</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Đồng hồ.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        목걸이 · 가방 · 시계
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        민준 mua quà cho ai: Bạn gái. Vì sao không mua dây chuyền: Quá đắt. Vì sao không mua túi: Quá nặng. Cuối cùng mua gì: Đồng hồ.
+
+    [🗂️ Xem bảng mapping audio](../listening/index.md).
 
 === "Luyện tập"
 

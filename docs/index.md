@@ -186,7 +186,7 @@ Chọn nhóm cần ôn hoặc sử dụng ô tìm kiếm ở đầu website đ�
 
 [🎧 Luyện nghe và phát âm – 153 track](listening/index.md){ .md-button .md-button--primary }
 
-Nghe trực tiếp 153 track, chọn tốc độ và luyện đọc theo mẫu ngay trên website.
+Nghe trực tiếp 153 track, chọn tốc độ và luyện đọc theo mẫu. Cả 15 bài có 104 bài nghe tương tác với 390 câu hỏi chấm điểm.
 
 ??? note "Các nội dung dự kiến bổ sung"
     - Kiểm chứng mapping bằng cách nghe từng track; bổ sung bài nghe hiểu và đáp án.

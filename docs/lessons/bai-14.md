@@ -211,27 +211,329 @@ vietnamese: "Sở thích"
 
 === "🗣️ Phát âm"
 
-    ## Âm mũi — luyện tập bổ trợ
+    ## 🔊 Mũi hóa ㄱ, ㄷ, ㅂ (비음화)
 
-    Ôn biến đổi âm cuối trước ㄴ, ㅁ; nghe và bắt chước thay vì đọc rời từng chữ.
+    Khi âm cuối thuộc nhóm [ㄱ], [ㄷ], [ㅂ] gặp ㄴ hoặc ㅁ, chúng lần lượt chuyển thành [ㅇ], [ㄴ], [ㅁ]. Đây là quy tắc tổng hợp các biến âm đã gặp ở những bài trước.
 
-    **📝 Ví dụ tự biên soạn:** 읽는 [잉는]; 운동 [운동]; 국물 [궁물].
+    **📝 Ví dụ luyện thêm:** 먹는 [멍는]; 받는 [반는]; 입는 [임는].
 
-    Nghe track phát âm của bài, sau đó đọc chậm từng âm tiết rồi đọc liền. So sánh cách đọc với mẫu audio. Chủ điểm bổ trợ này chưa được xác nhận khớp chính xác nội dung track.
+    **🎯 Cách luyện:** Track 140 nghe và nhận diện biến âm; 141 nghe rồi đọc theo; 142 luyện đọc đoạn văn.
 
-    <div class="korean-audio" data-start="140" data-end="142"><p>Track 140–142. Chọn track và bấm Play để nghe trực tiếp.</p></div>
+    <div class="korean-audio" data-start="140" data-end="142"><p>Track 140–142. Bấm Play để nghe.</p></div>
+
+    *Chủ điểm và số track đối chiếu giáo trình, trang in 308; ví dụ luyện thêm.*
 
 === "🎧 Luyện nghe"
 
-    ## 🎧 Nghe theo chủ đề: Sở thích
+    ## 🎧 Sở thích — 듣기
 
-    Track in sách (đĩa 2): 049–055. Tên file MP3 dự kiến: 133–139.
+    Nghe trước khi mở hỗ trợ. Chọn đáp án rồi bấm **Kiểm tra đáp án**. Có thể giảm tốc độ hoặc nghe lại từng track.
 
-    <div class="korean-audio" data-start="133" data-end="139"><p>Track 133–139. Chọn track và bấm Play để nghe trực tiếp.</p></div>
+    !!! info "📚 Đối chiếu giáo trình"
+        CD2 Track 049–055, trang in 299–301; lời nghe trang 342–343. Câu hỏi tự biên soạn dựa trên thông tin trong phần lời nghe; chuyển tranh, nối và điền khuyết thành lựa chọn. Chưa nghe xác nhận trực tiếp từng file MP3. Từ khóa và tóm tắt không phải transcript nguyên văn.
 
-    **🎯 Thực hành:** nghe lần đầu để nhận diện bối cảnh, lần hai ghi từ khóa và thông tin chính, lần ba đối chiếu bài nghe trong giáo trình. Hãy ghi lại ba từ nghe được và một câu hoàn chỉnh nếu có thể.
+    ### 🎵 Track 133 — Nhận diện sở thích
 
-    [🎧 Hướng dẫn luyện nghe và bảng mapping](../listening/index.md). Chưa có transcript và đáp án xác thực theo từng file.
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="133" data-end="133"><p>Track 133. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="133">
+      <fieldset class="kl-question" data-answer="1">
+        <legend>유나 thích làm gì?</legend>
+        <label><input type="radio" name="l14-133-1" value="0"> Bơi</label>
+        <label><input type="radio" name="l14-133-1" value="1"> Nấu ăn</label>
+        <label><input type="radio" name="l14-133-1" value="2"> Chụp ảnh</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Nấu ăn.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>지훈 thích làm gì?</legend>
+        <label><input type="radio" name="l14-133-2" value="0"> Đọc sách</label>
+        <label><input type="radio" name="l14-133-2" value="1"> Leo núi</label>
+        <label><input type="radio" name="l14-133-2" value="2"> Câu cá</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Câu cá.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>지원 thích làm gì?</legend>
+        <label><input type="radio" name="l14-133-3" value="0"> Vẽ tranh</label>
+        <label><input type="radio" name="l14-133-3" value="1"> Hát</label>
+        <label><input type="radio" name="l14-133-3" value="2"> Chơi bóng</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Vẽ tranh.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>민재 thường đi đâu vì thích hát?</legend>
+        <label><input type="radio" name="l14-133-4" value="0"> Thư viện</label>
+        <label><input type="radio" name="l14-133-4" value="1"> Quán karaoke</label>
+        <label><input type="radio" name="l14-133-4" value="2"> Rạp phim</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Quán karaoke.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        요리 · 낚시 · 그림 · 노래
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        유나 thích làm gì: Nấu ăn. 지훈 thích làm gì: Câu cá. 지원 thích làm gì: Vẽ tranh. 민재 thường đi đâu vì thích hát: Quán karaoke.
+
+    ### 🎵 Track 134 — Nghe khả năng
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="134" data-end="134"><p>Track 134. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="134">
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Người thứ nhất đã học bơi bao lâu?</legend>
+        <label><input type="radio" name="l14-134-5" value="0"> 3 tháng</label>
+        <label><input type="radio" name="l14-134-5" value="1"> 1 tháng</label>
+        <label><input type="radio" name="l14-134-5" value="2"> 6 tháng</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: 3 tháng.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Người thứ hai nói tiếng Nhật thế nào?</legend>
+        <label><input type="radio" name="l14-134-6" value="0"> Không nói được</label>
+        <label><input type="radio" name="l14-134-6" value="1"> Nói được nhưng chưa giỏi</label>
+        <label><input type="radio" name="l14-134-6" value="2"> Nói rất giỏi</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Nói được nhưng chưa giỏi.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Người thứ ba biết taekwondo không?</legend>
+        <label><input type="radio" name="l14-134-7" value="0"> Có, rất giỏi</label>
+        <label><input type="radio" name="l14-134-7" value="1"> Có, một chút</label>
+        <label><input type="radio" name="l14-134-7" value="2"> Không</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Không.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Người cuối chơi bóng bàn thế nào?</legend>
+        <label><input type="radio" name="l14-134-8" value="0"> Chơi được một chút</label>
+        <label><input type="radio" name="l14-134-8" value="1"> Không chơi được</label>
+        <label><input type="radio" name="l14-134-8" value="2"> Chơi rất giỏi</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Chơi được một chút.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        수영 · 일본어 · 태권도 · 탁구
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        Người thứ nhất đã học bơi bao lâu: 3 tháng. Người thứ hai nói tiếng Nhật thế nào: Nói được nhưng chưa giỏi. Người thứ ba biết taekwondo không: Không. Người cuối chơi bóng bàn thế nào: Chơi được một chút.
+
+    ### 🎵 Track 135 — Tần suất hoạt động
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="135" data-end="135"><p>Track 135. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="135">
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Người thứ nhất tập thể dục bao lâu một lần?</legend>
+        <label><input type="radio" name="l14-135-9" value="0"> Mỗi ngày</label>
+        <label><input type="radio" name="l14-135-9" value="1"> Hai lần mỗi tuần</label>
+        <label><input type="radio" name="l14-135-9" value="2"> Một lần mỗi tuần</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Một lần mỗi tuần.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Người thứ hai chơi game bao nhiêu lần mỗi ngày?</legend>
+        <label><input type="radio" name="l14-135-10" value="0"> 2–3 lần</label>
+        <label><input type="radio" name="l14-135-10" value="1"> 1 lần</label>
+        <label><input type="radio" name="l14-135-10" value="2"> Không lần nào</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: 2–3 lần.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Người thứ ba gần đây đi du lịch thế nào?</legend>
+        <label><input type="radio" name="l14-135-11" value="0"> Đi mỗi tuần</label>
+        <label><input type="radio" name="l14-135-11" value="1"> Không đi được vì bận</label>
+        <label><input type="radio" name="l14-135-11" value="2"> Đi mỗi tháng</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Không đi được vì bận.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Người cuối chơi bóng đá khi nào?</legend>
+        <label><input type="radio" name="l14-135-12" value="0"> Chỉ cuối tuần</label>
+        <label><input type="radio" name="l14-135-12" value="1"> Trước giờ học</label>
+        <label><input type="radio" name="l14-135-12" value="2"> Luôn chơi sau giờ học</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Luôn chơi sau giờ học.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        가끔 · 자주 · 전혀 · 언제나
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        Người thứ nhất tập thể dục bao lâu một lần: Một lần mỗi tuần. Người thứ hai chơi game bao nhiêu lần mỗi ngày: 2–3 lần. Người thứ ba gần đây đi du lịch thế nào: Không đi được vì bận. Người cuối chơi bóng đá khi nào: Luôn chơi sau giờ học.
+
+    ### 🎵 Track 136 — Hẹn leo núi
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="136" data-end="136"><p>Track 136. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="136">
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Vì sao 유진 không đi được buổi sáng?</legend>
+        <label><input type="radio" name="l14-136-13" value="0"> Có cuộc hẹn</label>
+        <label><input type="radio" name="l14-136-13" value="1"> Có tiết học</label>
+        <label><input type="radio" name="l14-136-13" value="2"> Có kỳ thi</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Có tiết học.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Nhóm dự định xuất phát lúc nào?</legend>
+        <label><input type="radio" name="l14-136-14" value="0"> Khoảng 10 giờ sáng</label>
+        <label><input type="radio" name="l14-136-14" value="1"> Khoảng 3 giờ chiều</label>
+        <label><input type="radio" name="l14-136-14" value="2"> Khoảng 1 giờ chiều</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Khoảng 1 giờ chiều.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>유진 được nhờ mang gì?</legend>
+        <label><input type="radio" name="l14-136-15" value="0"> Máy ảnh</label>
+        <label><input type="radio" name="l14-136-15" value="1"> Mũ</label>
+        <label><input type="radio" name="l14-136-15" value="2"> Đồ uống</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Máy ảnh.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        등산 · 수업 · 출발 · 사진기
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        Vì sao 유진 không đi được buổi sáng: Có tiết học. Nhóm dự định xuất phát lúc nào: Khoảng 1 giờ chiều. 유진 được nhờ mang gì: Máy ảnh.
+
+    ### 🎵 Track 137 — Thói quen xem phim
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="137" data-end="137"><p>Track 137. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="137">
+      <fieldset class="kl-question" data-answer="2">
+        <legend>히엔 thường làm gì cuối tuần?</legend>
+        <label><input type="radio" name="l14-137-16" value="0"> Câu cá</label>
+        <label><input type="radio" name="l14-137-16" value="1"> Chơi bóng</label>
+        <label><input type="radio" name="l14-137-16" value="2"> Xem phim</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Xem phim.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>히엔 đi rạp với tần suất nào?</legend>
+        <label><input type="radio" name="l14-137-17" value="0"> 2–3 lần mỗi tháng</label>
+        <label><input type="radio" name="l14-137-17" value="1"> Mỗi ngày</label>
+        <label><input type="radio" name="l14-137-17" value="2"> 2–3 lần mỗi tuần</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: 2–3 lần mỗi tháng.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Nhờ điều gì mà 히엔 hiểu được phim Hàn?</legend>
+        <label><input type="radio" name="l14-137-18" value="0"> Bản lồng tiếng</label>
+        <label><input type="radio" name="l14-137-18" value="1"> Phụ đề</label>
+        <label><input type="radio" name="l14-137-18" value="2"> Bạn dịch trực tiếp</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Phụ đề.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        영화관 · 두세 번 · 자막
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        히엔 thường làm gì cuối tuần: Xem phim. 히엔 đi rạp với tần suất nào: 2–3 lần mỗi tháng. Nhờ điều gì mà 히엔 hiểu được phim Hàn: Phụ đề.
+
+    ### 🎵 Track 138 — Ôn nghe về sở thích
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="138" data-end="138"><p>Track 138. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="138">
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Đoạn 1: Nhóm cần chuẩn bị gì?</legend>
+        <label><input type="radio" name="l14-138-19" value="0"> Cơm hộp và máy ảnh</label>
+        <label><input type="radio" name="l14-138-19" value="1"> Sách và vở</label>
+        <label><input type="radio" name="l14-138-19" value="2"> Vợt và bóng</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Cơm hộp và máy ảnh.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Đoạn 1: 유진 có đi được buổi chiều không?</legend>
+        <label><input type="radio" name="l14-138-20" value="0"> Không</label>
+        <label><input type="radio" name="l14-138-20" value="1"> Có</label>
+        <label><input type="radio" name="l14-138-20" value="2"> Chưa biết</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Có.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Đoạn 2: 히엔 có thích phim Hàn không?</legend>
+        <label><input type="radio" name="l14-138-21" value="0"> Không thích</label>
+        <label><input type="radio" name="l14-138-21" value="1"> Chưa từng xem</label>
+        <label><input type="radio" name="l14-138-21" value="2"> Rất thích</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Rất thích.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Đoạn 2: 히엔 nghe tiếng Hàn trong phim được đến mức nào?</legend>
+        <label><input type="radio" name="l14-138-22" value="0"> Nghe hiểu một chút</label>
+        <label><input type="radio" name="l14-138-22" value="1"> Hiểu hết không cần hỗ trợ</label>
+        <label><input type="radio" name="l14-138-22" value="2"> Không nghe hiểu chút nào</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Nghe hiểu một chút.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        도시락 · 사진기 · 영화 · 자막
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        Đoạn 1: Nhóm cần chuẩn bị gì: Cơm hộp và máy ảnh. Đoạn 1: 유진 có đi được buổi chiều không: Có. Đoạn 2: 히엔 có thích phim Hàn không: Rất thích. Đoạn 2: 히엔 nghe tiếng Hàn trong phim được đến mức nào: Nghe hiểu một chút.
+
+    ### 🎵 Track 139 — Khả năng và việc làm thêm
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="139" data-end="139"><p>Track 139. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="139">
+      <fieldset class="kl-question" data-answer="2">
+        <legend>남 muốn làm gì trong kỳ nghỉ hè?</legend>
+        <label><input type="radio" name="l14-139-23" value="0"> Đi du lịch</label>
+        <label><input type="radio" name="l14-139-23" value="1"> Học bơi</label>
+        <label><input type="radio" name="l14-139-23" value="2"> Làm thêm ở công ty Hàn Quốc</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Làm thêm ở công ty Hàn Quốc.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>남 học máy tính từ khi nào?</legend>
+        <label><input type="radio" name="l14-139-24" value="0"> Từ cấp ba</label>
+        <label><input type="radio" name="l14-139-24" value="1"> Từ tiểu học</label>
+        <label><input type="radio" name="l14-139-24" value="2"> Từ đại học</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Từ cấp ba.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>남 có thể lái xe không?</legend>
+        <label><input type="radio" name="l14-139-25" value="0"> Không</label>
+        <label><input type="radio" name="l14-139-25" value="1"> Có</label>
+        <label><input type="radio" name="l14-139-25" value="2"> Chưa học</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Có.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Khả năng phiên dịch tiếng Hàn của 남?</legend>
+        <label><input type="radio" name="l14-139-26" value="0"> Rất giỏi</label>
+        <label><input type="radio" name="l14-139-26" value="1"> Không biết tiếng Hàn</label>
+        <label><input type="radio" name="l14-139-26" value="2"> Một chút, chưa giỏi</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Một chút, chưa giỏi.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        아르바이트 · 컴퓨터 · 한글 · 운전 · 통역
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        남 muốn làm gì trong kỳ nghỉ hè: Làm thêm ở công ty Hàn Quốc. 남 học máy tính từ khi nào: Từ cấp ba. 남 có thể lái xe không: Có. Khả năng phiên dịch tiếng Hàn của 남: Một chút, chưa giỏi.
+
+    [🗂️ Xem bảng mapping audio](../listening/index.md).
 
 === "Luyện tập"
 
