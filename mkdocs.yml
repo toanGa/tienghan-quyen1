@@ -58,6 +58,9 @@ copyright: Tiếng Hàn Tổng Hợp Sơ Cấp 1
 extra:
   generator: false
 
+extra_javascript:
+  - javascripts/korean-audio.js
+
 nav:
   - Trang chủ: index.md
   - Nhập môn:
@@ -84,6 +87,7 @@ nav:
       - Bài 13 - 생일: lessons/bai-13.md
       - Bài 14 - 취미: lessons/bai-14.md
       - Bài 15 - 교통: lessons/bai-15.md
+  - Luyện nghe: listening/index.md
   - Ngữ pháp:
       - 입니다: grammar/imnida.md
       - 입니까?: grammar/imnikka.md

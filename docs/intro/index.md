@@ -67,3 +67,9 @@ Năm ký tự ㄱ, ㄴ, ㅁ, ㅅ, ㅇ mô phỏng cơ quan phát âm. Nguyên l�
 *Định hướng theo phần Tiếng Hàn và chữ Hangeul, giáo trình Tiếng Hàn Tổng Hợp Sơ cấp 1, trang sách 19–30. Nội dung diễn giải và bài tập được tự biên soạn.*
 
 [Tiếp theo: Nguyên âm](vowels.md) · [Đã biết Hangeul? Vào Bài 01](../lessons/bai-01.md)
+
+## Audio nhập môn
+
+<div class="korean-audio" data-start="1" data-end="4"><p>Track 001–004. Chọn MP3 cá nhân để nghe; không tải file lên máy chủ.</p></div>
+
+[Xem hướng dẫn chọn audio](../listening/index.md).

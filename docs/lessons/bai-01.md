@@ -232,6 +232,30 @@ description: "Giới thiệu bản thân, quốc tịch, nghề nghiệp và l�
     A: 민수 씨는 회사원입니까?  
     B: 아니요, 회사원이 아닙니다. 선생님입니다.
 
+=== "Phát âm"
+
+    ## Âm bật hơi — luyện tập bổ trợ
+
+    Luyện phân biệt ㄱ/ㅋ, ㄷ/ㅌ, ㅂ/ㅍ, ㅈ/ㅊ; âm bật hơi có luồng khí rõ.
+
+    **Ví dụ tự biên soạn:** 가 / 카; 다 / 타; 바 / 파; 자 / 차.
+
+    Nghe track phát âm của bài, sau đó đọc chậm từng âm tiết rồi đọc liền. So sánh cách đọc với mẫu audio. Chủ điểm bổ trợ này chưa được xác nhận khớp chính xác nội dung track.
+
+    <div class="korean-audio" data-start="11" data-end="13"><p>Track 011–013. Chọn MP3 cá nhân để nghe; không tải file lên máy chủ.</p></div>
+
+=== "Luyện nghe"
+
+    ## Nghe theo chủ đề: Giới thiệu
+
+    Track in sách (đĩa 1): 005–010. Tên file MP3 dự kiến: 005–010.
+
+    <div class="korean-audio" data-start="5" data-end="10"><p>Track 005–010. Chọn MP3 cá nhân để nghe; không tải file lên máy chủ.</p></div>
+
+    **Thực hành:** nghe lần đầu để nhận diện bối cảnh, lần hai ghi từ khóa và thông tin chính, lần ba đối chiếu bài nghe trong giáo trình. Hãy ghi lại ba từ nghe được và một câu hoàn chỉnh nếu có thể.
+
+    [Hướng dẫn chọn MP3 và bảng mapping](../listening/index.md). Chưa có transcript và đáp án xác thực theo từng file.
+
 === "Luyện tập"
 
     ## Luyện nói: Quốc tịch

@@ -203,6 +203,30 @@ description: "Nói về lịch trình hằng ngày, giờ giấc và các hoạt
 
     B: 한국어를 공부해요.
 
+=== "Phát âm"
+
+    ## Âm ㅎ — luyện tập bổ trợ
+
+    Trong nhiều tổ hợp, ㅎ kết hợp với ㄱ, ㄷ, ㅈ để thành âm bật hơi; trước nguyên âm ở một số đuôi, ㅎ mất đi.
+
+    **Ví dụ tự biên soạn:** 좋다 [조타]; 놓고 [노코]; 좋아요 [조아요].
+
+    Nghe track phát âm của bài, sau đó đọc chậm từng âm tiết rồi đọc liền. So sánh cách đọc với mẫu audio. Chủ điểm bổ trợ này chưa được xác nhận khớp chính xác nội dung track.
+
+    <div class="korean-audio" data-start="53" data-end="55"><p>Track 053–055. Chọn MP3 cá nhân để nghe; không tải file lên máy chủ.</p></div>
+
+=== "Luyện nghe"
+
+    ## Nghe theo chủ đề: Công việc trong ngày
+
+    Track in sách (đĩa 1): 045–052. Tên file MP3 dự kiến: 045–052.
+
+    <div class="korean-audio" data-start="45" data-end="52"><p>Track 045–052. Chọn MP3 cá nhân để nghe; không tải file lên máy chủ.</p></div>
+
+    **Thực hành:** nghe lần đầu để nhận diện bối cảnh, lần hai ghi từ khóa và thông tin chính, lần ba đối chiếu bài nghe trong giáo trình. Hãy ghi lại ba từ nghe được và một câu hoàn chỉnh nếu có thể.
+
+    [Hướng dẫn chọn MP3 và bảng mapping](../listening/index.md). Chưa có transcript và đáp án xác thực theo từng file.
+
 === "Luyện tập"
 
     ## Trả lời câu hỏi
