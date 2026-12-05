@@ -62,10 +62,12 @@ extra_css:
   - stylesheets/korean-audio.css
   - stylesheets/listening-quiz.css
   - stylesheets/readable-tables.css
+  - stylesheets/tabbed-toc.css
 
 extra_javascript:
   - javascripts/korean-audio.js
   - javascripts/listening-quiz.js
+  - javascripts/tabbed-toc.js
 
 nav:
   - Trang chủ: index.md
