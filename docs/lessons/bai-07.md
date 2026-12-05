@@ -111,6 +111,26 @@ description: "Hỏi giá, mua hàng, sử dụng số đếm và nói mong muố
     - 사과 두 개 주세요. → Cho tôi 2 quả táo.
     - 물 한 병 주세요. → Cho tôi 1 chai nước.
 
+    ## 4. Giản lược ㅡ
+
+    Khi thân từ kết thúc bằng ㅡ gặp -아/어요, bỏ ㅡ. Nếu nguyên âm âm tiết trước là ㅏ hoặc ㅗ, chọn 아; nếu không, chọn 어. Thân từ một âm tiết chọn 어.
+
+    - 크다 → 커요.
+    - 쓰다 → 써요.
+    - 바쁘다 → 바빠요.
+    - 예쁘다 → 예뻐요.
+
+    Xem thêm: [Giản lược ㅡ](../grammar/eu-deletion.md)
+
+    ## 5. 은/는 chỉ đối chiếu
+
+    Danh từ có 받침 + 은, không có 받침 + 는. Khi dùng đối chiếu, tiểu từ này nhấn mạnh sự tương phản giữa các đối tượng.
+
+    - 이 가방은 비싸요. 저 가방은 싸요. → Túi này đắt, túi kia rẻ.
+    - 사과는 좋아해요. 배는 안 좋아해요. → Tôi thích táo nhưng không thích lê.
+
+    Xem thêm: [은/는 chỉ đối chiếu](../grammar/contrast-eun-neun.md)
+
 === "Mẫu câu"
 
     ## Hỏi giá
@@ -228,3 +248,8 @@ description: "Hỏi giá, mua hàng, sử dụng số đếm và nói mong muố
     - [ ] Biết mua hàng.
     - [ ] Biết dùng đơn vị đếm.
     - [ ] Biết dùng `-고 싶어요`.
+
+    ## Ngữ pháp trọng tâm bổ sung / củng cố
+
+    - [Giản lược ㅡ](../grammar/eu-deletion.md)
+    - [은/는 chỉ đối chiếu](../grammar/contrast-eun-neun.md)

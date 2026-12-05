@@ -94,6 +94,36 @@ description: "Mô tả ngôi nhà, các phòng, đồ vật trong nhà và vị 
 
     Xem thêm: [에서](../grammar/eseo.md)
 
+    ## 3. (으)로 chỉ phương hướng
+
+    Danh từ chỉ hướng + 으로 nếu có 받침, + 로 nếu không có 받침 hoặc có 받침 ㄹ. Chỉ hướng di chuyển, không nhất thiết là đích đến.
+
+    - 왼쪽으로 가세요. → Hãy đi về bên trái.
+    - 앞으로 가세요. → Hãy đi về phía trước.
+    - 길로 나가세요. → Hãy đi ra đường.
+
+    Xem thêm: [(으)로 chỉ phương hướng](../grammar/direction-euro.md)
+
+    ## 4. -(으)ㄹ래요
+
+    Diễn tả lựa chọn, ý muốn của người nói hoặc hỏi ý muốn người nghe. Thân động từ có 받침 trừ ㄹ + 을래요; không có 받침 + ㄹ래요; có ㄹ + 래요.
+
+    - 집에 갈래요. → Tôi muốn về nhà.
+    - 무엇을 먹을래요? → Bạn muốn ăn gì?
+    - 여기에서 살래요. → Tôi muốn sống ở đây.
+
+    Xem thêm: [-(으)ㄹ래요](../grammar/eullaeyo.md)
+
+    ## 5. 도
+
+    Gắn 도 vào danh từ để diễn tả cũng. Thường thay thế 은/는, 이/가, 을/를; có thể đứng sau một số tiểu từ như 에.
+
+    - 저도 집에 가요. → Tôi cũng về nhà.
+    - 방에도 책상이 있어요. → Trong phòng cũng có bàn học.
+    - 물도 마셔요. → Tôi cũng uống nước.
+
+    Xem thêm: [도](../grammar/do-particle.md)
+
 === "Mẫu câu"
 
     | Tiếng Hàn | Nghĩa |
@@ -191,3 +221,9 @@ description: "Mô tả ngôi nhà, các phòng, đồ vật trong nhà và vị 
     - [ ] Biết hỏi vị trí đồ vật.
     - [ ] Biết dùng `에 있다/없다`.
     - [ ] Biết dùng `에서`.
+
+    ## Ngữ pháp trọng tâm bổ sung / củng cố
+
+    - [(으)로 chỉ phương hướng](../grammar/direction-euro.md)
+    - [-(으)ㄹ래요](../grammar/eullaeyo.md)
+    - [도](../grammar/do-particle.md)

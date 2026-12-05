@@ -38,14 +38,15 @@ vietnamese: "Điện thoại"
 
 === "Ngữ pháp"
 
-    ## 1. 에게 / 한테
+    ## 1. 에게 / 한테 / 께
 
-    Dùng để chỉ đối tượng nhận hành động.
+    Chỉ người nhận hành động. 에게 trung tính, 한테 thường dùng trong lời nói, 께 kính trọng người nhận. Phân biệt 께 với 께서 (chủ thể kính ngữ).
 
-    Ví dụ:
+    - 친구에게 전화해요. → Tôi gọi cho bạn.
+    - 동생한테 문자를 보내요. → Tôi gửi tin nhắn cho em.
+    - 선생님께 전화해요. → Tôi gọi cho thầy/cô.
 
-    - 친구에게 전화해요.
-    - 동생한테 메시지를 보내요.
+    Xem thêm: [에게 / 한테 / 께](../grammar/ege-hante-kke.md)
 
     ## 2. 의
 
@@ -122,3 +123,7 @@ vietnamese: "Điện thoại"
     3. 잠시만요.
     4. 다시 전화할게요.
     5. 친구에게 전화하려고 해요.
+
+    ## Ngữ pháp trọng tâm bổ sung / củng cố
+
+    - [에게 / 한테 / 께](../grammar/ege-hante-kke.md)

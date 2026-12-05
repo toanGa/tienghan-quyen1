@@ -80,14 +80,25 @@ vietnamese: "Sở thích"
     - 자기 전에 책을 읽어요.
     - 운동하기 전에 물을 마셔요.
 
-    ## 4. ㄷ 불규칙
+    ## 4. Bất quy tắc ㄷ
 
-    Một số động từ có 받침 `ㄷ` đổi thành `ㄹ` khi gặp nguyên âm.
+    Một số động từ tận cùng ㄷ đổi thành ㄹ trước đuôi bắt đầu bằng nguyên âm, giữ ㄷ trước đuôi bắt đầu bằng phụ âm. 받다, 닫다, 믿다 chia đều.
 
-    Ví dụ:
+    - 듣다 → 들어요 / 듣고.
+    - 걷다 → 걸어요 / 걷고.
+    - 묻다 (hỏi) → 물어요.
+    - 받다 → 받아요 (chia đều).
 
-    - 듣다 → 들어요
-    - 걷다 → 걸어요
+    Xem thêm: [Bất quy tắc ㄷ](../grammar/digeut-irregular.md)
+
+    ## 5. -기 / -는 것
+
+    Danh từ hóa động từ để nói về hoạt động. -기 thường dùng để gọi tên hoạt động; -는 것 diễn đạt việc làm gì, thường đi với 좋아하다.
+
+    - 제 취미는 책 읽기예요. → Sở thích của tôi là đọc sách.
+    - 저는 음악을 듣는 것을 좋아해요. → Tôi thích nghe nhạc.
+
+    Xem thêm: [-기 / -는 것](../grammar/nominalization.md)
 
 === "Mẫu câu"
 
@@ -136,3 +147,8 @@ vietnamese: "Sở thích"
     3. 수영할 수 있어요.
     4. 주말마다 운동해요.
     5. 자기 전에 책을 읽어요.
+
+    ## Ngữ pháp trọng tâm bổ sung / củng cố
+
+    - [-기 / -는 것](../grammar/nominalization.md)
+    - [Bất quy tắc ㄷ](../grammar/digeut-irregular.md)

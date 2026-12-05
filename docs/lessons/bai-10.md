@@ -75,6 +75,26 @@ vietnamese: "Gia đình"
 
     Xem thêm: [-(으)시-](../grammar/honorific-si.md)
 
+    ## 4. Định từ số (2)
+
+    Dùng số thuần Hàn trước 명, 분, 살 khi đếm người và tuổi. 하나, 둘, 셋, 넷, 스물 đổi thành 한, 두, 세, 네, 스무 trước đơn vị; số ghép tận cùng một đến bốn cũng dùng dạng định từ.
+
+    - 가족이 네 명이에요. → Gia đình có bốn người.
+    - 어르신 두 분이 오세요. → Hai vị lớn tuổi đến.
+    - 스물한 살이에요. → 21 tuổi.
+
+    Xem thêm: [Định từ số (2)](../grammar/number-determiners-2.md)
+
+    ## 5. Giản lược ㄹ
+
+    Thân từ có 받침 ㄹ lược ㄹ trước các dạng đuôi như -는, -ㅂ니다, -(으)시-. Không lược ㄹ trước -아/어요.
+
+    - 살다 → 삽니다 / 사세요 / 살아요.
+    - 알다 → 압니다 / 아세요 / 알아요.
+    - 만들다 → 만드는 / 만드세요 / 만들어요.
+
+    Xem thêm: [Giản lược ㄹ](../grammar/rieul-deletion.md)
+
 === "Mẫu câu"
 
     | Tiếng Hàn | Nghĩa |
@@ -120,3 +140,8 @@ vietnamese: "Gia đình"
     3. 아버지께서는 회사원이세요.
     4. 동생은 스무 살이에요.
     5. 어머니는 요리하세요.
+
+    ## Ngữ pháp trọng tâm bổ sung / củng cố
+
+    - [Định từ số (2)](../grammar/number-determiners-2.md)
+    - [Giản lược ㄹ](../grammar/rieul-deletion.md)
