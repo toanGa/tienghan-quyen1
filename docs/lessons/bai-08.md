@@ -69,6 +69,74 @@ description: "Gọi món, nói về đồ ăn, khẩu vị và dùng cấu trúc
     | 컵 | cốc |
     | 그릇 | bát / tô |
 
+    ## Món ăn và mùi vị bổ sung
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 국 | canh |
+    | 떡 | bánh gạo |
+    | 삼겹살 | thịt ba chỉ |
+    | 김치찌개 | canh kim chi |
+    | 갈비탕 | canh sườn bò |
+    | 삼계탕 | gà hầm sâm |
+    | 볶음밥 | cơm rang |
+    | 국수 | mì, bún |
+    | 쓰다 | đắng |
+    | 시다 | chua |
+
+    ## Từ liên quan đến quán ăn
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 테이블 | bàn |
+    | 종업원 | nhân viên phục vụ |
+    | 손님 | khách |
+    | 흡연석 | khu ghế được hút thuốc |
+    | 금연석 | khu ghế không hút thuốc |
+    | 영수증 | biên lai |
+    | 계산하다 | tính tiền |
+    | 계산서 | phiếu tính tiền |
+
+    ## Từ mới cuối bài (새 단어) — bổ sung
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 가지 | cà tím |
+    | 고추 | ớt |
+    | 그래서 | vì vậy |
+    | 기다리다 | chờ |
+    | 남편 | chồng |
+    | 녹차 | trà xanh |
+    | 더 | thêm, hơn |
+    | 드시다 | dùng, ăn (kính ngữ) |
+    | 레몬 | chanh vàng |
+    | 만들다 | làm, tạo ra |
+    | 맛있게 | một cách ngon miệng |
+    | 반찬 | món ăn kèm |
+    | 병 | chai |
+    | 보통 | thường, thông thường |
+    | 빵 | bánh mì |
+    | 소금 | muối |
+    | 아침 | buổi sáng |
+    | 앉다 | ngồi |
+    | 어서 | mau, xin mời (trong lời mời) |
+    | 여기 | ở đây |
+    | 여러 | nhiều, vài |
+    | 인삼차 | trà sâm |
+    | 잔 | ly, tách |
+    | 잠깐만 | chờ một chút |
+    | 저녁 | buổi tối |
+    | 점심 | buổi trưa |
+    | 좀 | một chút |
+    | 주다 | cho |
+    | 주말 | cuối tuần |
+    | 채소 | rau củ |
+    | 케이크 | bánh kem |
+    | 특히 | đặc biệt |
+    | 항상 | luôn luôn |
+
+    *Đối chiếu giáo trình Tiếng Hàn Tổng Hợp Sơ cấp 1, trang sách 172–173, 190.*
+
 === "Ngữ pháp"
 
     ## 1. -지 않다
