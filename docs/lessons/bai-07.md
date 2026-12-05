@@ -246,27 +246,301 @@ description: "Hỏi giá, mua hàng, sử dụng số đếm và nói mong muố
 
 === "🗣️ Phát âm"
 
-    ## Đối chiếu âm nhẹ, căng, bật hơi — luyện tập bổ trợ
+    ## 🔊 Phân biệt âm bật hơi và âm căng
 
-    Đọc các nhóm ba âm; không đồng nhất âm căng với âm bật hơi.
+    Các cặp ㅋ/ㄲ, ㅌ/ㄸ, ㅍ/ㅃ, ㅊ/ㅉ có thể phân biệt nghĩa. Âm bật hơi có luồng khí mạnh; âm căng cần giữ cơ quan phát âm căng, không đẩy hơi mạnh.
 
-    **📝 Ví dụ tự biên soạn:** 가 / 까 / 카; 다 / 따 / 타; 자 / 짜 / 차.
+    **📝 Ví dụ luyện thêm:** 코/꼬; 터/떠; 파/빠; 차/짜 (cặp âm luyện đọc).
 
-    Nghe track phát âm của bài, sau đó đọc chậm từng âm tiết rồi đọc liền. So sánh cách đọc với mẫu audio. Chủ điểm bổ trợ này chưa được xác nhận khớp chính xác nội dung track.
+    **🎯 Cách luyện:** Track 073 nghe quy tắc; 074 nghe và đọc theo; 075 đọc đoạn văn/hội thoại.
 
-    <div class="korean-audio" data-start="73" data-end="75"><p>Track 073–075. Chọn track và bấm Play để nghe trực tiếp.</p></div>
+    <div class="korean-audio" data-start="73" data-end="75"><p>Track 073–075. Bấm Play để nghe.</p></div>
+
+    *Chủ điểm và số track đối chiếu giáo trình, trang in 168; ví dụ luyện thêm.*
 
 === "🎧 Luyện nghe"
 
-    ## 🎧 Nghe theo chủ đề: Mua sắm
+    ## 🎧 Mua sắm — 듣기
 
-    Track in sách (đĩa 1): 066–072. Tên file MP3 dự kiến: 066–072.
+    Nghe trước khi mở phần hỗ trợ. Chọn câu trả lời rồi bấm **Kiểm tra đáp án**; có thể giảm tốc độ hoặc nghe lại từng track.
 
-    <div class="korean-audio" data-start="66" data-end="72"><p>Track 066–072. Chọn track và bấm Play để nghe trực tiếp.</p></div>
+    !!! info "📚 Đối chiếu giáo trình"
+        CD1 Track 066–072, trang in 159–161; lời nghe trang 336–337. Câu hỏi tự biên soạn theo thông tin trong lời nghe, chuyển tranh và điền khuyết sang trắc nghiệm. Chưa nghe kiểm chứng trực tiếp từng MP3; từ khóa và tóm tắt không phải transcript nguyên văn.
 
-    **🎯 Thực hành:** nghe lần đầu để nhận diện bối cảnh, lần hai ghi từ khóa và thông tin chính, lần ba đối chiếu bài nghe trong giáo trình. Hãy ghi lại ba từ nghe được và một câu hoàn chỉnh nếu có thể.
+    ### 🎵 Track 066 — Số lượng và đơn vị đếm
 
-    [🎧 Hướng dẫn luyện nghe và bảng mapping](../listening/index.md). Chưa có transcript và đáp án xác thực theo từng file.
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="66" data-end="66"><p>Track 066. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="066">
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Khách mua bao nhiêu con cá?</legend>
+        <label><input type="radio" name="l07-066-1" value="0"> 2 con</label>
+        <label><input type="radio" name="l07-066-1" value="1"> 1 con</label>
+        <label><input type="radio" name="l07-066-1" value="2"> 3 con</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: 2 con.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Khách cần bao nhiêu chai nước ép?</legend>
+        <label><input type="radio" name="l07-066-2" value="0"> 2 chai</label>
+        <label><input type="radio" name="l07-066-2" value="1"> 1 chai</label>
+        <label><input type="radio" name="l07-066-2" value="2"> 3 chai</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: 1 chai.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Khách yêu cầu bao nhiêu quyển sách?</legend>
+        <label><input type="radio" name="l07-066-3" value="0"> 2 quyển</label>
+        <label><input type="radio" name="l07-066-3" value="1"> 1 quyển</label>
+        <label><input type="radio" name="l07-066-3" value="2"> 3 quyển</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: 3 quyển.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        마리 · 병 · 권
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        Khách mua bao nhiêu con cá: 2 con. Khách cần bao nhiêu chai nước ép: 1 chai. Khách yêu cầu bao nhiêu quyển sách: 3 quyển.
+
+    ### 🎵 Track 067 — Nhận diện hàng hóa
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="67" data-end="67"><p>Track 067. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="067">
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Đoạn 1: Khách muốn mua gì?</legend>
+        <label><input type="radio" name="l07-067-4" value="0"> Giày</label>
+        <label><input type="radio" name="l07-067-4" value="1"> Quần</label>
+        <label><input type="radio" name="l07-067-4" value="2"> Hoa</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Quần.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Đoạn 2: Họ nói về hoa gì?</legend>
+        <label><input type="radio" name="l07-067-5" value="0"> Hoa cúc</label>
+        <label><input type="radio" name="l07-067-5" value="1"> Hoa sen</label>
+        <label><input type="radio" name="l07-067-5" value="2"> Hoa hồng</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Hoa hồng.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Đoạn 3: Khách yêu cầu gì?</legend>
+        <label><input type="radio" name="l07-067-6" value="0"> Một quyển sách</label>
+        <label><input type="radio" name="l07-067-6" value="1"> Hai quyển vở</label>
+        <label><input type="radio" name="l07-067-6" value="2"> Một chiếc bút</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Một quyển sách.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        바지 · 장미 · 책
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        Đoạn 1: Khách muốn mua gì: Quần. Đoạn 2: Họ nói về hoa gì: Hoa hồng. Đoạn 3: Khách yêu cầu gì: Một quyển sách.
+
+    ### 🎵 Track 068 — Mua trái cây
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="68" data-end="68"><p>Track 068. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="068">
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Một quả táo giá bao nhiêu?</legend>
+        <label><input type="radio" name="l07-068-7" value="0"> 2.000 won</label>
+        <label><input type="radio" name="l07-068-7" value="1"> 3.000 won</label>
+        <label><input type="radio" name="l07-068-7" value="2"> 1.000 won</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: 1.000 won.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Khách mua số lượng nào?</legend>
+        <label><input type="radio" name="l07-068-8" value="0"> 2 táo và 1 lê</label>
+        <label><input type="radio" name="l07-068-8" value="1"> 1 táo và 2 lê</label>
+        <label><input type="radio" name="l07-068-8" value="2"> 2 táo và 2 lê</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: 2 táo và 1 lê.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Tổng tiền tính từ giá đã nghe?</legend>
+        <label><input type="radio" name="l07-068-9" value="0"> 2.000 won</label>
+        <label><input type="radio" name="l07-068-9" value="1"> 3.000 won</label>
+        <label><input type="radio" name="l07-068-9" value="2"> 4.000 won</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: 3.000 won.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        사과 · 배 · 천 원
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        Một quả táo giá bao nhiêu: 1.000 won. Khách mua số lượng nào: 2 táo và 1 lê. Tổng tiền tính từ giá đã nghe: 3.000 won.
+
+    ### 🎵 Track 069 — So sánh đặc điểm
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="69" data-end="69"><p>Track 069. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="069">
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Vở có giá thế nào?</legend>
+        <label><input type="radio" name="l07-069-10" value="0"> Rẻ</label>
+        <label><input type="radio" name="l07-069-10" value="1"> Đắt</label>
+        <label><input type="radio" name="l07-069-10" value="2"> Không rõ</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Rẻ.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Ai cao hơn?</legend>
+        <label><input type="radio" name="l07-069-11" value="0"> 화</label>
+        <label><input type="radio" name="l07-069-11" value="1"> 흐엉</label>
+        <label><input type="radio" name="l07-069-11" value="2"> Hai người bằng nhau</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: 흐엉.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Bánh kẹo được nhận xét thế nào?</legend>
+        <label><input type="radio" name="l07-069-12" value="0"> Ngon</label>
+        <label><input type="radio" name="l07-069-12" value="1"> Cay</label>
+        <label><input type="radio" name="l07-069-12" value="2"> Không ngon</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Không ngon.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Trong lớp thiếu vật gì?</legend>
+        <label><input type="radio" name="l07-069-13" value="0"> Đồng hồ</label>
+        <label><input type="radio" name="l07-069-13" value="1"> Bàn học</label>
+        <label><input type="radio" name="l07-069-13" value="2"> Ghế</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Đồng hồ.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        싸다 · 비싸다 · 키 · 맛없다
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        Vở có giá thế nào: Rẻ. Ai cao hơn: 흐엉. Bánh kẹo được nhận xét thế nào: Không ngon. Trong lớp thiếu vật gì: Đồng hồ.
+
+    ### 🎵 Track 070 — Giá và tổng tiền
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="70" data-end="70"><p>Track 070. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="070">
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Giá một quả táo?</legend>
+        <label><input type="radio" name="l07-070-14" value="0"> 2.000 won</label>
+        <label><input type="radio" name="l07-070-14" value="1"> 5.000 won</label>
+        <label><input type="radio" name="l07-070-14" value="2"> 1.000 won</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: 1.000 won.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Ba con cá giá bao nhiêu?</legend>
+        <label><input type="radio" name="l07-070-15" value="0"> 5.000 won</label>
+        <label><input type="radio" name="l07-070-15" value="1"> 3.000 won</label>
+        <label><input type="radio" name="l07-070-15" value="2"> 1.000 won</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: 5.000 won.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Tổng tiền 2 táo và 3 cá?</legend>
+        <label><input type="radio" name="l07-070-16" value="0"> 16.000 won</label>
+        <label><input type="radio" name="l07-070-16" value="1"> 7.000 won</label>
+        <label><input type="radio" name="l07-070-16" value="2"> 4.000 won</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: 7.000 won.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        사과 · 생선 · 오천 원
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        Giá một quả táo: 1.000 won. Ba con cá giá bao nhiêu: 5.000 won. Tổng tiền 2 táo và 3 cá: 7.000 won.
+
+    ### 🎵 Track 071 — Đi chợ và mua thực phẩm
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="71" data-end="71"><p>Track 071. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="071">
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Đoạn 1: 유나 mua gì?</legend>
+        <label><input type="radio" name="l07-071-17" value="0"> 2 táo và 3 cá</label>
+        <label><input type="radio" name="l07-071-17" value="1"> 3 táo và 2 cá</label>
+        <label><input type="radio" name="l07-071-17" value="2"> 1 táo và 1 cá</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: 2 táo và 3 cá.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Đoạn 2: 흐엉 đi đâu?</legend>
+        <label><input type="radio" name="l07-071-18" value="0"> Nhà sách</label>
+        <label><input type="radio" name="l07-071-18" value="1"> Chợ</label>
+        <label><input type="radio" name="l07-071-18" value="2"> Trường học</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Chợ.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>유나 muốn mua gì?</legend>
+        <label><input type="radio" name="l07-071-19" value="0"> Quần áo</label>
+        <label><input type="radio" name="l07-071-19" value="1"> Sách</label>
+        <label><input type="radio" name="l07-071-19" value="2"> Rau</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Rau.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        시장 · 채소 · 생선
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        Đoạn 1: 유나 mua gì: 2 táo và 3 cá. Đoạn 2: 흐엉 đi đâu: Chợ. 유나 muốn mua gì: Rau.
+
+    ### 🎵 Track 072 — Mua đồ dùng học tập
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="72" data-end="72"><p>Track 072. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="072">
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Khách muốn mua gì lúc đầu?</legend>
+        <label><input type="radio" name="l07-072-20" value="0"> Sách</label>
+        <label><input type="radio" name="l07-072-20" value="1"> Vở</label>
+        <label><input type="radio" name="l07-072-20" value="2"> Bút chì</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Vở.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Khách nhận xét hộp bút thế nào?</legend>
+        <label><input type="radio" name="l07-072-21" value="0"> Đắt</label>
+        <label><input type="radio" name="l07-072-21" value="1"> Xấu</label>
+        <label><input type="radio" name="l07-072-21" value="2"> Đẹp</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Đẹp.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Khách yêu cầu mấy quyển vở?</legend>
+        <label><input type="radio" name="l07-072-22" value="0"> 3 quyển</label>
+        <label><input type="radio" name="l07-072-22" value="1"> 2 quyển</label>
+        <label><input type="radio" name="l07-072-22" value="2"> 1 quyển</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: 3 quyển.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        공책 · 필통 · 예쁘다
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        Khách muốn mua gì lúc đầu: Vở. Khách nhận xét hộp bút thế nào: Đẹp. Khách yêu cầu mấy quyển vở: 3 quyển.
+
+    [🗂️ Xem bảng mapping audio](../listening/index.md).
 
 === "Luyện tập"
 

@@ -246,27 +246,301 @@ description: "Nói về hoạt động cuối tuần, kể việc đã làm và 
 
 === "🗣️ Phát âm"
 
-    ## Âm bật hơi — luyện tập bổ trợ
+    ## 🔊 Bật hơi khi âm cuối gặp ㅎ
 
-    Luyện đọc âm bật hơi và nhận ra sự biến đổi khi có ㅎ.
+    Khi ㄱ, ㄷ, ㅂ, ㅈ gặp ㅎ, chúng kết hợp thành ㅋ, ㅌ, ㅍ, ㅊ. Tập nghe sự chuyển âm ở ranh giới âm tiết.
 
-    **📝 Ví dụ tự biên soạn:** 축하 [추카]; 많다 [만타]; 입학 [이팍].
+    **📝 Ví dụ luyện thêm:** 입학 [이팍]; 국화 [구콰]; 맏형 [마텽].
 
-    Nghe track phát âm của bài, sau đó đọc chậm từng âm tiết rồi đọc liền. So sánh cách đọc với mẫu audio. Chủ điểm bổ trợ này chưa được xác nhận khớp chính xác nội dung track.
+    **🎯 Cách luyện:** Track 063 nghe quy tắc; 064 nghe và đọc theo; 065 đọc đoạn văn/hội thoại.
 
-    <div class="korean-audio" data-start="63" data-end="65"><p>Track 063–065. Chọn track và bấm Play để nghe trực tiếp.</p></div>
+    <div class="korean-audio" data-start="63" data-end="65"><p>Track 063–065. Bấm Play để nghe.</p></div>
+
+    *Chủ điểm và số track đối chiếu giáo trình, trang in 148; ví dụ luyện thêm.*
 
 === "🎧 Luyện nghe"
 
-    ## 🎧 Nghe theo chủ đề: Cuối tuần
+    ## 🎧 Cuối tuần — 듣기
 
-    Track in sách (đĩa 1): 056–062. Tên file MP3 dự kiến: 056–062.
+    Nghe trước khi mở phần hỗ trợ. Chọn câu trả lời rồi bấm **Kiểm tra đáp án**; có thể giảm tốc độ hoặc nghe lại từng track.
 
-    <div class="korean-audio" data-start="56" data-end="62"><p>Track 056–062. Chọn track và bấm Play để nghe trực tiếp.</p></div>
+    !!! info "📚 Đối chiếu giáo trình"
+        CD1 Track 056–062, trang in 139–141; lời nghe trang 336. Câu hỏi tự biên soạn theo thông tin trong lời nghe, chuyển tranh và điền khuyết sang trắc nghiệm. Chưa nghe kiểm chứng trực tiếp từng MP3; từ khóa và tóm tắt không phải transcript nguyên văn.
 
-    **🎯 Thực hành:** nghe lần đầu để nhận diện bối cảnh, lần hai ghi từ khóa và thông tin chính, lần ba đối chiếu bài nghe trong giáo trình. Hãy ghi lại ba từ nghe được và một câu hoàn chỉnh nếu có thể.
+    ### 🎵 Track 056 — Sở thích trái cây
 
-    [🎧 Hướng dẫn luyện nghe và bảng mapping](../listening/index.md). Chưa có transcript và đáp án xác thực theo từng file.
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="56" data-end="56"><p>Track 056. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="056">
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Liên thích loại quả nào?</legend>
+        <label><input type="radio" name="l06-056-1" value="0"> Nho và dâu</label>
+        <label><input type="radio" name="l06-056-1" value="1"> Táo và nho</label>
+        <label><input type="radio" name="l06-056-1" value="2"> Táo và lê</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Táo và lê.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>민준 thích quả nào?</legend>
+        <label><input type="radio" name="l06-056-2" value="0"> Dâu và nho</label>
+        <label><input type="radio" name="l06-056-2" value="1"> Táo và lê</label>
+        <label><input type="radio" name="l06-056-2" value="2"> Lê và dâu</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Dâu và nho.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        사과 · 배 · 딸기 · 포도
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        Liên thích loại quả nào: Táo và lê. 민준 thích quả nào: Dâu và nho.
+
+    ### 🎵 Track 057 — Cuối tuần vừa qua
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="57" data-end="57"><p>Track 057. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="057">
+      <fieldset class="kl-question" data-answer="2">
+        <legend>남 làm gì cùng bạn?</legend>
+        <label><input type="radio" name="l06-057-3" value="0"> Leo núi</label>
+        <label><input type="radio" name="l06-057-3" value="1"> Mua quà</label>
+        <label><input type="radio" name="l06-057-3" value="2"> Xem phim</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Xem phim.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>풍 tập thể dục ở đâu?</legend>
+        <label><input type="radio" name="l06-057-4" value="0"> Công viên</label>
+        <label><input type="radio" name="l06-057-4" value="1"> Trường học</label>
+        <label><input type="radio" name="l06-057-4" value="2"> Nhà</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Công viên.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>화 ăn ngoài cùng ai?</legend>
+        <label><input type="radio" name="l06-057-5" value="0"> Bạn học</label>
+        <label><input type="radio" name="l06-057-5" value="1"> Gia đình</label>
+        <label><input type="radio" name="l06-057-5" value="2"> Đồng nghiệp</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Gia đình.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        영화 · 공원 · 외식
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        남 làm gì cùng bạn: Xem phim. 풍 tập thể dục ở đâu: Công viên. 화 ăn ngoài cùng ai: Gia đình.
+
+    ### 🎵 Track 058 — Nghe sở thích
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="58" data-end="58"><p>Track 058. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="058">
+      <fieldset class="kl-question" data-answer="0">
+        <legend>민준 thích môn thể thao nào?</legend>
+        <label><input type="radio" name="l06-058-6" value="0"> Bóng đá</label>
+        <label><input type="radio" name="l06-058-6" value="1"> Bóng rổ</label>
+        <label><input type="radio" name="l06-058-6" value="2"> Bơi</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Bóng đá.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>남 thích con vật nào?</legend>
+        <label><input type="radio" name="l06-058-7" value="0"> Chó và thỏ</label>
+        <label><input type="radio" name="l06-058-7" value="1"> Chó và mèo</label>
+        <label><input type="radio" name="l06-058-7" value="2"> Mèo và chim</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Chó và mèo.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>유나 thích quả nào?</legend>
+        <label><input type="radio" name="l06-058-8" value="0"> Táo và lê</label>
+        <label><input type="radio" name="l06-058-8" value="1"> Dâu và nho</label>
+        <label><input type="radio" name="l06-058-8" value="2"> Táo và dâu</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Táo và dâu.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>뚜안 thích thể loại phim nào?</legend>
+        <label><input type="radio" name="l06-058-9" value="0"> Hành động và kinh dị</label>
+        <label><input type="radio" name="l06-058-9" value="1"> Hài và tình cảm</label>
+        <label><input type="radio" name="l06-058-9" value="2"> Tài liệu và hài</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Hành động và kinh dị.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        축구 · 개 · 고양이 · 딸기 · 영화
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        민준 thích môn thể thao nào: Bóng đá. 남 thích con vật nào: Chó và mèo. 유나 thích quả nào: Táo và dâu. 뚜안 thích thể loại phim nào: Hành động và kinh dị.
+
+    ### 🎵 Track 059 — Thống nhất hoạt động
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="59" data-end="59"><p>Track 059. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="059">
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Hai người quyết định xem phim gì?</legend>
+        <label><input type="radio" name="l06-059-10" value="0"> Kinh dị</label>
+        <label><input type="radio" name="l06-059-10" value="1"> Tình cảm</label>
+        <label><input type="radio" name="l06-059-10" value="2"> Hành động</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Hành động.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>유나 chưa làm gì?</legend>
+        <label><input type="radio" name="l06-059-11" value="0"> Bài tập về nhà</label>
+        <label><input type="radio" name="l06-059-11" value="1"> Mua sắm</label>
+        <label><input type="radio" name="l06-059-11" value="2"> Ăn tối</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Bài tập về nhà.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Thứ bảy họ dự định làm gì?</legend>
+        <label><input type="radio" name="l06-059-12" value="0"> Tập thể dục</label>
+        <label><input type="radio" name="l06-059-12" value="1"> Mua sắm ở trung tâm bách hóa</label>
+        <label><input type="radio" name="l06-059-12" value="2"> Xem phim</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Mua sắm ở trung tâm bách hóa.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        액션 영화 · 숙제 · 백화점
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        Hai người quyết định xem phim gì: Hành động. 유나 chưa làm gì: Bài tập về nhà. Thứ bảy họ dự định làm gì: Mua sắm ở trung tâm bách hóa.
+
+    ### 🎵 Track 060 — Mua quà sinh nhật
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="60" data-end="60"><p>Track 060. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="060">
+      <fieldset class="kl-question" data-answer="0">
+        <legend>민준 đi mua quà cùng ai?</legend>
+        <label><input type="radio" name="l06-060-13" value="0"> Em</label>
+        <label><input type="radio" name="l06-060-13" value="1"> Bạn</label>
+        <label><input type="radio" name="l06-060-13" value="2"> Bố</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Em.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Món quà là gì?</legend>
+        <label><input type="radio" name="l06-060-14" value="0"> Áo khoác</label>
+        <label><input type="radio" name="l06-060-14" value="1"> Mũ bơi</label>
+        <label><input type="radio" name="l06-060-14" value="2"> Đồng hồ</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Mũ bơi.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Hai người hẹn đi đâu tuần tới?</legend>
+        <label><input type="radio" name="l06-060-15" value="0"> Rạp phim</label>
+        <label><input type="radio" name="l06-060-15" value="1"> Công viên</label>
+        <label><input type="radio" name="l06-060-15" value="2"> Bể bơi</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Bể bơi.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        생일 · 동생 · 선물 · 수영
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        민준 đi mua quà cùng ai: Em. Món quà là gì: Mũ bơi. Hai người hẹn đi đâu tuần tới: Bể bơi.
+
+    ### 🎵 Track 061 — Quà tặng và món ăn yêu thích
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="61" data-end="61"><p>Track 061. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="061">
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Đoạn 1: Lý do mua quà?</legend>
+        <label><input type="radio" name="l06-061-16" value="0"> Tốt nghiệp</label>
+        <label><input type="radio" name="l06-061-16" value="1"> Sinh nhật bạn</label>
+        <label><input type="radio" name="l06-061-16" value="2"> Năm mới</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Sinh nhật bạn.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Đoạn 1: Hai người hẹn đi đâu?</legend>
+        <label><input type="radio" name="l06-061-17" value="0"> Nhà sách</label>
+        <label><input type="radio" name="l06-061-17" value="1"> Quán cà phê</label>
+        <label><input type="radio" name="l06-061-17" value="2"> Bể bơi</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Bể bơi.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Đoạn 2: 흐엉 đến từ đâu?</legend>
+        <label><input type="radio" name="l06-061-18" value="0"> Việt Nam</label>
+        <label><input type="radio" name="l06-061-18" value="1"> Nhật Bản</label>
+        <label><input type="radio" name="l06-061-18" value="2"> Hàn Quốc</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Việt Nam.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Họ dự định ăn gì buổi trưa?</legend>
+        <label><input type="radio" name="l06-061-19" value="0"> Kimbap</label>
+        <label><input type="radio" name="l06-061-19" value="1"> Bulgogi</label>
+        <label><input type="radio" name="l06-061-19" value="2"> Mì lạnh</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Bulgogi.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        수영장 · 베트남 · 불고기 · 비빔밥
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        Đoạn 1: Lý do mua quà: Sinh nhật bạn. Đoạn 1: Hai người hẹn đi đâu: Bể bơi. Đoạn 2: 흐엉 đến từ đâu: Việt Nam. Họ dự định ăn gì buổi trưa: Bulgogi.
+
+    ### 🎵 Track 062 — Hẹn chơi thể thao
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="62" data-end="62"><p>Track 062. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="062">
+      <fieldset class="kl-question" data-answer="0">
+        <legend>남 làm gì cuối tuần trước?</legend>
+        <label><input type="radio" name="l06-062-20" value="0"> Xem phim cùng bạn</label>
+        <label><input type="radio" name="l06-062-20" value="1"> Chơi bóng đá</label>
+        <label><input type="radio" name="l06-062-20" value="2"> Mua sắm</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Xem phim cùng bạn.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>민준 chơi môn gì cuối tuần trước?</legend>
+        <label><input type="radio" name="l06-062-21" value="0"> Bóng chày</label>
+        <label><input type="radio" name="l06-062-21" value="1"> Bóng rổ</label>
+        <label><input type="radio" name="l06-062-21" value="2"> Bơi</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Bóng rổ.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Cuối tuần này họ cùng chơi gì?</legend>
+        <label><input type="radio" name="l06-062-22" value="0"> Bóng đá</label>
+        <label><input type="radio" name="l06-062-22" value="1"> Bóng chày</label>
+        <label><input type="radio" name="l06-062-22" value="2"> Bóng rổ</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Bóng rổ.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        영화 · 농구 · 축구 · 야구
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        남 làm gì cuối tuần trước: Xem phim cùng bạn. 민준 chơi môn gì cuối tuần trước: Bóng rổ. Cuối tuần này họ cùng chơi gì: Bóng rổ.
+
+    [🗂️ Xem bảng mapping audio](../listening/index.md).
 
 === "Luyện tập"
 

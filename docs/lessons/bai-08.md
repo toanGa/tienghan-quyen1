@@ -248,27 +248,312 @@ description: "Gọi món, nói về đồ ăn, khẩu vị và dùng cấu trúc
 
 === "🗣️ Phát âm"
 
-    ## Căng hóa — luyện tập bổ trợ
+    ## 🔊 Căng hóa sau âm cuối tắc
 
-    Sau một số âm cuối, phụ âm đầu ㄱ, ㄷ, ㅂ, ㅅ, ㅈ được đọc căng.
+    Khi âm cuối phát thành [ㄱ], [ㄷ], [ㅂ] đứng trước ㄱ, ㄷ, ㅂ, ㅅ, ㅈ, phụ âm đầu sau thường căng hóa. Nghe sự khác biệt giữa âm thường và âm căng.
 
-    **📝 Ví dụ tự biên soạn:** 국밥 [국빱]; 식당 [식땅]; 떡볶이 [떡뽀끼].
+    **📝 Ví dụ luyện thêm:** 식당 [식땅]; 국수 [국쑤]; 잡지 [잡찌].
 
-    Nghe track phát âm của bài, sau đó đọc chậm từng âm tiết rồi đọc liền. So sánh cách đọc với mẫu audio. Chủ điểm bổ trợ này chưa được xác nhận khớp chính xác nội dung track.
+    **🎯 Cách luyện:** Track 082 nghe quy tắc; 083 nghe và đọc theo; 084 đọc đoạn văn/hội thoại.
 
-    <div class="korean-audio" data-start="82" data-end="84"><p>Track 082–084. Chọn track và bấm Play để nghe trực tiếp.</p></div>
+    <div class="korean-audio" data-start="82" data-end="84"><p>Track 082–084. Bấm Play để nghe.</p></div>
+
+    *Chủ điểm và số track đối chiếu giáo trình, trang in 188; ví dụ luyện thêm.*
 
 === "🎧 Luyện nghe"
 
-    ## 🎧 Nghe theo chủ đề: Thức ăn
+    ## 🎧 Thức ăn — 듣기
 
-    Track in sách (đĩa 1): 076–081. Tên file MP3 dự kiến: 076–081.
+    Nghe trước khi mở phần hỗ trợ. Chọn câu trả lời rồi bấm **Kiểm tra đáp án**; có thể giảm tốc độ hoặc nghe lại từng track.
 
-    <div class="korean-audio" data-start="76" data-end="81"><p>Track 076–081. Chọn track và bấm Play để nghe trực tiếp.</p></div>
+    !!! info "📚 Đối chiếu giáo trình"
+        CD1 Track 076–081, trang in 179–181; lời nghe trang 337–338. Câu hỏi tự biên soạn theo thông tin trong lời nghe, chuyển tranh và điền khuyết sang trắc nghiệm. Chưa nghe kiểm chứng trực tiếp từng MP3; từ khóa và tóm tắt không phải transcript nguyên văn.
 
-    **🎯 Thực hành:** nghe lần đầu để nhận diện bối cảnh, lần hai ghi từ khóa và thông tin chính, lần ba đối chiếu bài nghe trong giáo trình. Hãy ghi lại ba từ nghe được và một câu hoàn chỉnh nếu có thể.
+    ### 🎵 Track 076 — Nhận diện vị
 
-    [🎧 Hướng dẫn luyện nghe và bảng mapping](../listening/index.md). Chưa có transcript và đáp án xác thực theo từng file.
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="76" data-end="76"><p>Track 076. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="076">
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Kem có vị gì?</legend>
+        <label><input type="radio" name="l08-076-1" value="0"> Chua</label>
+        <label><input type="radio" name="l08-076-1" value="1"> Ngọt</label>
+        <label><input type="radio" name="l08-076-1" value="2"> Đắng</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Ngọt.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Chanh có vị gì?</legend>
+        <label><input type="radio" name="l08-076-2" value="0"> Mặn</label>
+        <label><input type="radio" name="l08-076-2" value="1"> Ngọt</label>
+        <label><input type="radio" name="l08-076-2" value="2"> Chua</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Chua.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Muối có vị gì?</legend>
+        <label><input type="radio" name="l08-076-3" value="0"> Mặn</label>
+        <label><input type="radio" name="l08-076-3" value="1"> Cay</label>
+        <label><input type="radio" name="l08-076-3" value="2"> Đắng</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Mặn.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Cà phê có vị gì?</legend>
+        <label><input type="radio" name="l08-076-4" value="0"> Ngọt</label>
+        <label><input type="radio" name="l08-076-4" value="1"> Đắng</label>
+        <label><input type="radio" name="l08-076-4" value="2"> Chua</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Đắng.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Ớt có vị gì?</legend>
+        <label><input type="radio" name="l08-076-5" value="0"> Mặn</label>
+        <label><input type="radio" name="l08-076-5" value="1"> Ngọt</label>
+        <label><input type="radio" name="l08-076-5" value="2"> Cay</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Cay.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        달다 · 시다 · 짜다 · 쓰다 · 맵다
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        Kem có vị gì: Ngọt. Chanh có vị gì: Chua. Muối có vị gì: Mặn. Cà phê có vị gì: Đắng. Ớt có vị gì: Cay.
+
+    ### 🎵 Track 077 — Nhận xét món ăn
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="77" data-end="77"><p>Track 077. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="077">
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Cơm trộn có cay không?</legend>
+        <label><input type="radio" name="l08-077-6" value="0"> Không</label>
+        <label><input type="radio" name="l08-077-6" value="1"> Có</label>
+        <label><input type="radio" name="l08-077-6" value="2"> Không rõ</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Có.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Canh tương có vị gì?</legend>
+        <label><input type="radio" name="l08-077-7" value="0"> Rất ngọt</label>
+        <label><input type="radio" name="l08-077-7" value="1"> Không mặn</label>
+        <label><input type="radio" name="l08-077-7" value="2"> Hơi mặn</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Hơi mặn.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Cola có vị gì?</legend>
+        <label><input type="radio" name="l08-077-8" value="0"> Hơi ngọt</label>
+        <label><input type="radio" name="l08-077-8" value="1"> Chua</label>
+        <label><input type="radio" name="l08-077-8" value="2"> Không ngọt</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Hơi ngọt.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Cà phê có vị gì?</legend>
+        <label><input type="radio" name="l08-077-9" value="0"> Hơi mặn</label>
+        <label><input type="radio" name="l08-077-9" value="1"> Hơi đắng</label>
+        <label><input type="radio" name="l08-077-9" value="2"> Không đắng</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Hơi đắng.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Canh có nhạt không?</legend>
+        <label><input type="radio" name="l08-077-10" value="0"> Nhạt</label>
+        <label><input type="radio" name="l08-077-10" value="1"> Không rõ</label>
+        <label><input type="radio" name="l08-077-10" value="2"> Không nhạt</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Không nhạt.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        비빔밥 · 된장찌개 · 콜라 · 국
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        Cơm trộn có cay không: Có. Canh tương có vị gì: Hơi mặn. Cola có vị gì: Hơi ngọt. Cà phê có vị gì: Hơi đắng. Canh có nhạt không: Không nhạt.
+
+    ### 🎵 Track 078 — Hỏi đáp về vị
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="78" data-end="78"><p>Track 078. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="078">
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Cháo lươn có cay không?</legend>
+        <label><input type="radio" name="l08-078-11" value="0"> Rất cay</label>
+        <label><input type="radio" name="l08-078-11" value="1"> Không</label>
+        <label><input type="radio" name="l08-078-11" value="2"> Hơi cay</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Không.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Canh mướp đắng được nói có vị gì?</legend>
+        <label><input type="radio" name="l08-078-12" value="0"> Đắng</label>
+        <label><input type="radio" name="l08-078-12" value="1"> Ngọt</label>
+        <label><input type="radio" name="l08-078-12" value="2"> Chua</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Chua.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Canh tương có vị gì?</legend>
+        <label><input type="radio" name="l08-078-13" value="0"> Hơi mặn</label>
+        <label><input type="radio" name="l08-078-13" value="1"> Không mặn</label>
+        <label><input type="radio" name="l08-078-13" value="2"> Chua</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Hơi mặn.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Kimchi cay thế nào?</legend>
+        <label><input type="radio" name="l08-078-14" value="0"> Không cay</label>
+        <label><input type="radio" name="l08-078-14" value="1"> Rất cay</label>
+        <label><input type="radio" name="l08-078-14" value="2"> Hơi cay</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Rất cay.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        일죽 · 덤당국 · 된장찌개 · 김치
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        Cháo lươn có cay không: Không. Canh mướp đắng được nói có vị gì: Chua. Canh tương có vị gì: Hơi mặn. Kimchi cay thế nào: Rất cay.
+
+    ### 🎵 Track 079 — Món ăn và đồ uống yêu thích
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="79" data-end="79"><p>Track 079. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="079">
+      <fieldset class="kl-question" data-answer="0">
+        <legend>수빈 thích món nào?</legend>
+        <label><input type="radio" name="l08-079-15" value="0"> Kimbap</label>
+        <label><input type="radio" name="l08-079-15" value="1"> Mì lạnh</label>
+        <label><input type="radio" name="l08-079-15" value="2"> Cơm trộn</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Kimbap.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>풍 thích món nào?</legend>
+        <label><input type="radio" name="l08-079-16" value="0"> Cơm trộn</label>
+        <label><input type="radio" name="l08-079-16" value="1"> Canh tương</label>
+        <label><input type="radio" name="l08-079-16" value="2"> Bulgogi</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Canh tương.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>남 thích món nào trong đoạn 2?</legend>
+        <label><input type="radio" name="l08-079-17" value="0"> Mì lạnh</label>
+        <label><input type="radio" name="l08-079-17" value="1"> Kimbap</label>
+        <label><input type="radio" name="l08-079-17" value="2"> Cơm trộn</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Cơm trộn.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>유나 thích món nào?</legend>
+        <label><input type="radio" name="l08-079-18" value="0"> Bulgogi</label>
+        <label><input type="radio" name="l08-079-18" value="1"> Kimbap</label>
+        <label><input type="radio" name="l08-079-18" value="2"> Canh tương</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Bulgogi.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>지원 thích uống gì?</legend>
+        <label><input type="radio" name="l08-079-19" value="0"> Cà phê</label>
+        <label><input type="radio" name="l08-079-19" value="1"> Trà xanh</label>
+        <label><input type="radio" name="l08-079-19" value="2"> Cola</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Trà xanh.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        김밥 · 된장찌개 · 비빔밥 · 불고기 · 녹차
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        수빈 thích món nào: Kimbap. 풍 thích món nào: Canh tương. 남 thích món nào trong đoạn 2: Cơm trộn. 유나 thích món nào: Bulgogi. 지원 thích uống gì: Trà xanh.
+
+    ### 🎵 Track 080 — Sở thích ẩm thực
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="80" data-end="80"><p>Track 080. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="080">
+      <fieldset class="kl-question" data-answer="0">
+        <legend>남 thích đồ uống nào?</legend>
+        <label><input type="radio" name="l08-080-20" value="0"> Cà phê</label>
+        <label><input type="radio" name="l08-080-20" value="1"> Trà xanh</label>
+        <label><input type="radio" name="l08-080-20" value="2"> Nước ép</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Cà phê.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Trà xanh có ngọt không?</legend>
+        <label><input type="radio" name="l08-080-21" value="0"> Có</label>
+        <label><input type="radio" name="l08-080-21" value="1"> Không</label>
+        <label><input type="radio" name="l08-080-21" value="2"> Rất ngọt</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Không.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>지원 thích món Việt nào?</legend>
+        <label><input type="radio" name="l08-080-22" value="0"> Phở</label>
+        <label><input type="radio" name="l08-080-22" value="1"> Bánh mì</label>
+        <label><input type="radio" name="l08-080-22" value="2"> Cháo lươn</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Cháo lươn.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Cháo lươn có cay không?</legend>
+        <label><input type="radio" name="l08-080-23" value="0"> Không</label>
+        <label><input type="radio" name="l08-080-23" value="1"> Có</label>
+        <label><input type="radio" name="l08-080-23" value="2"> Rất cay</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Không.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        커피 · 녹차 · 베트남 음식 · 일죽
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        남 thích đồ uống nào: Cà phê. Trà xanh có ngọt không: Không. 지원 thích món Việt nào: Cháo lươn. Cháo lươn có cay không: Không.
+
+    ### 🎵 Track 081 — Gọi món tại nhà hàng
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="81" data-end="81"><p>Track 081. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="081">
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Hai người đang ở đâu?</legend>
+        <label><input type="radio" name="l08-081-24" value="0"> Siêu thị</label>
+        <label><input type="radio" name="l08-081-24" value="1"> Trường</label>
+        <label><input type="radio" name="l08-081-24" value="2"> Nhà hàng</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Nhà hàng.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Họ gọi mấy suất cơm trộn?</legend>
+        <label><input type="radio" name="l08-081-25" value="0"> 2 suất</label>
+        <label><input type="radio" name="l08-081-25" value="1"> 1 suất</label>
+        <label><input type="radio" name="l08-081-25" value="2"> 3 suất</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: 2 suất.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Đồ uống được gọi là gì?</legend>
+        <label><input type="radio" name="l08-081-26" value="0"> 2 chai nước ép</label>
+        <label><input type="radio" name="l08-081-26" value="1"> 1 chai cola</label>
+        <label><input type="radio" name="l08-081-26" value="2"> 1 ly cà phê</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: 1 chai cola.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        식당 · 비빔밥 · 콜라
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        Hai người đang ở đâu: Nhà hàng. Họ gọi mấy suất cơm trộn: 2 suất. Đồ uống được gọi là gì: 1 chai cola.
+
+    [🗂️ Xem bảng mapping audio](../listening/index.md).
 
 === "Luyện tập"
 
