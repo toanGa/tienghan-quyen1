@@ -102,6 +102,22 @@ description: "Nói về lịch trình hằng ngày, giờ giấc và các hoạt
     - 커피를 안 마셔요. → Tôi không uống cà phê.
     - 학교에 안 가요. → Tôi không đi học.
 
+    ## 4. Số thuần Hàn và định từ số (1)
+
+    Số thuần Hàn dùng để nói giờ và đếm. Các dạng 하나, 둘, 셋, 넷, 스물 đổi thành 한, 두, 세, 네, 스무 trước đơn vị. Phút dùng số Hán Hàn.
+
+    | Số | Cách đọc |
+    |---|---|
+    | 1–5 | 하나, 둘, 셋, 넷, 다섯 |
+    | 6–10 | 여섯, 일곱, 여덟, 아홉, 열 |
+    | 20–50 | 스물, 서른, 마흔, 쉰 |
+    | 60–90 | 예순, 일흔, 여든, 아흔 |
+
+    - 일곱 시 삼십 분에 일어나요. → Tôi thức dậy lúc 7 giờ 30.
+    - 두 시간 공부해요. → Tôi học hai tiếng.
+
+    Xem thêm: [Số thuần Hàn và định từ số (1)](../grammar/native-numbers.md)
+
 === "Mẫu câu"
 
     | Tiếng Hàn | Nghĩa |
@@ -159,3 +175,7 @@ description: "Nói về lịch trình hằng ngày, giờ giấc và các hoạt
     3. 학교에 가요.
     4. 한국어를 공부해요.
     5. 커피를 안 마셔요.
+
+    ## Ngữ pháp trọng tâm bổ sung / củng cố
+
+    - [Số thuần Hàn và định từ số (1)](../grammar/native-numbers.md)
