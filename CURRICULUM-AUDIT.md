@@ -133,3 +133,11 @@ Phase 3: phát âm theo từng bài và luyện nghe; ưu tiên nguồn audio h�
 - [x] Sáu trình phát cố định theo track, 25 câu hỏi tương tác và giải thích đáp án, từ khóa tiếng Hàn, tóm tắt nghĩa tiếng Việt ẩn/hiện.
 - [ ] Transcript nguyên văn/bản dịch đầy đủ: chưa đăng; cần xác minh quyền sử dụng. Chưa nghe kiểm chứng file thực tế.
 - [ ] Kiểm thử build, playback và trắc nghiệm trên trình duyệt. Nhân rộng sau review.
+
+### Phase 3 — Luyện nghe Bài 02–05
+
+- [x] Đối chiếu trang in 59–61, 68; 79–81, 88; 99–101, 108; 119–121, 128; lời nghe trang 332–336 và đáp án trang 347–351.
+- [x] Bài 02: 7 track, 27 câu; Bài 03: 7 track, 30 câu; Bài 04: 8 track, 30 câu; Bài 05: 8 track, 30 câu. Tổng 30 track và 117 câu hỏi mới; lũy kế 36 track và 142 câu.
+- [x] Cập nhật phát âm: căng hóa sau âm cuối tắc, mũi hóa ㅂ, bảy âm cuối, cách đọc nhẹ ㅎ.
+- [x] Tái sử dụng trình phát và logic chấm điểm của Bài 01; workflow #71 của Bài 01 thành công.
+- [ ] Chưa nghe trực tiếp từng file hoặc kiểm thử trình duyệt/build trên branch mới. Tóm tắt và từ khóa, không đăng toàn bộ transcript/bản dịch.
