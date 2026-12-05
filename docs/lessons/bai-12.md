@@ -36,6 +36,66 @@ vietnamese: "Điện thoại"
     | 메시지 | tin nhắn |
     | 바꾸다 | chuyển máy |
 
+    ## Từ liên quan đến điện thoại (bổ sung)
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 집 전화 | điện thoại nhà |
+    | 공중전화 | điện thoại công cộng |
+    | 휴대폰 | điện thoại di động |
+    | 핸드폰 | điện thoại di động |
+    | 연락처 | thông tin liên lạc |
+    | 전화 요금 | cước điện thoại |
+    | 전화 카드 | thẻ điện thoại |
+    | 국내 전화 | cuộc gọi trong nước |
+    | 국제전화 | cuộc gọi quốc tế |
+    | 수신자 부담 | người nhận trả cước |
+    | 인터넷 전화 | điện thoại qua internet |
+    | 국가 번호 | mã quốc gia |
+    | 지역 번호 | mã vùng |
+
+    ## Cụm từ liên quan đến cuộc gọi
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 전화를 걸다 | gọi điện |
+    | 전화를 하다 | gọi điện |
+    | 전화가 오다 | có cuộc gọi đến |
+    | 전화를 받다 | nghe điện thoại |
+    | 전화를 바꾸다 | chuyển máy |
+    | 전화를 끊다 | cúp máy |
+    | 통화 중이다 | đang bận máy |
+    | 문자메시지를 보내다 | gửi tin nhắn |
+    | 문자메시지를 받다 | nhận tin nhắn |
+    | 답장을 보내다 | gửi lời hồi đáp |
+    | 답장을 받다 | nhận lời hồi đáp |
+    | 외출하다 | ra ngoài |
+    | 전하다 | chuyển lời |
+
+    ## Từ mới cuối bài (새 단어) — bổ sung
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 그분 | vị ấy |
+    | 깨우다 | đánh thức |
+    | 남기다 | để lại |
+    | 내다 | đưa ra |
+    | 늦게 | muộn |
+    | 대사관 | đại sứ quán |
+    | 들어오다 | đi vào |
+    | 말씀 드리다 | thưa chuyện |
+    | 맞다 | đúng |
+    | 사장님 | giám đốc, chủ doanh nghiệp |
+    | 소리 | âm thanh |
+    | 약속 | cuộc hẹn, lời hứa |
+    | 얼마나 | bao nhiêu, bao lâu |
+    | 역사 | lịch sử |
+    | 정하다 | quyết định |
+    | 짐 | hành lý |
+    | 출발하다 | khởi hành |
+
+    *Đối chiếu giáo trình Tiếng Hàn Tổng Hợp Sơ cấp 1, trang sách 252–253, 270.*
+
 === "Ngữ pháp"
 
     ## 1. 에게 / 한테 / 께
