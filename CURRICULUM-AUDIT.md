@@ -43,7 +43,23 @@ Nguồn định hướng: Tiếng Hàn Tổng Hợp Dành Cho Người Việt Na
 | Tổng | | 209 |
 
 - [x] Đợt 1: các trang nêu trên của Bài 01–05.
-- [ ] Đợt 2: Bài 06–10.
+- [x] Đợt 2: các trang nêu dưới đây của Bài 06–10.
 - [ ] Đợt 3: Bài 11–15.
 - [ ] Kiểm tra thêm từ xuất hiện trong hội thoại, bài tập và phụ lục toàn sách.
 - [ ] Kiểm tra build và giao diện sau khi merge.
+
+## Phase 1 — Đối chiếu từ vựng (đợt 2)
+
+Đối chiếu các trang từ vựng cơ bản và từ mới cuối bài, số trang in trên sách. Bổ sung mục từ chưa có trong bảng hiện tại, tự diễn đạt nghĩa.
+
+| Bài | Trang sách đối chiếu | Mục từ thêm |
+|---|---|---:|
+| 06 | 132, 150 | 33 |
+| 07 | 152–153, 170 | 41 |
+| 08 | 172–173, 190 | 51 |
+| 09 | 192–193, 210 | 50 |
+| 10 | 212, 230 | 56 |
+| Tổng đợt 2 | | 231 |
+| Lũy kế hai đợt | | 440 |
+
+Chưa đối chiếu toàn bộ hội thoại, bài tập hoặc phụ lục. Chưa chạy build cho đợt này.
