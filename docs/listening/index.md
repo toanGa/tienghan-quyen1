@@ -4,17 +4,17 @@ Bộ audio tham chiếu: giáo trình Tiếng Hàn Tổng Hợp Sơ cấp 1. Có
 
 ## Cách sử dụng
 
-1. Giải nén bộ audio MP3 trên thiết bị.
-2. Chọn các file MP3 trong trình phát (có thể chọn cả 153 file).
-3. Chọn track cần nghe, tốc độ và phát. File được đọc trực tiếp trong trình duyệt, không gửi lên máy chủ. Khi chuyển trang có thể cần chọn lại.
-4. Mở bài tương ứng và đối chiếu bài tập trong giáo trình của bạn.
+1. Chọn track cần nghe và tốc độ, sau đó bấm Play. Khi bộ MP3 đã được triển khai, trình phát tự sử dụng audio trên website.
+2. Nếu chưa có audio trên website, mở mục **Dùng file MP3 cá nhân (tùy chọn)** và chọn các file đã giải nén (có thể chọn cả 153 file).
+3. File cá nhân chỉ được đọc trong trình duyệt, không gửi lên máy chủ. Khi chuyển trang có thể cần chọn lại.
+4. Mở bài tương ứng và đối chiếu bài tập trong giáo trình.
 
 !!! note "Nguồn audio"
-    Website chưa lưu audio gốc công khai. Nếu có quyền phân phối, quản trị viên có thể đặt các file đúng tên trong docs/assets/audio/. Trình phát hỗ trợ thử nguồn đó khi người học bấm nút tương ứng.
+    Audio giáo trình, bản MP3 96 kbps. Trình phát kiểm tra danh sách file đã triển khai; nếu chưa có, vẫn hỗ trợ file cá nhân. Quyền phân phối lại chưa được xác minh độc lập.
 
 ## Nghe theo track
 
-<div class="korean-audio" data-start="1" data-end="153"><p>Track 001–153. Chọn MP3 cá nhân để nghe; không tải file lên máy chủ.</p></div>
+<div class="korean-audio" data-start="1" data-end="153"><p>Track 001–153. Chọn track và bấm Play.</p></div>
 
 ## Bảng mapping
 

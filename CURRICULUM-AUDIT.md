@@ -112,3 +112,9 @@ Phase 3: phát âm theo từng bài và luyện nghe; ưu tiên nguồn audio h�
 - [ ] Quyền phân phối audio; chưa đưa MP3 lên repo public.
 - [ ] Transcript, câu hỏi và đáp án đúng theo audio hoặc tự biên soạn cho audio mới.
 - [ ] Kiểm thử build, desktop/mobile và playback.
+
+### Phase 3 — Phát audio trực tiếp
+
+- [x] Chuẩn bị nguồn audio mặc định theo manifest và dự phòng file cá nhân.
+- [x] Script nhập ZIP 96 kbps, xác thực đủ 153 tên file, CRC và header MP3, tạo manifest.
+- [ ] Commit 153 file MP3 và manifest sau khi nhập bằng Git; kiểm thử playback sau deploy. Chủ repo yêu cầu triển khai, cho biết audio đã được chia sẻ công khai trên Google Drive; chưa xác minh quyền phân phối lại.

@@ -4,6 +4,13 @@
   const assetRoot = new URL("../assets/audio/", script.src);
   const files = new Map();
   const widgets = [];
+  let onlineTracks = new Set();
+  function checkOnline() {
+    return fetch(new URL('manifest.json', assetRoot), {cache:'no-cache'})
+      .then(r=>{if(!r.ok)throw new Error('Audio manifest unavailable');return r.json();})
+      .then(m=>{if(m.version!==1||!Array.isArray(m.tracks))throw new Error('Invalid manifest');onlineTracks=new Set(m.tracks.filter(n=>typeof n==='string'&&/^\d{3}$/.test(n)));})
+      .catch(()=>{onlineTracks=new Set();});
+  }
   const fmt = n => String(n).padStart(3,"0");
   function el(tag, text, attrs={}) {
     const x=document.createElement(tag);
@@ -24,17 +31,17 @@
       const audio=el("audio",null,{controls:"",preload:"none","aria-label":"Trình phát audio"});
       audio.style.width="100%";
       const status=el("p","Chưa chọn audio.",{role:"status","aria-live":"polite"});
-      const remote=el("button","Thử audio trên website",{type:"button",class:"md-button"});
+      const remote=el("button","Dùng audio trên website",{type:"button",class:"md-button"});
       const replay=el("button","Nghe lại",{type:"button",class:"md-button"});
-      let objectUrl=null, mode="local";
+      let objectUrl=null, mode="auto";
       function clear(){audio.pause(); audio.removeAttribute("src");audio.load();if(objectUrl){URL.revokeObjectURL(objectUrl);objectUrl=null;}}
       function load(){
         clear();
         const name=select.value;
         const file=files.get(name);
-        if(file){objectUrl=URL.createObjectURL(file);audio.src=objectUrl;status.textContent="Đã chọn "+file.name;}
-        else if(mode==="remote"){audio.src=new URL(name+".mp3",assetRoot).href;status.textContent="Đang thử nguồn trên website: "+name+".mp3";}
-        else status.textContent="Chưa có "+name+".mp3. Hãy chọn file cá nhân.";
+        if(mode!=="local"&&onlineTracks.has(name)){audio.src=new URL(name+".mp3",assetRoot).href;status.textContent="Audio trên website: "+name+".mp3";}
+        else if(file){objectUrl=URL.createObjectURL(file);audio.src=objectUrl;status.textContent="Audio cá nhân: "+file.name;}
+        else status.textContent="Track "+name+" chưa có trên website. Chọn MP3 cá nhân để nghe.";
         audio.playbackRate=Number(speed.value);
       }
       chooser.addEventListener("change",()=>{
@@ -43,7 +50,7 @@
       });
       select.addEventListener("change",load);
       speed.addEventListener("change",()=>audio.playbackRate=Number(speed.value));
-      remote.addEventListener("click",()=>{mode="remote";load();});
+      remote.addEventListener("click",()=>{mode="auto";load();});
       replay.addEventListener("click",()=>{if(audio.hasAttribute("src")){audio.currentTime=0;audio.play().catch(()=>{status.textContent="Không phát được. Kiểm tra file MP3 hoặc bấm Play.";});}});
       audio.addEventListener("play",()=>widgets.forEach(w=>{if(w.audio!==audio)w.audio.pause();}));
       audio.addEventListener("error",()=>{if(audio.hasAttribute("src"))status.textContent="Không tìm thấy hoặc không đọc được audio. Hãy chọn MP3 cá nhân.";});
@@ -51,10 +58,13 @@
       const controls=el("div");controls.style.cssText="display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:.6rem 0";
       [select,speed,replay,remote].forEach(x=>controls.append(x));
       root.style.cssText="border:1px solid var(--md-default-fg-color--lightest);border-radius:.4rem;padding:.8rem;margin:1rem 0";
-      root.append(chooser,controls,audio,status);
+      const info=root.querySelector("p");if(info)info.textContent="Track "+fmt(start)+"–"+fmt(end)+". Chọn track và bấm Play.";
+      const local=el("details");local.append(el("summary","Dùng file MP3 cá nhân (tùy chọn)"),chooser);
+      root.append(controls,audio,status,local);
       load();
     });
   }
-  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);else init();
+  function boot(){if(document.querySelector(".korean-audio"))checkOnline().then(init);}
+  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",boot);else boot();
   window.addEventListener("pagehide",()=>widgets.forEach(w=>w.audio.pause()));
 })();
