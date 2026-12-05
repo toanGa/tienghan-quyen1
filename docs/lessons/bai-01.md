@@ -234,27 +234,318 @@ description: "Giới thiệu bản thân, quốc tịch, nghề nghiệp và l�
 
 === "🗣️ Phát âm"
 
-    ## Âm bật hơi — luyện tập bổ trợ
+    ## 🔊 Nối âm (연음)
 
-    Luyện phân biệt ㄱ/ㅋ, ㄷ/ㅌ, ㅂ/ㅍ, ㅈ/ㅊ; âm bật hơi có luồng khí rõ.
+    Khi phụ âm cuối (받침) đứng trước âm tiết bắt đầu bằng ㅇ câm, phụ âm cuối thường chuyển sang vị trí đầu của âm tiết sau. Chú ý các trường hợp đặc biệt và các biến đổi âm khác; không áp dụng máy móc cho mọi 받침.
 
-    **📝 Ví dụ tự biên soạn:** 가 / 카; 다 / 타; 바 / 파; 자 / 차.
+    | Cách viết | Cách đọc |
+    |---|---|
+    | 이름은 | [이르믄] |
+    | 이름이 | [이르미] |
+    | 책을 | [채글] |
+    | 사람입니다 | [사라밈니다] |
 
-    Nghe track phát âm của bài, sau đó đọc chậm từng âm tiết rồi đọc liền. So sánh cách đọc với mẫu audio. Chủ điểm bổ trợ này chưa được xác nhận khớp chính xác nội dung track.
+    **🎯 Cách luyện:** Track 011 nghe sự thay đổi ở ranh giới âm tiết; 012 nghe rồi đọc theo các câu; 013 luyện đọc đoạn tự giới thiệu.
 
-    <div class="korean-audio" data-start="11" data-end="13"><p>Track 011–013. Chọn track và bấm Play để nghe trực tiếp.</p></div>
+    <div class="korean-audio" data-start="11" data-end="13"><p>Track 011–013. Bấm Play để nghe.</p></div>
+
+    *Đối chiếu chủ điểm và track: giáo trình, trang in 48 (PDF trang 49). Ví dụ bổ trợ tự biên soạn.*
 
 === "🎧 Luyện nghe"
 
-    ## 🎧 Nghe theo chủ đề: Giới thiệu
+    ## 🎧 Giới thiệu — 듣기
 
-    Track in sách (đĩa 1): 005–010. Tên file MP3 dự kiến: 005–010.
+    Nghe lần đầu không nhìn hỗ trợ, chọn câu trả lời, bấm **Kiểm tra đáp án** rồi mở từ khóa và phần tóm tắt để ôn lại. Mỗi track có trình phát riêng; không cần chọn file.
 
-    <div class="korean-audio" data-start="5" data-end="10"><p>Track 005–010. Chọn track và bấm Play để nghe trực tiếp.</p></div>
+    !!! info "📚 Đối chiếu giáo trình"
+        CD1 Track 05–10, trang in 39–41; lời bài nghe trang 332; đáp án trang 346. Các câu hỏi trên web được diễn đạt lại, chuyển tranh và điền khuyết sang trắc nghiệm; nội dung đáp án đối chiếu theo sách. Chưa nghe kiểm chứng trực tiếp từng file MP3. Phần hỗ trợ là từ khóa và tóm tắt nghĩa, không đăng nguyên văn toàn bộ lời thoại.
 
-    **🎯 Thực hành:** nghe lần đầu để nhận diện bối cảnh, lần hai ghi từ khóa và thông tin chính, lần ba đối chiếu bài nghe trong giáo trình. Hãy ghi lại ba từ nghe được và một câu hoàn chỉnh nếu có thể.
+    ### 🎵 Track 005 — Nhận diện nghề nghiệp
 
-    [🎧 Hướng dẫn luyện nghe và bảng mapping](../listening/index.md). Chưa có transcript và đáp án xác thực theo từng file.
+    *Làm quen · tr. 39*
+
+    Nghe năm câu ngắn. Chọn nghề nghiệp tương ứng với số thứ tự nghe được, không cần nhìn tranh.
+
+    <div class="korean-audio" data-start="5" data-end="5"><p>Track 005. Chọn Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="005">
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Người thứ nhất làm gì?</legend>
+        <label><input type="radio" name="l01-005-1" value="0"> Bác sĩ</label>
+        <label><input type="radio" name="l01-005-1" value="1"> Học sinh/sinh viên</label>
+        <label><input type="radio" name="l01-005-1" value="2"> Giáo viên</label>
+        <p class="kl-feedback" hidden>학생 — học sinh/sinh viên.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Nghề nghiệp được nhắc ở câu thứ hai?</legend>
+        <label><input type="radio" name="l01-005-2" value="0"> Nhân viên ngân hàng</label>
+        <label><input type="radio" name="l01-005-2" value="1"> Hướng dẫn viên du lịch</label>
+        <label><input type="radio" name="l01-005-2" value="2"> Bác sĩ</label>
+        <p class="kl-feedback" hidden>은행원 — nhân viên ngân hàng.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Câu thứ ba nhắc tới nghề nào?</legend>
+        <label><input type="radio" name="l01-005-3" value="0"> Nhân viên ngân hàng</label>
+        <label><input type="radio" name="l01-005-3" value="1"> Bác sĩ</label>
+        <label><input type="radio" name="l01-005-3" value="2"> Giáo viên</label>
+        <p class="kl-feedback" hidden>선생님 — giáo viên.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Câu thứ tư nhắc tới nghề nào?</legend>
+        <label><input type="radio" name="l01-005-4" value="0"> Giáo viên</label>
+        <label><input type="radio" name="l01-005-4" value="1"> Hướng dẫn viên du lịch</label>
+        <label><input type="radio" name="l01-005-4" value="2"> Sinh viên</label>
+        <p class="kl-feedback" hidden>관광 가이드 — hướng dẫn viên du lịch.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Câu cuối nhắc tới nghề nào?</legend>
+        <label><input type="radio" name="l01-005-5" value="0"> Bác sĩ</label>
+        <label><input type="radio" name="l01-005-5" value="1"> Giáo viên</label>
+        <label><input type="radio" name="l01-005-5" value="2"> Nhân viên ngân hàng</label>
+        <p class="kl-feedback" hidden>의사 — bác sĩ.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        학생 · 은행원 · 선생님 · 관광 가이드 · 의사
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        Năm câu lần lượt giới thiệu nghề nghiệp: sinh viên, nhân viên ngân hàng, giáo viên, hướng dẫn viên du lịch và bác sĩ.
+
+    ### 🎵 Track 006 — Nghề nghiệp và quốc tịch
+
+    *Làm quen · tr. 39*
+
+    Nghe sáu câu giới thiệu. Tập phân biệt thông tin về nghề nghiệp và quốc tịch.
+
+    <div class="korean-audio" data-start="6" data-end="6"><p>Track 006. Chọn Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="006">
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Câu 1: Người nói tự giới thiệu là ai?</legend>
+        <label><input type="radio" name="l01-006-6" value="0"> Sinh viên</label>
+        <label><input type="radio" name="l01-006-6" value="1"> Bác sĩ</label>
+        <label><input type="radio" name="l01-006-6" value="2"> Giáo viên</label>
+        <p class="kl-feedback" hidden>학생 là sinh viên.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Câu 2: Người nói làm nghề gì?</legend>
+        <label><input type="radio" name="l01-006-7" value="0"> Đầu bếp</label>
+        <label><input type="radio" name="l01-006-7" value="1"> Giáo viên</label>
+        <label><input type="radio" name="l01-006-7" value="2"> Bác sĩ</label>
+        <p class="kl-feedback" hidden>선생님 chỉ giáo viên.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Câu 3: 와완 làm nghề gì?</legend>
+        <label><input type="radio" name="l01-006-8" value="0"> Nhân viên ngân hàng</label>
+        <label><input type="radio" name="l01-006-8" value="1"> Giáo viên</label>
+        <label><input type="radio" name="l01-006-8" value="2"> Sinh viên</label>
+        <p class="kl-feedback" hidden>은행원 chỉ nhân viên ngân hàng.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Câu 4: 히엔 làm nghề gì?</legend>
+        <label><input type="radio" name="l01-006-9" value="0"> Bác sĩ</label>
+        <label><input type="radio" name="l01-006-9" value="1"> Học sinh</label>
+        <label><input type="radio" name="l01-006-9" value="2"> Giáo viên</label>
+        <p class="kl-feedback" hidden>선생님 là giáo viên.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Câu 5: 준 đến từ nước nào?</legend>
+        <label><input type="radio" name="l01-006-10" value="0"> Anh</label>
+        <label><input type="radio" name="l01-006-10" value="1"> Nhật Bản</label>
+        <label><input type="radio" name="l01-006-10" value="2"> Hàn Quốc</label>
+        <p class="kl-feedback" hidden>일본 là Nhật Bản.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Câu 6: 안 đến từ nước nào?</legend>
+        <label><input type="radio" name="l01-006-11" value="0"> Hàn Quốc</label>
+        <label><input type="radio" name="l01-006-11" value="1"> Trung Quốc</label>
+        <label><input type="radio" name="l01-006-11" value="2"> Việt Nam</label>
+        <p class="kl-feedback" hidden>베트남 là Việt Nam.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        학생 · 선생님 · 은행원 · 일본 사람 · 베트남 사람
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        Hai người đầu tự giới thiệu là sinh viên và giáo viên. 와완 là nhân viên ngân hàng, 히엔 là giáo viên, 준 là người Nhật, 안 là người Việt.
+
+    ### 🎵 Track 007 — Xác nhận thông tin
+
+    *Luyện nghe · tr. 40*
+
+    Nghe bốn đoạn hỏi đáp. Chọn đúng hoặc sai theo thông tin cuối cùng, chú ý 네 và 아니요.
+
+    <div class="korean-audio" data-start="7" data-end="7"><p>Track 007. Chọn Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="007">
+      <fieldset class="kl-question" data-answer="0">
+        <legend>남 là sinh viên.</legend>
+        <label><input type="radio" name="l01-007-12" value="0"> Đúng</label>
+        <label><input type="radio" name="l01-007-12" value="1"> Sai</label>
+        <p class="kl-feedback" hidden>Câu trả lời xác nhận nghề nghiệp là sinh viên.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>이지훈 là nhân viên công ty.</legend>
+        <label><input type="radio" name="l01-007-13" value="0"> Đúng</label>
+        <label><input type="radio" name="l01-007-13" value="1"> Sai</label>
+        <p class="kl-feedback" hidden>Người trả lời phủ định nghề giáo viên và cho biết là nhân viên công ty.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>조현우 là công chức.</legend>
+        <label><input type="radio" name="l01-007-14" value="0"> Đúng</label>
+        <label><input type="radio" name="l01-007-14" value="1"> Sai</label>
+        <p class="kl-feedback" hidden>Người trả lời nói anh ấy là nhân viên ngân hàng, không phải công chức.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>와완 là bác sĩ.</legend>
+        <label><input type="radio" name="l01-007-15" value="0"> Đúng</label>
+        <label><input type="radio" name="l01-007-15" value="1"> Sai</label>
+        <p class="kl-feedback" hidden>Câu trả lời xác nhận là bác sĩ.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        네 · 아니요 · 학생 · 회사원 · 공무원 · 은행원 · 의사
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        남 là sinh viên; 이지훈 làm việc tại công ty; 조현우 làm ở ngân hàng; 와완 là bác sĩ. Khi nghe lời phủ định, cần chú ý thông tin được sửa lại ở sau.
+
+    ### 🎵 Track 008 — Ghép tên với nghề nghiệp
+
+    *Luyện nghe · tr. 40*
+
+    Hai cuộc gặp gỡ có bốn nhân vật. Nghe tên và chọn nghề nghiệp đúng.
+
+    <div class="korean-audio" data-start="8" data-end="8"><p>Track 008. Chọn Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="008">
+      <fieldset class="kl-question" data-answer="2">
+        <legend>최정우 làm gì?</legend>
+        <label><input type="radio" name="l01-008-16" value="0"> Giáo viên</label>
+        <label><input type="radio" name="l01-008-16" value="1"> Sinh viên</label>
+        <label><input type="radio" name="l01-008-16" value="2"> Nhân viên công ty</label>
+        <p class="kl-feedback" hidden>회사원 là nhân viên công ty.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>만 làm gì?</legend>
+        <label><input type="radio" name="l01-008-17" value="0"> Sinh viên</label>
+        <label><input type="radio" name="l01-008-17" value="1"> Nhân viên công ty</label>
+        <label><input type="radio" name="l01-008-17" value="2"> Giáo viên</label>
+        <p class="kl-feedback" hidden>학생 là sinh viên.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>박수빈 làm nghề gì?</legend>
+        <label><input type="radio" name="l01-008-18" value="0"> Bác sĩ</label>
+        <label><input type="radio" name="l01-008-18" value="1"> Giáo viên tiếng Hàn</label>
+        <label><input type="radio" name="l01-008-18" value="2"> Nhân viên công ty</label>
+        <p class="kl-feedback" hidden>한국어 선생님 là giáo viên tiếng Hàn.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>화 làm nghề gì?</legend>
+        <label><input type="radio" name="l01-008-19" value="0"> Giáo viên</label>
+        <label><input type="radio" name="l01-008-19" value="1"> Sinh viên</label>
+        <label><input type="radio" name="l01-008-19" value="2"> Bác sĩ</label>
+        <p class="kl-feedback" hidden>의사 là bác sĩ.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        최정우 · 만 · 박수빈 · 화 · 회사원 · 학생 · 한국어 선생님 · 의사
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        Cuộc gặp đầu: 최정우 là nhân viên công ty, 만 là sinh viên. Cuộc gặp sau: 박수빈 dạy tiếng Hàn, 화 là bác sĩ.
+
+    ### 🎵 Track 009 — Nghe hội thoại và nhận biết cấu trúc
+
+    *Nâng cao · tr. 41*
+
+    Đoạn 1 giới thiệu hai người; đoạn 2 giới thiệu người thứ ba. Bài trên web dùng câu hỏi trắc nghiệm thay cho điền khuyết trong sách.
+
+    <div class="korean-audio" data-start="9" data-end="9"><p>Track 009. Chọn Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="009">
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Đoạn 1: 화 có phải nhân viên công ty không?</legend>
+        <label><input type="radio" name="l01-009-20" value="0"> Có</label>
+        <label><input type="radio" name="l01-009-20" value="1"> Không, là bác sĩ</label>
+        <label><input type="radio" name="l01-009-20" value="2"> Không, là sinh viên</label>
+        <p class="kl-feedback" hidden>Lời phủ định dẫn đến thông tin nghề bác sĩ.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Đoạn 1: 박수빈 dạy môn gì?</legend>
+        <label><input type="radio" name="l01-009-21" value="0"> Tiếng Anh</label>
+        <label><input type="radio" name="l01-009-21" value="1"> Tiếng Hàn</label>
+        <label><input type="radio" name="l01-009-21" value="2"> Toán</label>
+        <p class="kl-feedback" hidden>한국어 là tiếng Hàn.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Đoạn 2: 지훈 đang giới thiệu hai người nào?</legend>
+        <label><input type="radio" name="l01-009-22" value="0"> 박준영 và 히엔</label>
+        <label><input type="radio" name="l01-009-22" value="1"> 남 và 만</label>
+        <label><input type="radio" name="l01-009-22" value="2"> 화 và 박수빈</label>
+        <p class="kl-feedback" hidden>Hai tên được giới thiệu là 박준영 và 히엔.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Đoạn 2: Nghề nghiệp của 히엔 và 박준영?</legend>
+        <label><input type="radio" name="l01-009-23" value="0"> Cả hai là nhân viên công ty</label>
+        <label><input type="radio" name="l01-009-23" value="1"> Một người là bác sĩ</label>
+        <label><input type="radio" name="l01-009-23" value="2"> Cả hai là sinh viên</label>
+        <p class="kl-feedback" hidden>Cả hai xác nhận mình là sinh viên.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        이 사람은 · 제 이름은 · -입니까? · -입니다 · 아니요
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        Đoạn đầu: 박수빈 và 화 chào nhau, hỏi nghề nghiệp; 화 là bác sĩ, 박수빈 dạy tiếng Hàn. Đoạn sau: 지훈 giới thiệu 박준영 và 히엔 với nhau; họ chào hỏi và xác nhận cả hai là sinh viên.
+
+    ### 🎵 Track 010 — Tìm người và tự giới thiệu
+
+    *Nâng cao · tr. 41*
+
+    Nghe cuộc gặp giữa 남 và 준영. Tập nhận ra tên người, quốc tịch và nghề nghiệp.
+
+    <div class="korean-audio" data-start="10" data-end="10"><p>Track 010. Chọn Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="010">
+      <fieldset class="kl-question" data-answer="0">
+        <legend>남 đang tìm ai?</legend>
+        <label><input type="radio" name="l01-010-24" value="0"> 박준영</label>
+        <label><input type="radio" name="l01-010-24" value="1"> 최정우</label>
+        <label><input type="radio" name="l01-010-24" value="2"> 이지훈</label>
+        <p class="kl-feedback" hidden>Người được hỏi xác nhận tên 박준영.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>남 làm gì?</legend>
+        <label><input type="radio" name="l01-010-25" value="0"> Bác sĩ</label>
+        <label><input type="radio" name="l01-010-25" value="1"> Sinh viên</label>
+        <label><input type="radio" name="l01-010-25" value="2"> Nhân viên công ty</label>
+        <p class="kl-feedback" hidden>남 tự giới thiệu là sinh viên đại học.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        한국 사람 · 박준영 · 제 이름은 · 베트남대학교 학생 · 반갑습니다
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        남 hỏi người đối diện có phải người Hàn Quốc và có tên 박준영 hay không. 준영 xác nhận cả hai thông tin. 남 giới thiệu tên và mình là sinh viên của trường đại học Việt Nam. 준영 đáp lời chào.
+
+    [🗂️ Xem bảng mapping audio](../listening/index.md).
 
 === "Luyện tập"
 

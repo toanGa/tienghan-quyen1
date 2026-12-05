@@ -16,6 +16,9 @@ Bộ audio tham chiếu: giáo trình Tiếng Hàn Tổng Hợp Sơ cấp 1. Có
 
 <div class="korean-audio" data-start="1" data-end="153"><p>Track 001–153. Chọn track và bấm Play.</p></div>
 
+!!! tip "🎯 Luyện nghe có câu hỏi"
+    [Bài 01 – Giới thiệu](../lessons/bai-01.md) đã có bài nghe tương tác theo 6 track, chấm điểm, từ khóa và tóm tắt nghĩa. Mở tab 🎧 Luyện nghe để thử.
+
 ## 🗂️ Bảng mapping { #bang-mapping }
 
 | Bài | Đĩa | Track nghe in sách | MP3 nghe | Track phát âm in sách | MP3 phát âm |

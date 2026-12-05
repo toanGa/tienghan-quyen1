@@ -125,3 +125,11 @@ Phase 3: phát âm theo từng bài và luyện nghe; ưu tiên nguồn audio h�
 - [x] Bỏ giao diện chọn file cá nhân và nút chọn nguồn audio; dùng MP3 trên website.
 - [x] Đồng bộ biểu tượng cho phần nghe/phát âm của 15 bài, nhập môn, trang luyện nghe và trang chủ.
 - [ ] Kiểm thử build và playback của thay đổi giao diện mới.
+
+### Phase 3 — Pilot Bài 01
+
+- [x] Đối chiếu trực tiếp trang in 39–41, 48, 332, 346 (PDF 40–42, 49, 333, 347). Track CD1 05–10 luyện nghe; 11–13 phát âm nối âm.
+- [x] Sửa chủ điểm phát âm Bài 01 từ âm bật hơi bổ trợ sang nối âm theo sách.
+- [x] Sáu trình phát cố định theo track, 25 câu hỏi tương tác và giải thích đáp án, từ khóa tiếng Hàn, tóm tắt nghĩa tiếng Việt ẩn/hiện.
+- [ ] Transcript nguyên văn/bản dịch đầy đủ: chưa đăng; cần xác minh quyền sử dụng. Chưa nghe kiểm chứng file thực tế.
+- [ ] Kiểm thử build, playback và trắc nghiệm trên trình duyệt. Nhân rộng sau review.
