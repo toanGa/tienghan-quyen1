@@ -59,6 +59,81 @@ description: "Mô tả ngôi nhà, các phòng, đồ vật trong nhà và vị 
     | 안 | bên trong |
     | 밖 | bên ngoài |
 
+    ## Phương hướng bổ sung
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 사이 | giữa |
+    | 왼쪽 | bên trái |
+    | 오른쪽 | bên phải |
+    | 양쪽 | hai bên |
+    | 건너편 | phía đối diện |
+    | 맞은편 | phía đối diện |
+    | 똑바로 | thẳng |
+    | 쭉 | thẳng một mạch |
+    | 동 | đông |
+    | 서 | tây |
+    | 남 | nam |
+    | 북 | bắc |
+
+    ## Nhà cửa và đồ gia dụng bổ sung
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 주택 | nhà ở |
+    | 아파트 | căn hộ chung cư |
+    | 안방 | phòng ngủ chính |
+    | 공부방 | phòng học |
+    | 현관 | lối vào nhà |
+    | 오피스텔 | căn hộ kết hợp văn phòng |
+    | 세탁실 | phòng giặt |
+    | 탁자 | bàn |
+    | 식탁 | bàn ăn |
+    | 화장대 | bàn trang điểm |
+    | 신발장 | tủ giày |
+
+    ## Nơi chốn (2)
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 경찰서 | đồn cảnh sát |
+    | 세탁소 | tiệm giặt là |
+    | 박물관 | bảo tàng |
+    | 슈퍼마켓 | siêu thị |
+    | 지하철역 | ga tàu điện ngầm |
+    | 버스 정류장 | điểm dừng xe buýt |
+    | 빵집 | tiệm bánh |
+    | 꽃집 | tiệm hoa |
+    | 미용실 | tiệm làm tóc |
+
+    ## Từ mới cuối bài (새 단어) — bổ sung
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 기숙사 | ký túc xá |
+    | 단독주택 | nhà riêng biệt |
+    | 복잡하다 | phức tạp, đông đúc |
+    | 불편하다 | bất tiện |
+    | 사무실 | văn phòng |
+    | 사용하다 | sử dụng |
+    | 인터넷 | internet |
+    | 자취 집 | nhà ở thuê tự sinh hoạt |
+    | 정원 | vườn |
+    | 지내다 | sinh sống, trải qua |
+    | 지하 | dưới đất, tầng hầm |
+    | 친절하다 | tử tế |
+    | 편리하다 | tiện lợi |
+    | 편하다 | thoải mái |
+    | 하숙비 | tiền ở trọ |
+    | 하숙집 | nhà trọ |
+    | 호텔 | khách sạn |
+    | 혼자 | một mình |
+
+    !!! tip "Từ ghép chỉ tủ"
+        `장` chỉ tủ đựng đồ: `책장` (tủ sách), `옷장` (tủ quần áo), `신발장` (tủ giày).
+
+    *Đối chiếu giáo trình Tiếng Hàn Tổng Hợp Sơ cấp 1, trang sách 192–193, 210.*
+
 === "Ngữ pháp"
 
     ## 1. 에 있다 / 없다
