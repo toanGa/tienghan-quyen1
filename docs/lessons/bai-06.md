@@ -262,11 +262,6 @@ description: "Nói về hoạt động cuối tuần, kể việc đã làm và 
 
     ## 🎧 Cuối tuần — 듣기
 
-    Nghe trước khi mở phần hỗ trợ. Chọn câu trả lời rồi bấm **Kiểm tra đáp án**; có thể giảm tốc độ hoặc nghe lại từng track.
-
-    !!! info "📚 Đối chiếu giáo trình"
-        CD1 Track 056–062, trang in 139–141; lời nghe trang 336. Câu hỏi tự biên soạn theo thông tin trong lời nghe, chuyển tranh và điền khuyết sang trắc nghiệm. Chưa nghe kiểm chứng trực tiếp từng MP3; từ khóa và tóm tắt không phải transcript nguyên văn.
-
     ### 🎵 Track 056 — Sở thích trái cây
 
     Nghe và chọn thông tin phù hợp.

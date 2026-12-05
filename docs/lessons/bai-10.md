@@ -213,11 +213,6 @@ vietnamese: "Gia đình"
 
     ## 🎧 Gia đình — 듣기
 
-    Nghe trước khi mở phần hỗ trợ. Chọn câu trả lời rồi bấm **Kiểm tra đáp án**; có thể giảm tốc độ hoặc nghe lại từng track.
-
-    !!! info "📚 Đối chiếu giáo trình"
-        CD2 Track 010–016, trang in 219–221; lời nghe trang 339. Câu hỏi tự biên soạn theo thông tin trong lời nghe, chuyển tranh và điền khuyết sang trắc nghiệm. Chưa nghe kiểm chứng trực tiếp từng MP3; từ khóa và tóm tắt không phải transcript nguyên văn.
-
     ### 🎵 Track 094 — Nghề nghiệp của các thành viên
 
     Nghe và chọn thông tin phù hợp.

@@ -180,11 +180,6 @@ vietnamese: "Sinh nhật"
 
     ## 🎧 Sinh nhật — 듣기
 
-    Nghe trước khi mở hỗ trợ. Chọn đáp án rồi bấm **Kiểm tra đáp án**. Có thể giảm tốc độ hoặc nghe lại từng track.
-
-    !!! info "📚 Đối chiếu giáo trình"
-        CD2 Track 040–045, trang in 279–281; lời nghe trang 341–342. Câu hỏi tự biên soạn dựa trên thông tin trong phần lời nghe; chuyển tranh, nối và điền khuyết thành lựa chọn. Chưa nghe xác nhận trực tiếp từng file MP3. Từ khóa và tóm tắt không phải transcript nguyên văn.
-
     ### 🎵 Track 124 — Chọn quà theo người nhận
 
     Nghe và chọn thông tin phù hợp.

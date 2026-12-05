@@ -158,3 +158,24 @@ Phase 3: phát âm theo từng bài và luyện nghe; ưu tiên nguồn audio h�
 - [x] Bao phủ đủ 15 bài: 104 track nghe có quiz, 45 track phát âm, 4 track nhập môn (153 file). PR #13 deploy #73 thành công.
 - [ ] Kiểm thử playback thực tế và build của PR mới; nghe kiểm chứng nội dung từng MP3, rà lại đáp án với audio. Không đăng transcript/bản dịch đầy đủ. Chưa xác minh quyền phân phối lại.
 - [ ] Phase 4: nói, đọc, viết, văn hóa; tiếp tục sau khi kiểm tra phần nghe.
+
+
+### UI — Tinh gọn phần luyện nghe
+
+Bỏ đoạn hướng dẫn lặp lại và khung đối chiếu ở đầu tab Luyện nghe của 15 bài. Giữ nguyên 104 bài nghe, 390 câu hỏi, đáp án, từ khóa, tóm tắt và mapping. Các ghi chú nguồn và giới hạn kiểm chứng trước đây được lưu tại đây thay vì hiển thị trong từng bài:
+
+- Bài 01: CD1 Track 05–10, trang in 39–41; lời bài nghe trang 332; đáp án trang 346. Các câu hỏi trên web được diễn đạt lại, chuyển tranh và điền khuyết sang trắc nghiệm; nội dung đáp án đối chiếu theo sách. Chưa nghe kiểm chứng trực tiếp từng file MP3. Phần hỗ trợ là từ khóa và tóm tắt nghĩa, không đăng nguyên văn toàn bộ lời thoại.
+- Bài 02: CD1 Track 014–020, trang in 59–61; lời bài nghe trang 332–333; đáp án trang 347. Câu hỏi trắc nghiệm tự biên soạn dựa trên nội dung nghe; chuyển tranh, nối và điền khuyết thành lựa chọn. Chưa nghe trực tiếp kiểm chứng file MP3. Từ khóa và tóm tắt không phải transcript nguyên văn.
+- Bài 03: CD1 Track 024–030, trang in 79–81; lời bài nghe trang 333–334; đáp án trang 348–349. Câu hỏi trắc nghiệm tự biên soạn dựa trên nội dung nghe; chuyển tranh, nối và điền khuyết thành lựa chọn. Chưa nghe trực tiếp kiểm chứng file MP3. Từ khóa và tóm tắt không phải transcript nguyên văn.
+- Bài 04: CD1 Track 034–041, trang in 99–101; lời bài nghe trang 334–335; đáp án trang 350. Câu hỏi trắc nghiệm tự biên soạn dựa trên nội dung nghe; chuyển tranh, nối và điền khuyết thành lựa chọn. Chưa nghe trực tiếp kiểm chứng file MP3. Từ khóa và tóm tắt không phải transcript nguyên văn.
+- Bài 05: CD1 Track 045–052, trang in 119–121; lời bài nghe trang 335–336; đáp án trang 351. Câu hỏi trắc nghiệm tự biên soạn dựa trên nội dung nghe; chuyển tranh, nối và điền khuyết thành lựa chọn. Chưa nghe trực tiếp kiểm chứng file MP3. Từ khóa và tóm tắt không phải transcript nguyên văn.
+- Bài 06: CD1 Track 056–062, trang in 139–141; lời nghe trang 336. Câu hỏi tự biên soạn theo thông tin trong lời nghe, chuyển tranh và điền khuyết sang trắc nghiệm. Chưa nghe kiểm chứng trực tiếp từng MP3; từ khóa và tóm tắt không phải transcript nguyên văn.
+- Bài 07: CD1 Track 066–072, trang in 159–161; lời nghe trang 336–337. Câu hỏi tự biên soạn theo thông tin trong lời nghe, chuyển tranh và điền khuyết sang trắc nghiệm. Chưa nghe kiểm chứng trực tiếp từng MP3; từ khóa và tóm tắt không phải transcript nguyên văn.
+- Bài 08: CD1 Track 076–081, trang in 179–181; lời nghe trang 337–338. Câu hỏi tự biên soạn theo thông tin trong lời nghe, chuyển tranh và điền khuyết sang trắc nghiệm. Chưa nghe kiểm chứng trực tiếp từng MP3; từ khóa và tóm tắt không phải transcript nguyên văn.
+- Bài 09: CD2 Track 001–006, trang in 199–201; lời nghe trang 338. Câu hỏi tự biên soạn theo thông tin trong lời nghe, chuyển tranh và điền khuyết sang trắc nghiệm. Chưa nghe kiểm chứng trực tiếp từng MP3; từ khóa và tóm tắt không phải transcript nguyên văn.
+- Bài 10: CD2 Track 010–016, trang in 219–221; lời nghe trang 339. Câu hỏi tự biên soạn theo thông tin trong lời nghe, chuyển tranh và điền khuyết sang trắc nghiệm. Chưa nghe kiểm chứng trực tiếp từng MP3; từ khóa và tóm tắt không phải transcript nguyên văn.
+- Bài 11: CD2 Track 020–025, trang in 239–241; lời nghe trang 339–340. Câu hỏi tự biên soạn dựa trên thông tin trong phần lời nghe; chuyển tranh, nối và điền khuyết thành lựa chọn. Chưa nghe xác nhận trực tiếp từng file MP3. Từ khóa và tóm tắt không phải transcript nguyên văn.
+- Bài 12: CD2 Track 029–036, trang in 259–261; lời nghe trang 340–341. Câu hỏi tự biên soạn dựa trên thông tin trong phần lời nghe; chuyển tranh, nối và điền khuyết thành lựa chọn. Chưa nghe xác nhận trực tiếp từng file MP3. Từ khóa và tóm tắt không phải transcript nguyên văn.
+- Bài 13: CD2 Track 040–045, trang in 279–281; lời nghe trang 341–342. Câu hỏi tự biên soạn dựa trên thông tin trong phần lời nghe; chuyển tranh, nối và điền khuyết thành lựa chọn. Chưa nghe xác nhận trực tiếp từng file MP3. Từ khóa và tóm tắt không phải transcript nguyên văn.
+- Bài 14: CD2 Track 049–055, trang in 299–301; lời nghe trang 342–343. Câu hỏi tự biên soạn dựa trên thông tin trong phần lời nghe; chuyển tranh, nối và điền khuyết thành lựa chọn. Chưa nghe xác nhận trực tiếp từng file MP3. Từ khóa và tóm tắt không phải transcript nguyên văn.
+- Bài 15: CD2 Track 059–066, trang in 319–321; lời nghe trang 343–345. Câu hỏi tự biên soạn dựa trên thông tin trong phần lời nghe; chuyển tranh, nối và điền khuyết thành lựa chọn. Chưa nghe xác nhận trực tiếp từng file MP3. Từ khóa và tóm tắt không phải transcript nguyên văn.
