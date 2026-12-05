@@ -60,6 +60,14 @@ extra:
 
 nav:
   - Trang chủ: index.md
+  - Nhập môn:
+      - Tiếng Hàn và chữ Hangeul: intro/index.md
+      - 01 - Nguyên âm: intro/vowels.md
+      - 02 - Phụ âm: intro/consonants.md
+      - 03 - Ghép âm tiết: intro/syllables.md
+      - 04 - Phụ âm cuối (받침): intro/batchim.md
+      - 05 - Cấu trúc câu: intro/sentence.md
+      - 06 - Luyện tập: intro/practice.md
   - Bài học:
       - Bài 01 - 소개: lessons/bai-01.md
       - Bài 02 - 학교: lessons/bai-02.md

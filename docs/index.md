@@ -14,9 +14,9 @@ Website học **Tiếng Hàn Tổng Hợp dành cho người Việt - Quyển 1*
 
     ---
 
-    Học lần lượt từ Bài 01 đến Bài 15 theo đúng lộ trình sơ cấp.
+    Người mới bắt đầu với chữ Hangeul, ghép âm tiết và 받침; sau đó học lần lượt Bài 01–15.
 
-    [Vào Bài 01](lessons/bai-01.md)
+    [Học nhập môn](intro/index.md) · [Vào Bài 01](lessons/bai-01.md)
 
 -   **Danh sách bài học**
 
@@ -38,11 +38,12 @@ Website học **Tiếng Hàn Tổng Hợp dành cho người Việt - Quyển 1*
 
 ## Cách học gợi ý
 
-1. Học từ vựng của bài.
-2. Đọc phần ngữ pháp và ví dụ.
-3. Luyện mẫu câu và hội thoại.
-4. Làm bài tập ở cuối bài.
-5. Ôn lại các cấu trúc trong phần ngữ pháp trọng tâm.
+1. Nếu chưa biết chữ Hàn, học [Nhập môn Hangeul](intro/index.md).
+2. Học từ vựng của bài.
+3. Đọc phần ngữ pháp và ví dụ.
+4. Luyện mẫu câu và hội thoại.
+5. Làm bài tập ở cuối bài.
+6. Ôn lại các cấu trúc trong phần ngữ pháp trọng tâm.
 
 ## Danh sách bài học
 
