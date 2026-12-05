@@ -23,7 +23,8 @@ Nguồn định hướng: Tiếng Hàn Tổng Hợp Dành Cho Người Việt Na
 ## Việc còn lại
 
 - [ ] Đối chiếu từng cấu trúc, từng ví dụ và đáp án với giáo trình.
-- [ ] Đối chiếu từ vựng cơ bản và từ mới cuối bài của cả 15 bài.
+- [x] Rà soát các bảng từ vựng cơ bản và từ mới cuối bài của 15 bài theo phạm vi ba đợt dưới đây.
+- [ ] Kiểm tra lại độ đầy đủ từng mục từ và các biểu hiện hội thoại trong giáo trình.
 - [ ] Kiểm tra build MkDocs và các liên kết nội bộ.
 - [ ] Hangeul và nhập môn.
 - [ ] Luyện nghe, phát âm, nói, đọc, viết, văn hóa.
@@ -44,7 +45,7 @@ Nguồn định hướng: Tiếng Hàn Tổng Hợp Dành Cho Người Việt Na
 
 - [x] Đợt 1: các trang nêu trên của Bài 01–05.
 - [x] Đợt 2: các trang nêu dưới đây của Bài 06–10.
-- [ ] Đợt 3: Bài 11–15.
+- [x] Đợt 3: các trang nêu dưới đây của Bài 11–15.
 - [ ] Kiểm tra thêm từ xuất hiện trong hội thoại, bài tập và phụ lục toàn sách.
 - [ ] Kiểm tra build và giao diện sau khi merge.
 
@@ -63,3 +64,25 @@ Nguồn định hướng: Tiếng Hàn Tổng Hợp Dành Cho Người Việt Na
 | Lũy kế hai đợt | | 440 |
 
 Chưa đối chiếu toàn bộ hội thoại, bài tập hoặc phụ lục. Chưa chạy build cho đợt này.
+
+## Phase 1 — Đối chiếu từ vựng (đợt 3)
+
+Đối chiếu trực tiếp các trang từ vựng cơ bản và từ mới cuối bài trong giáo trình PDF. Giữ nguyên từ vựng hiện có, bổ sung các mục chưa có trong tab Từ vựng và tự diễn đạt nghĩa. Số trang là số in trên sách.
+
+| Bài | Trang sách đối chiếu | Mục từ thêm |
+|---|---|---:|
+| 11 | 232, 250 | 46 |
+| 12 | 252–253, 270 | 43 |
+| 13 | 272, 290 | 52 |
+| 14 | 292–293, 310 | 65 |
+| 15 | 312–313, 330 | 48 |
+| Tổng đợt 3 | | 254 |
+| Lũy kế ba đợt | | 694 |
+
+- [x] Bổ sung lưu ý về nhiệt độ, đơn vị tuổi và tần suất phủ định.
+- [ ] Kiểm tra các biểu hiện hội thoại (đặc biệt mẫu câu gọi điện Bài 12), ví dụ, bài tập và phụ lục toàn sách; chưa xác nhận đầy đủ tuyệt đối từng mục từ.
+- [ ] Kiểm tra build và hiển thị sau khi merge.
+
+## Bước tiếp theo
+
+Phase 2: Nhập môn tiếng Hàn và Hangeul, đối chiếu phần mở đầu giáo trình; giữ cấu trúc MkDocs hiện tại.

@@ -49,6 +49,76 @@ vietnamese: "Giao thông"
     | 걷다 | đi bộ |
     | 걸리다 | mất thời gian |
 
+    ## Phương tiện và từ để hỏi (bổ sung)
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 오토바이 | xe máy |
+    | 배 | tàu, thuyền |
+    | 자전거 | xe đạp |
+    | 전차 | tàu điện |
+    | 세옴 | xe ôm (cách gọi phiên âm trong giáo trình) |
+    | 시클로 | xích lô |
+    | 어떻게 | như thế nào |
+    | 얼마나 | bao nhiêu, bao lâu |
+    | 언제 | khi nào |
+    | 왜 | tại sao |
+
+    ## Giao thông công cộng
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 모범택시 | taxi cao cấp |
+    | 개인택시 | taxi cá nhân |
+    | 요금 | cước phí |
+    | 버스 정류장 | điểm dừng xe buýt |
+    | 정거장 | trạm dừng |
+    | 고속버스 | xe khách cao tốc |
+    | 시내버스 | xe buýt nội thành |
+    | 버스 터미널 | bến xe khách |
+    | 교통 카드 | thẻ giao thông |
+    | 마을버스 | xe buýt tuyến địa phương |
+    | 매표소 | quầy vé |
+    | 지하철역 | ga tàu điện ngầm |
+    | 지하철 노선도 | sơ đồ tuyến tàu điện ngầm |
+    | 기차역 | ga tàu hỏa |
+
+    ## Đường sá và cụm từ di chuyển
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 주차장 | bãi đỗ xe |
+    | 주유소 | trạm xăng |
+    | 횡단보도 | vạch qua đường |
+    | 육교 | cầu đi bộ vượt đường |
+    | 지하도 | đường hầm qua đường |
+    | 신호등 | đèn giao thông |
+    | 고속도로 | đường cao tốc |
+    | 도로 | đường bộ |
+    | 길이 막히다 | tắc đường |
+    | 시간이 걸리다 | mất thời gian |
+    | 교통사고가 나다 | xảy ra tai nạn giao thông |
+
+    ## Từ mới cuối bài (새 단어) — bổ sung
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 간식 | bữa phụ, đồ ăn vặt |
+    | 남산 | núi Namsan |
+    | 노랗다 | có màu vàng |
+    | 리무진 버스 | xe buýt limousine, thường phục vụ sân bay |
+    | 빨갛다 | có màu đỏ |
+    | 시내 | nội thành |
+    | 야경 | cảnh đêm |
+    | 요리 학원 | trung tâm dạy nấu ăn |
+    | 지각하다 | đến muộn |
+    | 파랗다 | có màu xanh lam |
+    | 편의점 | cửa hàng tiện lợi |
+    | 학생회관 | nhà sinh hoạt sinh viên |
+    | KTX | tàu cao tốc KTX |
+
+    *Đối chiếu giáo trình Tiếng Hàn Tổng Hợp Sơ cấp 1, trang sách 312–313, 330.*
+
 === "Ngữ pháp"
 
     ## 1. 에서 ... 까지

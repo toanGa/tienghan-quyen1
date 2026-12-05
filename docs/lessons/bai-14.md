@@ -48,6 +48,91 @@ vietnamese: "Sở thích"
     | 매일 | mỗi ngày |
     | 주말마다 | mỗi cuối tuần |
 
+    ## Môn thể thao (bổ sung)
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 배구 | bóng chuyền |
+    | 야구 | bóng chày |
+    | 족구 | bóng chuyền bằng chân |
+    | 탁구 | bóng bàn |
+    | 배드민턴 | cầu lông |
+    | 태권도 | Taekwondo |
+    | 골프 | golf |
+    | 스키 | trượt tuyết |
+    | 요가 | yoga |
+    | 마라톤 | chạy marathon |
+    | 스케이트 | trượt băng |
+    | 볼링 | bowling |
+    | 조깅 | chạy bộ |
+
+    ## Hoạt động, tần suất và khả năng
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 책 읽기 | đọc sách |
+    | 그림 그리기 | vẽ tranh |
+    | 영화 보기 | xem phim |
+    | 우표 수집 | sưu tập tem |
+    | 우표 모으기 | sưu tập tem |
+    | 컴퓨터 게임하기 | chơi trò chơi máy tính |
+    | 항상 | luôn luôn |
+    | 언제나 | lúc nào cũng |
+    | 거의 안 | hầu như không |
+    | 전혀 | hoàn toàn (thường đi với phủ định) |
+    | 잘하다 | làm giỏi |
+    | 못하다 | không làm được, làm không giỏi |
+    | 보통이다 | ở mức bình thường |
+    | 조금 하다 | làm được một chút |
+
+    ## Từ mới cuối bài (새 단어) — bổ sung
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 가곡 | ca khúc |
+    | 가요 | ca khúc phổ thông |
+    | 걱정하다 | lo lắng |
+    | 건강 | sức khỏe |
+    | 걷다 | đi bộ |
+    | 경기 | trận đấu |
+    | 경치 | phong cảnh |
+    | 고등학교 | trường THPT |
+    | 기초 | cơ sở |
+    | 도시락 | cơm hộp |
+    | 동아리 | câu lạc bộ |
+    | 디지털카메라 | máy ảnh kỹ thuật số |
+    | 만화책 | truyện tranh |
+    | 묻다 | hỏi |
+    | 믿다 | tin tưởng |
+    | 사진을 찍다 | chụp ảnh |
+    | 소설책 | tiểu thuyết |
+    | 아침마다 | mỗi sáng |
+    | 앞으로 | từ nay về sau, về phía trước |
+    | 어렵다 | khó |
+    | 얼마나 | bao nhiêu |
+    | 오토바이 | xe máy |
+    | 운전하다 | lái xe |
+    | 유럽 | châu Âu |
+    | 자막 | phụ đề |
+    | 정도 | mức độ, khoảng |
+    | 주로 | chủ yếu |
+    | 준비물 | đồ cần chuẩn bị |
+    | 채팅하다 | trò chuyện trực tuyến |
+    | 치다 | đánh, chơi (thể thao hoặc nhạc cụ) |
+    | 타다 | đi xe, cưỡi |
+    | 통역하다 | phiên dịch |
+    | 특기 | sở trường |
+    | 피아노 | đàn piano |
+    | 하늘 | bầu trời |
+    | 한글 | chữ Hangeul |
+    | 해외여행 | du lịch nước ngoài |
+    | 혼자 | một mình |
+
+    !!! tip "Tần suất phủ định"
+        `거의 안 해요` là hầu như không làm; `전혀 안 해요` là hoàn toàn không làm.
+
+    *Đối chiếu giáo trình Tiếng Hàn Tổng Hợp Sơ cấp 1, trang sách 292–293, 310.*
+
 === "Ngữ pháp"
 
     ## 1. -(으)ㄹ 수 있다/없다
