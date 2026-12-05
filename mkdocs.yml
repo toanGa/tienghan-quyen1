@@ -60,9 +60,11 @@ extra:
 
 extra_css:
   - stylesheets/korean-audio.css
+  - stylesheets/listening-quiz.css
 
 extra_javascript:
   - javascripts/korean-audio.js
+  - javascripts/listening-quiz.js
 
 nav:
   - Trang chủ: index.md
