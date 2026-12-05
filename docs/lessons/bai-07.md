@@ -70,6 +70,67 @@ description: "Hỏi giá, mua hàng, sử dụng số đếm và nói mong muố
     | 9 | 아홉 |
     | 10 | 열 |
 
+    ## Danh từ đơn vị và số đếm bổ sung
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 사람 | người |
+    | 마리 | con (động vật) |
+    | 잔 | ly, tách |
+    | 대 | chiếc (xe, máy) |
+    | 켤레 | đôi (giày, tất) |
+    | 여러 | nhiều, vài |
+    | 하나 | một |
+    | 둘 | hai |
+    | 셋 | ba |
+    | 넷 | bốn |
+    | 스물 | hai mươi |
+    | 스물하나 | hai mươi mốt |
+
+    ## Hàng hóa và giao tiếp mua sắm
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 과일 | trái cây |
+    | 채소 | rau củ |
+    | 음료수 | đồ uống |
+    | 바지 | quần |
+    | 치마 | váy |
+    | 구두 | giày da, giày kiểu tây |
+    | 모자 | mũ |
+    | 손님 | khách hàng |
+    | 주인 | chủ cửa hàng |
+    | 어서 오세요 | xin mời vào |
+    | 너무 비싸요 | đắt quá |
+    | 깎아 주세요 | xin giảm giá |
+    | 싸게 해 주세요 | xin bán rẻ hơn |
+
+    ## Từ mới cuối bài (새 단어) — bổ sung
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 과자 | bánh, đồ ăn vặt |
+    | 귤 | quýt |
+    | 디자인 | thiết kế |
+    | 마트 | siêu thị |
+    | 망고 | xoài |
+    | 문구점 | cửa hàng văn phòng phẩm |
+    | 생선 | cá (thực phẩm) |
+    | 서점 | hiệu sách |
+    | 세일 | đợt giảm giá |
+    | 소설책 | tiểu thuyết |
+    | 수박 | dưa hấu |
+    | 전자상가 | khu bán đồ điện tử |
+    | 주스 | nước ép |
+    | 카메라 | máy ảnh |
+    | 티셔츠 | áo phông |
+    | 필통 | hộp bút |
+
+    !!! tip "Số trước danh từ đơn vị"
+        `스물` đổi thành `스무` trước đơn vị (스무 잔); `스물하나` thành `스물한` (스물한 잔).
+
+    *Đối chiếu giáo trình Tiếng Hàn Tổng Hợp Sơ cấp 1, trang sách 152–153, 170.*
+
 === "Ngữ pháp"
 
     ## 1. -고 싶어요
