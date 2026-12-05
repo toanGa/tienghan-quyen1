@@ -101,3 +101,14 @@ Chưa đối chiếu toàn bộ hội thoại, bài tập hoặc phụ lục. Ch
 ## Bước tiếp theo
 
 Phase 3: phát âm theo từng bài và luyện nghe; ưu tiên nguồn audio hợp pháp hoặc tự biên soạn/tạo âm thanh mới.
+
+
+## Phase 3 — Khung luyện nghe và phát âm
+
+- [x] Bảng mapping 153 track theo hai đĩa, từ đối chiếu số track trước đó.
+- [x] Trình phát HTML5, lựa chọn MP3 cá nhân, tốc độ và nghe lại, hỗ trợ đường dẫn audio cùng repo.
+- [x] Bổ sung phần phát âm và luyện nghe cho 15 bài (ví dụ và nhiệm vụ luyện tập tự biên soạn theo chủ đề, chưa xác nhận từng chủ điểm với trang sách).
+- [ ] Nghe xác nhận nội dung từng MP3 và mapping; đối chiếu chính xác chủ điểm phát âm từng bài.
+- [ ] Quyền phân phối audio; chưa đưa MP3 lên repo public.
+- [ ] Transcript, câu hỏi và đáp án đúng theo audio hoặc tự biên soạn cho audio mới.
+- [ ] Kiểm thử build, desktop/mobile và playback.

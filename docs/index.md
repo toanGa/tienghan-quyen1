@@ -50,7 +50,7 @@ Từ những chữ Hangeul đầu tiên đến giao tiếp cơ bản trong cuộ
 
     ---
 
-    Học 15 chủ đề theo trình tự, mỗi bài có sáu tab: từ vựng, ngữ pháp, mẫu câu, hội thoại, luyện tập và tổng kết.
+    Học 15 chủ đề theo trình tự, mỗi bài có từ vựng, ngữ pháp, mẫu câu, hội thoại, phát âm, luyện nghe, luyện tập và tổng kết.
 
     [Danh sách 15 bài](#danh-sach-bai-hoc)
 
@@ -184,8 +184,12 @@ Chọn nhóm cần ôn hoặc sử dụng ô tìm kiếm ở đầu website đ�
 
 </div>
 
+[Luyện nghe và phát âm – 153 track tham chiếu](listening/index.md){ .md-button .md-button--primary }
+
+Chọn MP3 cá nhân để luyện nghe ngay trong trình duyệt.
+
 ??? note "Các nội dung dự kiến bổ sung"
-    - Phát âm theo từng bài và luyện nghe có audio.
+    - Kiểm chứng mapping bằng cách nghe từng track; bổ sung bài nghe hiểu và đáp án.
     - Luyện nói, đọc, viết và văn hóa.
     - Bài tập mở rộng, flashcard và bài tập tương tác.
 

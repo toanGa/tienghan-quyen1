@@ -188,6 +188,30 @@ vietnamese: "Sinh hoạt hằng ngày"
 
     B: 네, 갑니다.
 
+=== "Phát âm"
+
+    ## Âm mũi — luyện tập bổ trợ
+
+    Khi âm cuối ㄱ, ㄷ, ㅂ gặp ㄴ hoặc ㅁ, chúng thường chuyển thành ㅇ, ㄴ, ㅁ.
+
+    **Ví dụ tự biên soạn:** 먹는 [멍는]; 받는 [반는]; 입는 [임는].
+
+    Nghe track phát âm của bài, sau đó đọc chậm từng âm tiết rồi đọc liền. So sánh cách đọc với mẫu audio. Chủ điểm bổ trợ này chưa được xác nhận khớp chính xác nội dung track.
+
+    <div class="korean-audio" data-start="31" data-end="33"><p>Track 031–033. Chọn MP3 cá nhân để nghe; không tải file lên máy chủ.</p></div>
+
+=== "Luyện nghe"
+
+    ## Nghe theo chủ đề: Sinh hoạt hằng ngày
+
+    Track in sách (đĩa 1): 024–030. Tên file MP3 dự kiến: 024–030.
+
+    <div class="korean-audio" data-start="24" data-end="30"><p>Track 024–030. Chọn MP3 cá nhân để nghe; không tải file lên máy chủ.</p></div>
+
+    **Thực hành:** nghe lần đầu để nhận diện bối cảnh, lần hai ghi từ khóa và thông tin chính, lần ba đối chiếu bài nghe trong giáo trình. Hãy ghi lại ba từ nghe được và một câu hoàn chỉnh nếu có thể.
+
+    [Hướng dẫn chọn MP3 và bảng mapping](../listening/index.md). Chưa có transcript và đáp án xác thực theo từng file.
+
 === "Luyện tập"
 
     1. Đặt 5 câu với 을/를.

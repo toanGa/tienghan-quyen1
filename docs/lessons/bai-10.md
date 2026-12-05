@@ -195,6 +195,30 @@ vietnamese: "Gia đình"
 
     B: 스무 살이에요.
 
+=== "Phát âm"
+
+    ## Phụ âm cuối và nối âm — luyện tập bổ trợ
+
+    Phân biệt cách đọc cuối từ và cách nối âm với tiểu từ bắt đầu bằng nguyên âm.
+
+    **Ví dụ tự biên soạn:** 옷 [옫] / 옷이 [오시]; 밥 [밥] / 밥을 [바블].
+
+    Nghe track phát âm của bài, sau đó đọc chậm từng âm tiết rồi đọc liền. So sánh cách đọc với mẫu audio. Chủ điểm bổ trợ này chưa được xác nhận khớp chính xác nội dung track.
+
+    <div class="korean-audio" data-start="101" data-end="103"><p>Track 101–103. Chọn MP3 cá nhân để nghe; không tải file lên máy chủ.</p></div>
+
+=== "Luyện nghe"
+
+    ## Nghe theo chủ đề: Gia đình
+
+    Track in sách (đĩa 2): 010–016. Tên file MP3 dự kiến: 094–100.
+
+    <div class="korean-audio" data-start="94" data-end="100"><p>Track 094–100. Chọn MP3 cá nhân để nghe; không tải file lên máy chủ.</p></div>
+
+    **Thực hành:** nghe lần đầu để nhận diện bối cảnh, lần hai ghi từ khóa và thông tin chính, lần ba đối chiếu bài nghe trong giáo trình. Hãy ghi lại ba từ nghe được và một câu hoàn chỉnh nếu có thể.
+
+    [Hướng dẫn chọn MP3 và bảng mapping](../listening/index.md). Chưa có transcript và đáp án xác thực theo từng file.
+
 === "Luyện tập"
 
     1. Giới thiệu gia đình của bạn bằng 5 câu.

@@ -179,6 +179,30 @@ vietnamese: "Trường học"
 
     B: 책상 위에 있습니다.
 
+=== "Phát âm"
+
+    ## Âm căng — luyện tập bổ trợ
+
+    Giữ cơ quan phát âm căng, không cố thêm hơi. So sánh phụ âm thường và căng.
+
+    **Ví dụ tự biên soạn:** 가 / 까; 다 / 따; 바 / 빠.
+
+    Nghe track phát âm của bài, sau đó đọc chậm từng âm tiết rồi đọc liền. So sánh cách đọc với mẫu audio. Chủ điểm bổ trợ này chưa được xác nhận khớp chính xác nội dung track.
+
+    <div class="korean-audio" data-start="21" data-end="23"><p>Track 021–023. Chọn MP3 cá nhân để nghe; không tải file lên máy chủ.</p></div>
+
+=== "Luyện nghe"
+
+    ## Nghe theo chủ đề: Trường học
+
+    Track in sách (đĩa 1): 014–020. Tên file MP3 dự kiến: 014–020.
+
+    <div class="korean-audio" data-start="14" data-end="20"><p>Track 014–020. Chọn MP3 cá nhân để nghe; không tải file lên máy chủ.</p></div>
+
+    **Thực hành:** nghe lần đầu để nhận diện bối cảnh, lần hai ghi từ khóa và thông tin chính, lần ba đối chiếu bài nghe trong giáo trình. Hãy ghi lại ba từ nghe được và một câu hoàn chỉnh nếu có thể.
+
+    [Hướng dẫn chọn MP3 và bảng mapping](../listening/index.md). Chưa có transcript và đáp án xác thực theo từng file.
+
 === "Luyện tập"
 
     1. Đặt 5 câu với 이것/그것/저것.

@@ -184,6 +184,30 @@ vietnamese: "Thời tiết"
 
     B: 네, 그리고 추울 거예요.
 
+=== "Phát âm"
+
+    ## Căng hóa trong cụm từ — luyện tập bổ trợ
+
+    Luyện đọc phụ âm căng sau 받침, chú ý không phải mọi ranh giới từ đều giống nhau.
+
+    **Ví dụ tự biên soạn:** 춥다 [춥따]; 덥다 [덥따]; 맑다 [막따].
+
+    Nghe track phát âm của bài, sau đó đọc chậm từng âm tiết rồi đọc liền. So sánh cách đọc với mẫu audio. Chủ điểm bổ trợ này chưa được xác nhận khớp chính xác nội dung track.
+
+    <div class="korean-audio" data-start="110" data-end="112"><p>Track 110–112. Chọn MP3 cá nhân để nghe; không tải file lên máy chủ.</p></div>
+
+=== "Luyện nghe"
+
+    ## Nghe theo chủ đề: Thời tiết
+
+    Track in sách (đĩa 2): 020–025. Tên file MP3 dự kiến: 104–109.
+
+    <div class="korean-audio" data-start="104" data-end="109"><p>Track 104–109. Chọn MP3 cá nhân để nghe; không tải file lên máy chủ.</p></div>
+
+    **Thực hành:** nghe lần đầu để nhận diện bối cảnh, lần hai ghi từ khóa và thông tin chính, lần ba đối chiếu bài nghe trong giáo trình. Hãy ghi lại ba từ nghe được và một câu hoàn chỉnh nếu có thể.
+
+    [Hướng dẫn chọn MP3 và bảng mapping](../listening/index.md). Chưa có transcript và đáp án xác thực theo từng file.
+
 === "Luyện tập"
 
     1. Viết 5 câu về thời tiết hôm nay.

@@ -246,6 +246,30 @@ description: "Gọi món, nói về đồ ăn, khẩu vị và dùng cấu trúc
     A: 물을 마시세요.  
     B: 네, 감사합니다.
 
+=== "Phát âm"
+
+    ## Căng hóa — luyện tập bổ trợ
+
+    Sau một số âm cuối, phụ âm đầu ㄱ, ㄷ, ㅂ, ㅅ, ㅈ được đọc căng.
+
+    **Ví dụ tự biên soạn:** 국밥 [국빱]; 식당 [식땅]; 떡볶이 [떡뽀끼].
+
+    Nghe track phát âm của bài, sau đó đọc chậm từng âm tiết rồi đọc liền. So sánh cách đọc với mẫu audio. Chủ điểm bổ trợ này chưa được xác nhận khớp chính xác nội dung track.
+
+    <div class="korean-audio" data-start="82" data-end="84"><p>Track 082–084. Chọn MP3 cá nhân để nghe; không tải file lên máy chủ.</p></div>
+
+=== "Luyện nghe"
+
+    ## Nghe theo chủ đề: Thức ăn
+
+    Track in sách (đĩa 1): 076–081. Tên file MP3 dự kiến: 076–081.
+
+    <div class="korean-audio" data-start="76" data-end="81"><p>Track 076–081. Chọn MP3 cá nhân để nghe; không tải file lên máy chủ.</p></div>
+
+    **Thực hành:** nghe lần đầu để nhận diện bối cảnh, lần hai ghi từ khóa và thông tin chính, lần ba đối chiếu bài nghe trong giáo trình. Hãy ghi lại ba từ nghe được và một câu hoàn chỉnh nếu có thể.
+
+    [Hướng dẫn chọn MP3 và bảng mapping](../listening/index.md). Chưa có transcript và đáp án xác thực theo từng file.
+
 === "Luyện tập"
 
     ## 1. Đổi sang phủ định

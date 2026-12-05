@@ -186,6 +186,30 @@ vietnamese: "Giao thông"
 
     B: 학교 앞에서 내려야 해요.
 
+=== "Phát âm"
+
+    ## Âm bật hơi và ôn tập — luyện tập bổ trợ
+
+    Ôn kết hợp ㅎ với phụ âm thường và phân biệt với âm căng.
+
+    **Ví dụ tự biên soạn:** 입학 [이팍]; 좋고 [조코]; 막히다 [마키다].
+
+    Nghe track phát âm của bài, sau đó đọc chậm từng âm tiết rồi đọc liền. So sánh cách đọc với mẫu audio. Chủ điểm bổ trợ này chưa được xác nhận khớp chính xác nội dung track.
+
+    <div class="korean-audio" data-start="151" data-end="153"><p>Track 151–153. Chọn MP3 cá nhân để nghe; không tải file lên máy chủ.</p></div>
+
+=== "Luyện nghe"
+
+    ## Nghe theo chủ đề: Giao thông
+
+    Track in sách (đĩa 2): 059–066. Tên file MP3 dự kiến: 143–150.
+
+    <div class="korean-audio" data-start="143" data-end="150"><p>Track 143–150. Chọn MP3 cá nhân để nghe; không tải file lên máy chủ.</p></div>
+
+    **Thực hành:** nghe lần đầu để nhận diện bối cảnh, lần hai ghi từ khóa và thông tin chính, lần ba đối chiếu bài nghe trong giáo trình. Hãy ghi lại ba từ nghe được và một câu hoàn chỉnh nếu có thể.
+
+    [Hướng dẫn chọn MP3 và bảng mapping](../listening/index.md). Chưa có transcript và đáp án xác thực theo từng file.
+
 === "Luyện tập"
 
     1. Viết 5 câu về cách bạn đi học hoặc đi làm.

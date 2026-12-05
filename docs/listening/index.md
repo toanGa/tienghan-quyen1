@@ -1,0 +1,47 @@
+# Luyện nghe và phát âm
+
+Bộ audio tham chiếu: giáo trình Tiếng Hàn Tổng Hợp Sơ cấp 1. Có 153 track đánh số liên tục trong bộ MP3 cá nhân; sách đánh số lại ở đĩa 2. Bảng dưới là mapping theo số thứ tự đã đối chiếu trước đó, **chưa nghe xác nhận nội dung từng track**.
+
+## Cách sử dụng
+
+1. Giải nén bộ audio MP3 trên thiết bị.
+2. Chọn các file MP3 trong trình phát (có thể chọn cả 153 file).
+3. Chọn track cần nghe, tốc độ và phát. File được đọc trực tiếp trong trình duyệt, không gửi lên máy chủ. Khi chuyển trang có thể cần chọn lại.
+4. Mở bài tương ứng và đối chiếu bài tập trong giáo trình của bạn.
+
+!!! note "Nguồn audio"
+    Website chưa lưu audio gốc công khai. Nếu có quyền phân phối, quản trị viên có thể đặt các file đúng tên trong docs/assets/audio/. Trình phát hỗ trợ thử nguồn đó khi người học bấm nút tương ứng.
+
+## Nghe theo track
+
+<div class="korean-audio" data-start="1" data-end="153"><p>Track 001–153. Chọn MP3 cá nhân để nghe; không tải file lên máy chủ.</p></div>
+
+## Bảng mapping
+
+| Bài | Đĩa | Track nghe in sách | MP3 nghe | Track phát âm in sách | MP3 phát âm |
+|---|---:|---|---|---|---|
+| [Nhập môn](../intro/index.md) | 1 | — | — | 001–004 | 001–004 |
+| [Bài 01 – Giới thiệu](../lessons/bai-01.md) | 1 | 005–010 | 005–010 | 011–013 | 011–013 |
+| [Bài 02 – Trường học](../lessons/bai-02.md) | 1 | 014–020 | 014–020 | 021–023 | 021–023 |
+| [Bài 03 – Sinh hoạt hằng ngày](../lessons/bai-03.md) | 1 | 024–030 | 024–030 | 031–033 | 031–033 |
+| [Bài 04 – Ngày và thứ](../lessons/bai-04.md) | 1 | 034–041 | 034–041 | 042–044 | 042–044 |
+| [Bài 05 – Công việc trong ngày](../lessons/bai-05.md) | 1 | 045–052 | 045–052 | 053–055 | 053–055 |
+| [Bài 06 – Cuối tuần](../lessons/bai-06.md) | 1 | 056–062 | 056–062 | 063–065 | 063–065 |
+| [Bài 07 – Mua sắm](../lessons/bai-07.md) | 1 | 066–072 | 066–072 | 073–075 | 073–075 |
+| [Bài 08 – Thức ăn](../lessons/bai-08.md) | 1 | 076–081 | 076–081 | 082–084 | 082–084 |
+| [Bài 09 – Nhà cửa](../lessons/bai-09.md) | 2 | 001–006 | 085–090 | 007–009 | 091–093 |
+| [Bài 10 – Gia đình](../lessons/bai-10.md) | 2 | 010–016 | 094–100 | 017–019 | 101–103 |
+| [Bài 11 – Thời tiết](../lessons/bai-11.md) | 2 | 020–025 | 104–109 | 026–028 | 110–112 |
+| [Bài 12 – Điện thoại](../lessons/bai-12.md) | 2 | 029–036 | 113–120 | 037–039 | 121–123 |
+| [Bài 13 – Sinh nhật](../lessons/bai-13.md) | 2 | 040–045 | 124–129 | 046–048 | 130–132 |
+| [Bài 14 – Sở thích](../lessons/bai-14.md) | 2 | 049–055 | 133–139 | 056–058 | 140–142 |
+| [Bài 15 – Giao thông](../lessons/bai-15.md) | 2 | 059–066 | 143–150 | 067–069 | 151–153 |
+
+## Cách luyện nghe
+
+- Lần 1: nghe để xác định tình huống và chủ đề.
+- Lần 2: ghi lại từ khóa, số liệu, tên riêng hoặc thông tin chính.
+- Lần 3: đối chiếu câu hỏi và đáp án trong giáo trình cá nhân; nghe lại phần chưa rõ.
+- Phát âm: nghe mẫu, tạm dừng, bắt chước rồi đọc thành tiếng.
+
+Các bài tập tự biên soạn trong website không phải transcript hay đáp án của audio gốc.
