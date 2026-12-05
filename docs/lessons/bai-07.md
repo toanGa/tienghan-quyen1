@@ -1,12 +1,12 @@
 ---
-title: "Bài 07 - 물건 사기 (1) (Mua sắm 1)"
+title: "Bài 07 - 물건 사기 (Mua sắm)"
 lesson: 7
-korean: "물건 사기 (1)"
-vietnamese: "Mua sắm (1)"
+korean: "물건 사기"
+vietnamese: "Mua sắm"
 description: "Hỏi giá, mua hàng, sử dụng số đếm và nói mong muốn mua sắm."
 ---
 
-# Bài 07 - 물건 사기 (1)
+# Bài 07 - 물건 사기
 
 !!! abstract "Mục tiêu bài học"
     Sau bài này, bạn có thể hỏi giá, mua đồ trong cửa hàng, sử dụng số đếm thuần Hàn và nói mình muốn mua gì bằng `-고 싶어요`.

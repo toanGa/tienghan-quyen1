@@ -1,11 +1,11 @@
 ---
-title: "Bài 12 - 전화 (1) (Điện thoại)"
+title: "Bài 12 - 전화 (Điện thoại)"
 lesson: 12
-korean: "전화 (1)"
+korean: "전화"
 vietnamese: "Điện thoại"
 ---
 
-# Bài 12 - 전화 (1) (Điện thoại)
+# Bài 12 - 전화 (Điện thoại)
 
 !!! abstract "Mục tiêu bài học"
     Sau bài này, bạn có thể gọi điện thoại, tìm người nghe máy, để lại lời nhắn và nói ý định gọi điện.

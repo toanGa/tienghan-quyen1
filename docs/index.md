@@ -54,15 +54,15 @@ Website học **Tiếng Hàn Tổng Hợp dành cho người Việt - Quyển 1*
 | [Bài 04](lessons/bai-04.md) | 날짜와 요일 - Ngày và thứ | Thứ trong tuần, ngày tháng, số Hán Hàn |
 | [Bài 05](lessons/bai-05.md) | 하루 일과 - Công việc trong ngày | Lịch trình, giờ giấc, hoạt động thường ngày |
 | [Bài 06](lessons/bai-06.md) | 주말 - Cuối tuần | Quá khứ, hoạt động cuối tuần, rủ rê |
-| [Bài 07](lessons/bai-07.md) | 물건 사기 (1) - Mua sắm (1) | Hỏi giá, mua hàng, số đếm, mong muốn |
+| [Bài 07](lessons/bai-07.md) | 물건 사기 - Mua sắm | Hỏi giá, mua hàng, số đếm, mong muốn |
 | [Bài 08](lessons/bai-08.md) | 음식 - Thức ăn | Gọi món, khẩu vị, phủ định, mời/yêu cầu |
 | [Bài 09](lessons/bai-09.md) | 집 - Nhà | Đồ vật trong nhà, vị trí, sinh hoạt trong nhà |
 | [Bài 10](lessons/bai-10.md) | 가족 - Gia đình | Thành viên gia đình, tuổi, nghề nghiệp, kính ngữ |
 | [Bài 11](lessons/bai-11.md) | 날씨 - Thời tiết | Mùa, thời tiết, so sánh, dự đoán tương lai |
-| [Bài 12](lessons/bai-12.md) | 전화 (1) - Điện thoại (1) | Gọi điện, nhắn lại, mục đích gọi |
+| [Bài 12](lessons/bai-12.md) | 전화 - Điện thoại | Gọi điện, nhắn lại, mục đích gọi |
 | [Bài 13](lessons/bai-13.md) | 생일 - Sinh nhật | Chúc mừng, mời dự tiệc, đề nghị |
 | [Bài 14](lessons/bai-14.md) | 취미 - Sở thích | Sở thích, khả năng, tần suất |
-| [Bài 15](lessons/bai-15.md) | 교통 (1) - Giao thông (1) | Phương tiện, hỏi đường, lộ trình di chuyển |
+| [Bài 15](lessons/bai-15.md) | 교통 - Giao thông | Phương tiện, hỏi đường, lộ trình di chuyển |
 
 ## Ngữ pháp trọng tâm
 
