@@ -238,27 +238,270 @@ description: "Mô tả ngôi nhà, các phòng, đồ vật trong nhà và vị 
 
 === "🗣️ Phát âm"
 
-    ## Âm ㄹ — luyện tập bổ trợ
+    ## 🔊 Ba cách phát âm ㄹ
 
-    ㄹ cuối âm tiết thường là âm l; khi ㄴ và ㄹ tiếp giáp, nhiều trường hợp chuyển thành ㄹㄹ.
+    Giữa hai nguyên âm, ㄹ thường là âm vỗ đầu lưỡi nhẹ; cuối âm tiết là âm bên lưỡi gần l; hai ㄹ liền nhau tạo âm l kéo dài hơn. Luyện phân biệt theo vị trí, không đọc tất cả như r tiếng Việt.
 
-    **📝 Ví dụ tự biên soạn:** 물; 달; 신라 [실라]; 설날 [설랄].
+    **📝 Ví dụ luyện thêm:** 다리 (ㄹ giữa nguyên âm); 물 (ㄹ cuối); 빨리 (ㄹ kép).
 
-    Nghe track phát âm của bài, sau đó đọc chậm từng âm tiết rồi đọc liền. So sánh cách đọc với mẫu audio. Chủ điểm bổ trợ này chưa được xác nhận khớp chính xác nội dung track.
+    **🎯 Cách luyện:** Track 091 nghe quy tắc; 092 nghe và đọc theo; 093 đọc đoạn văn/hội thoại.
 
-    <div class="korean-audio" data-start="91" data-end="93"><p>Track 091–093. Chọn track và bấm Play để nghe trực tiếp.</p></div>
+    <div class="korean-audio" data-start="91" data-end="93"><p>Track 091–093. Bấm Play để nghe.</p></div>
+
+    *Chủ điểm và số track đối chiếu giáo trình, trang in 208; ví dụ luyện thêm.*
 
 === "🎧 Luyện nghe"
 
-    ## 🎧 Nghe theo chủ đề: Nhà cửa
+    ## 🎧 Nhà cửa — 듣기
 
-    Track in sách (đĩa 2): 001–006. Tên file MP3 dự kiến: 085–090.
+    Nghe trước khi mở phần hỗ trợ. Chọn câu trả lời rồi bấm **Kiểm tra đáp án**; có thể giảm tốc độ hoặc nghe lại từng track.
 
-    <div class="korean-audio" data-start="85" data-end="90"><p>Track 085–090. Chọn track và bấm Play để nghe trực tiếp.</p></div>
+    !!! info "📚 Đối chiếu giáo trình"
+        CD2 Track 001–006, trang in 199–201; lời nghe trang 338. Câu hỏi tự biên soạn theo thông tin trong lời nghe, chuyển tranh và điền khuyết sang trắc nghiệm. Chưa nghe kiểm chứng trực tiếp từng MP3; từ khóa và tóm tắt không phải transcript nguyên văn.
 
-    **🎯 Thực hành:** nghe lần đầu để nhận diện bối cảnh, lần hai ghi từ khóa và thông tin chính, lần ba đối chiếu bài nghe trong giáo trình. Hãy ghi lại ba từ nghe được và một câu hoàn chỉnh nếu có thể.
+    ### 🎵 Track 085 — Địa điểm và hướng đến
 
-    [🎧 Hướng dẫn luyện nghe và bảng mapping](../listening/index.md). Chưa có transcript và đáp án xác thực theo từng file.
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="85" data-end="85"><p>Track 085. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="085">
+      <fieldset class="kl-question" data-answer="1">
+        <legend>유정 đi đâu?</legend>
+        <label><input type="radio" name="l09-085-1" value="0"> Thư viện</label>
+        <label><input type="radio" name="l09-085-1" value="1"> Về nhà</label>
+        <label><input type="radio" name="l09-085-1" value="2"> Sân bay</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Về nhà.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>준영 đi đâu?</legend>
+        <label><input type="radio" name="l09-085-2" value="0"> Sân bay</label>
+        <label><input type="radio" name="l09-085-2" value="1"> Seoul</label>
+        <label><input type="radio" name="l09-085-2" value="2"> Thư viện</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Thư viện.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>지연 đi đâu?</legend>
+        <label><input type="radio" name="l09-085-3" value="0"> Sân bay</label>
+        <label><input type="radio" name="l09-085-3" value="1"> Nhà</label>
+        <label><input type="radio" name="l09-085-3" value="2"> Thư viện</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Sân bay.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>영민 đi đâu?</legend>
+        <label><input type="radio" name="l09-085-4" value="0"> Nhật Bản</label>
+        <label><input type="radio" name="l09-085-4" value="1"> Hàn Quốc</label>
+        <label><input type="radio" name="l09-085-4" value="2"> Việt Nam</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Hàn Quốc.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>정은 đi đâu?</legend>
+        <label><input type="radio" name="l09-085-5" value="0"> Busan</label>
+        <label><input type="radio" name="l09-085-5" value="1"> Hà Nội</label>
+        <label><input type="radio" name="l09-085-5" value="2"> Seoul</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Seoul.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        집 · 도서관 · 공항 · 한국 · 서울
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        유정 đi đâu: Về nhà. 준영 đi đâu: Thư viện. 지연 đi đâu: Sân bay. 영민 đi đâu: Hàn Quốc. 정은 đi đâu: Seoul.
+
+    ### 🎵 Track 086 — Tìm nhà của Mai
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="86" data-end="86"><p>Track 086. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="086">
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Hiệu thuốc nằm ở đâu?</legend>
+        <label><input type="radio" name="l09-086-6" value="0"> Cạnh trường</label>
+        <label><input type="radio" name="l09-086-6" value="1"> Cạnh công viên</label>
+        <label><input type="radio" name="l09-086-6" value="2"> Sau ngân hàng</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Cạnh công viên.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Nhà Mai nằm ở đâu so với hiệu thuốc?</legend>
+        <label><input type="radio" name="l09-086-7" value="0"> Bên trái</label>
+        <label><input type="radio" name="l09-086-7" value="1"> Cùng tòa nhà</label>
+        <label><input type="radio" name="l09-086-7" value="2"> Đối diện</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Đối diện.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Hai người hẹn làm gì?</legend>
+        <label><input type="radio" name="l09-086-8" value="0"> Ăn tối cùng nhau</label>
+        <label><input type="radio" name="l09-086-8" value="1"> Đi học</label>
+        <label><input type="radio" name="l09-086-8" value="2"> Chơi thể thao</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Ăn tối cùng nhau.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        공원 · 약국 · 건너편
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        Hiệu thuốc nằm ở đâu: Cạnh công viên. Nhà Mai nằm ở đâu so với hiệu thuốc: Đối diện. Hai người hẹn làm gì: Ăn tối cùng nhau.
+
+    ### 🎵 Track 087 — Bố trí căn nhà
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="87" data-end="87"><p>Track 087. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="087">
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Phòng vệ sinh ở phía nào so với phòng ngủ chính?</legend>
+        <label><input type="radio" name="l09-087-9" value="0"> Bên phải</label>
+        <label><input type="radio" name="l09-087-9" value="1"> Phía trước</label>
+        <label><input type="radio" name="l09-087-9" value="2"> Bên trái</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Bên trái.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Phòng khách có gì?</legend>
+        <label><input type="radio" name="l09-087-10" value="0"> Ti vi và bàn</label>
+        <label><input type="radio" name="l09-087-10" value="1"> Chỉ ti vi</label>
+        <label><input type="radio" name="l09-087-10" value="2"> Chỉ giường</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Ti vi và bàn.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Phòng học ở đâu so với cửa?</legend>
+        <label><input type="radio" name="l09-087-11" value="0"> Bên phải</label>
+        <label><input type="radio" name="l09-087-11" value="1"> Bên trái</label>
+        <label><input type="radio" name="l09-087-11" value="2"> Đối diện</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Bên trái.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        화장실 · 안방 · 거실 · 탁자 · 공부방
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        Phòng vệ sinh ở phía nào so với phòng ngủ chính: Bên trái. Phòng khách có gì: Ti vi và bàn. Phòng học ở đâu so với cửa: Bên trái.
+
+    ### 🎵 Track 088 — Hẹn đến nhà chơi
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="88" data-end="88"><p>Track 088. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="088">
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Hai người định làm gì ở nhà?</legend>
+        <label><input type="radio" name="l09-088-12" value="0"> Chơi game và xem phim</label>
+        <label><input type="radio" name="l09-088-12" value="1"> Nấu ăn và đọc sách</label>
+        <label><input type="radio" name="l09-088-12" value="2"> Ăn tối và học</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Chơi game và xem phim.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>유진 bận ngày nào?</legend>
+        <label><input type="radio" name="l09-088-13" value="0"> Thứ tư</label>
+        <label><input type="radio" name="l09-088-13" value="1"> Thứ ba</label>
+        <label><input type="radio" name="l09-088-13" value="2"> Thứ sáu</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Thứ ba.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>유진 sẽ đến khi nào?</legend>
+        <label><input type="radio" name="l09-088-14" value="0"> Sáng thứ ba</label>
+        <label><input type="radio" name="l09-088-14" value="1"> Chiều thứ ba</label>
+        <label><input type="radio" name="l09-088-14" value="2"> Chiều thứ tư</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Chiều thứ tư.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        컴퓨터 게임 · 영화 · 수요일 오후
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        Hai người định làm gì ở nhà: Chơi game và xem phim. 유진 bận ngày nào: Thứ ba. 유진 sẽ đến khi nào: Chiều thứ tư.
+
+    ### 🎵 Track 089 — Mời bạn đến nhà
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="89" data-end="89"><p>Track 089. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="089">
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Đoạn 1: 유진 sẽ đến vào thời điểm nào?</legend>
+        <label><input type="radio" name="l09-089-15" value="0"> Chiều thứ ba</label>
+        <label><input type="radio" name="l09-089-15" value="1"> Chiều thứ tư</label>
+        <label><input type="radio" name="l09-089-15" value="2"> Sáng thứ tư</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Chiều thứ tư.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Đoạn 2: Nhà 남 ở đâu?</legend>
+        <label><input type="radio" name="l09-089-16" value="0"> Đối diện hiệu thuốc</label>
+        <label><input type="radio" name="l09-089-16" value="1"> Sau trường</label>
+        <label><input type="radio" name="l09-089-16" value="2"> Ngay cạnh Vietcombank</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Ngay cạnh Vietcombank.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Hai người dự định làm gì?</legend>
+        <label><input type="radio" name="l09-089-17" value="0"> Nấu món Việt và món Hàn</label>
+        <label><input type="radio" name="l09-089-17" value="1"> Chơi thể thao</label>
+        <label><input type="radio" name="l09-089-17" value="2"> Xem phim</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Nấu món Việt và món Hàn.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        약속 · 수요일 · 은행 · 음식
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        Đoạn 1: 유진 sẽ đến vào thời điểm nào: Chiều thứ tư. Đoạn 2: Nhà 남 ở đâu: Ngay cạnh Vietcombank. Hai người dự định làm gì: Nấu món Việt và món Hàn.
+
+    ### 🎵 Track 090 — Hẹn gặp qua điện thoại
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="90" data-end="90"><p>Track 090. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="090">
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Hai người hẹn lúc nào?</legend>
+        <label><input type="radio" name="l09-090-18" value="0"> 6 giờ sáng</label>
+        <label><input type="radio" name="l09-090-18" value="1"> 7 giờ tối hôm nay</label>
+        <label><input type="radio" name="l09-090-18" value="2"> 6 giờ tối hôm sau</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: 6 giờ tối hôm sau.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Hẹn ở đâu?</legend>
+        <label><input type="radio" name="l09-090-19" value="0"> Trước bưu điện</label>
+        <label><input type="radio" name="l09-090-19" value="1"> Trước trường</label>
+        <label><input type="radio" name="l09-090-19" value="2"> Cạnh ngân hàng</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Trước bưu điện.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Họ dự định làm gì?</legend>
+        <label><input type="radio" name="l09-090-20" value="0"> Học bài</label>
+        <label><input type="radio" name="l09-090-20" value="1"> Ăn tối</label>
+        <label><input type="radio" name="l09-090-20" value="2"> Mua sắm</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Ăn tối.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        학교 · 우체국 · 여섯 시 · 저녁
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        Hai người hẹn lúc nào: 6 giờ tối hôm sau. Hẹn ở đâu: Trước bưu điện. Họ dự định làm gì: Ăn tối.
+
+    [🗂️ Xem bảng mapping audio](../listening/index.md).
 
 === "Luyện tập"
 

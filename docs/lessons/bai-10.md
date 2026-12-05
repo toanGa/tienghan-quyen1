@@ -197,27 +197,343 @@ vietnamese: "Gia đình"
 
 === "🗣️ Phát âm"
 
-    ## Phụ âm cuối và nối âm — luyện tập bổ trợ
+    ## 🔊 Mũi hóa nhóm âm cuối [ㄷ]
 
-    Phân biệt cách đọc cuối từ và cách nối âm với tiểu từ bắt đầu bằng nguyên âm.
+    Khi âm cuối thuộc nhóm đọc [ㄷ] đứng trước ㄴ hoặc ㅁ, nó chuyển thành [ㄴ]. Chú ý nối âm qua ranh giới từ trong cụm đếm số người, con vật, quốc gia.
 
-    **📝 Ví dụ tự biên soạn:** 옷 [옫] / 옷이 [오시]; 밥 [밥] / 밥을 [바블].
+    **📝 Ví dụ luyện thêm:** 옷만 [온만]; 꽃나무 [꼰나무]; 몇 명 [면 명].
 
-    Nghe track phát âm của bài, sau đó đọc chậm từng âm tiết rồi đọc liền. So sánh cách đọc với mẫu audio. Chủ điểm bổ trợ này chưa được xác nhận khớp chính xác nội dung track.
+    **🎯 Cách luyện:** Track 101 nghe quy tắc; 102 nghe và đọc theo; 103 đọc đoạn văn/hội thoại.
 
-    <div class="korean-audio" data-start="101" data-end="103"><p>Track 101–103. Chọn track và bấm Play để nghe trực tiếp.</p></div>
+    <div class="korean-audio" data-start="101" data-end="103"><p>Track 101–103. Bấm Play để nghe.</p></div>
+
+    *Chủ điểm và số track đối chiếu giáo trình, trang in 228; ví dụ luyện thêm.*
 
 === "🎧 Luyện nghe"
 
-    ## 🎧 Nghe theo chủ đề: Gia đình
+    ## 🎧 Gia đình — 듣기
 
-    Track in sách (đĩa 2): 010–016. Tên file MP3 dự kiến: 094–100.
+    Nghe trước khi mở phần hỗ trợ. Chọn câu trả lời rồi bấm **Kiểm tra đáp án**; có thể giảm tốc độ hoặc nghe lại từng track.
 
-    <div class="korean-audio" data-start="94" data-end="100"><p>Track 094–100. Chọn track và bấm Play để nghe trực tiếp.</p></div>
+    !!! info "📚 Đối chiếu giáo trình"
+        CD2 Track 010–016, trang in 219–221; lời nghe trang 339. Câu hỏi tự biên soạn theo thông tin trong lời nghe, chuyển tranh và điền khuyết sang trắc nghiệm. Chưa nghe kiểm chứng trực tiếp từng MP3; từ khóa và tóm tắt không phải transcript nguyên văn.
 
-    **🎯 Thực hành:** nghe lần đầu để nhận diện bối cảnh, lần hai ghi từ khóa và thông tin chính, lần ba đối chiếu bài nghe trong giáo trình. Hãy ghi lại ba từ nghe được và một câu hoàn chỉnh nếu có thể.
+    ### 🎵 Track 094 — Nghề nghiệp của các thành viên
 
-    [🎧 Hướng dẫn luyện nghe và bảng mapping](../listening/index.md). Chưa có transcript và đáp án xác thực theo từng file.
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="94" data-end="94"><p>Track 094. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="094">
+      <fieldset class="kl-question" data-answer="1">
+        <legend>민수 làm nghề gì?</legend>
+        <label><input type="radio" name="l10-094-1" value="0"> Bác sĩ</label>
+        <label><input type="radio" name="l10-094-1" value="1"> Cảnh sát</label>
+        <label><input type="radio" name="l10-094-1" value="2"> Giáo viên</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Cảnh sát.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>상훈 làm gì?</legend>
+        <label><input type="radio" name="l10-094-2" value="0"> Dạy học</label>
+        <label><input type="radio" name="l10-094-2" value="1"> Bán quần áo</label>
+        <label><input type="radio" name="l10-094-2" value="2"> Kinh doanh</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Kinh doanh.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>영희 làm việc ở đâu?</legend>
+        <label><input type="radio" name="l10-094-3" value="0"> Trường đại học</label>
+        <label><input type="radio" name="l10-094-3" value="1"> Bệnh viện</label>
+        <label><input type="radio" name="l10-094-3" value="2"> Ngân hàng</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Trường đại học.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>진수 bán gì ở chợ?</legend>
+        <label><input type="radio" name="l10-094-4" value="0"> Trái cây</label>
+        <label><input type="radio" name="l10-094-4" value="1"> Quần áo</label>
+        <label><input type="radio" name="l10-094-4" value="2"> Sách</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Quần áo.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        경찰관 · 사업 · 가르치다 · 팔다
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        민수 làm nghề gì: Cảnh sát. 상훈 làm gì: Kinh doanh. 영희 làm việc ở đâu: Trường đại học. 진수 bán gì ở chợ: Quần áo.
+
+    ### 🎵 Track 095 — Nghe tuổi
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="95" data-end="95"><p>Track 095. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="095">
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Chị gái bao nhiêu tuổi?</legend>
+        <label><input type="radio" name="l10-095-5" value="0"> 28</label>
+        <label><input type="radio" name="l10-095-5" value="1"> 26</label>
+        <label><input type="radio" name="l10-095-5" value="2"> 24</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: 28.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>현우 bao nhiêu tuổi?</legend>
+        <label><input type="radio" name="l10-095-6" value="0"> 28</label>
+        <label><input type="radio" name="l10-095-6" value="1"> 26</label>
+        <label><input type="radio" name="l10-095-6" value="2"> 36</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: 26.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>민재 bao nhiêu tuổi?</legend>
+        <label><input type="radio" name="l10-095-7" value="0"> 24</label>
+        <label><input type="radio" name="l10-095-7" value="1"> 30</label>
+        <label><input type="radio" name="l10-095-7" value="2"> 34</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: 34.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Em của người nói bao nhiêu tuổi?</legend>
+        <label><input type="radio" name="l10-095-8" value="0"> 19</label>
+        <label><input type="radio" name="l10-095-8" value="1"> 18</label>
+        <label><input type="radio" name="l10-095-8" value="2"> 20</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: 19.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>준영 bao nhiêu tuổi?</legend>
+        <label><input type="radio" name="l10-095-9" value="0"> 22</label>
+        <label><input type="radio" name="l10-095-9" value="1"> 20</label>
+        <label><input type="radio" name="l10-095-9" value="2"> 30</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: 20.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        스물여덟 · 스물여섯 · 서른네 · 열아홉 · 스무
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        Chị gái bao nhiêu tuổi: 28. 현우 bao nhiêu tuổi: 26. 민재 bao nhiêu tuổi: 34. Em của người nói bao nhiêu tuổi: 19. 준영 bao nhiêu tuổi: 20.
+
+    ### 🎵 Track 096 — Anh chị em và số người
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="96" data-end="96"><p>Track 096. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="096">
+      <fieldset class="kl-question" data-answer="0">
+        <legend>뜨엉 có em gái không?</legend>
+        <label><input type="radio" name="l10-096-10" value="0"> Có một em gái</label>
+        <label><input type="radio" name="l10-096-10" value="1"> Có hai em gái</label>
+        <label><input type="radio" name="l10-096-10" value="2"> Không có</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Có một em gái.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Gia đình ở đoạn 2 có bao nhiêu người?</legend>
+        <label><input type="radio" name="l10-096-11" value="0"> 3</label>
+        <label><input type="radio" name="l10-096-11" value="1"> 4</label>
+        <label><input type="radio" name="l10-096-11" value="2"> 5</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: 4.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>풍 có anh chị nào?</legend>
+        <label><input type="radio" name="l10-096-12" value="0"> Một chị gái</label>
+        <label><input type="radio" name="l10-096-12" value="1"> Hai anh trai</label>
+        <label><input type="radio" name="l10-096-12" value="2"> Một anh trai, không có chị gái</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Một anh trai, không có chị gái.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        여동생 · 부모님 · 형 · 누나
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        뜨엉 có em gái không: Có một em gái. Gia đình ở đoạn 2 có bao nhiêu người: 4. 풍 có anh chị nào: Một anh trai, không có chị gái.
+
+    ### 🎵 Track 097 — Nghề nghiệp và học tập
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="97" data-end="97"><p>Track 097. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="097">
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Người hỏi khuyên 히엔 trở thành ai?</legend>
+        <label><input type="radio" name="l10-097-13" value="0"> Giáo viên</label>
+        <label><input type="radio" name="l10-097-13" value="1"> Phiên dịch tiếng Hàn</label>
+        <label><input type="radio" name="l10-097-13" value="2"> Bác sĩ</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Phiên dịch tiếng Hàn.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Chị gái 히엔 làm nghề gì?</legend>
+        <label><input type="radio" name="l10-097-14" value="0"> Sinh viên</label>
+        <label><input type="radio" name="l10-097-14" value="1"> Hướng dẫn viên</label>
+        <label><input type="radio" name="l10-097-14" value="2"> Công chức</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Công chức.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Em trai 히엔 làm nghề gì?</legend>
+        <label><input type="radio" name="l10-097-15" value="0"> Hướng dẫn viên du lịch</label>
+        <label><input type="radio" name="l10-097-15" value="1"> Công chức</label>
+        <label><input type="radio" name="l10-097-15" value="2"> Nhân viên ngân hàng</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Hướng dẫn viên du lịch.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        통역사 · 공무원 · 시청 · 여행 안내원
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        Người hỏi khuyên 히엔 trở thành ai: Phiên dịch tiếng Hàn. Chị gái 히엔 làm nghề gì: Công chức. Em trai 히엔 làm nghề gì: Hướng dẫn viên du lịch.
+
+    ### 🎵 Track 098 — Tuổi và nơi sống của bố mẹ
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="98" data-end="98"><p>Track 098. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="098">
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Bố mẹ đang sống ở đâu?</legend>
+        <label><input type="radio" name="l10-098-16" value="0"> Hà Nội</label>
+        <label><input type="radio" name="l10-098-16" value="1"> Seoul</label>
+        <label><input type="radio" name="l10-098-16" value="2"> Thành phố Hồ Chí Minh</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Thành phố Hồ Chí Minh.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Bố bao nhiêu tuổi?</legend>
+        <label><input type="radio" name="l10-098-17" value="0"> 61</label>
+        <label><input type="radio" name="l10-098-17" value="1"> 58</label>
+        <label><input type="radio" name="l10-098-17" value="2"> 60</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: 61.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Mẹ bao nhiêu tuổi?</legend>
+        <label><input type="radio" name="l10-098-18" value="0"> 56</label>
+        <label><input type="radio" name="l10-098-18" value="1"> 58</label>
+        <label><input type="radio" name="l10-098-18" value="2"> 48</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: 58.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Ông sống ở đâu?</legend>
+        <label><input type="radio" name="l10-098-19" value="0"> Hồ Chí Minh</label>
+        <label><input type="radio" name="l10-098-19" value="1"> Seoul</label>
+        <label><input type="radio" name="l10-098-19" value="2"> Hà Nội</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Hà Nội.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        부모님 · 호치민 · 연세 · 할아버지
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        Bố mẹ đang sống ở đâu: Thành phố Hồ Chí Minh. Bố bao nhiêu tuổi: 61. Mẹ bao nhiêu tuổi: 58. Ông sống ở đâu: Hà Nội.
+
+    ### 🎵 Track 099 — Kính ngữ trong gia đình
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="99" data-end="99"><p>Track 099. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="099">
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Đoạn 1: Ông có khỏe không?</legend>
+        <label><input type="radio" name="l10-099-20" value="0"> Không</label>
+        <label><input type="radio" name="l10-099-20" value="1"> Có</label>
+        <label><input type="radio" name="l10-099-20" value="2"> Không rõ</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Có.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Đoạn 2: Bố làm việc ở đâu?</legend>
+        <label><input type="radio" name="l10-099-21" value="0"> Trường tại Seoul</label>
+        <label><input type="radio" name="l10-099-21" value="1"> Công ty tại Hồ Chí Minh</label>
+        <label><input type="radio" name="l10-099-21" value="2"> Công ty tại Hà Nội</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Công ty tại Hà Nội.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Mẹ làm gì?</legend>
+        <label><input type="radio" name="l10-099-22" value="0"> Nội trợ</label>
+        <label><input type="radio" name="l10-099-22" value="1"> Giáo viên</label>
+        <label><input type="radio" name="l10-099-22" value="2"> Dược sĩ</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Nội trợ.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Bố mẹ có nói tiếng Hàn không?</legend>
+        <label><input type="radio" name="l10-099-23" value="0"> Có</label>
+        <label><input type="radio" name="l10-099-23" value="1"> Không</label>
+        <label><input type="radio" name="l10-099-23" value="2"> Chỉ mẹ nói</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Không.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        계시다 · 사시다 · 주부 · 드시다
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        Đoạn 1: Ông có khỏe không: Có. Đoạn 2: Bố làm việc ở đâu: Công ty tại Hà Nội. Mẹ làm gì: Nội trợ. Bố mẹ có nói tiếng Hàn không: Không.
+
+    ### 🎵 Track 100 — Gia đình của 루이엔
+
+    Nghe và chọn thông tin phù hợp.
+
+    <div class="korean-audio" data-start="100" data-end="100"><p>Track 100. Bấm Play để nghe.</p></div>
+
+    <form class="kl-quiz" data-track="100">
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Gia đình có mấy người?</legend>
+        <label><input type="radio" name="l10-100-24" value="0"> 5</label>
+        <label><input type="radio" name="l10-100-24" value="1"> 4</label>
+        <label><input type="radio" name="l10-100-24" value="2"> 6</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: 5.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Chị gái làm nghề gì?</legend>
+        <label><input type="radio" name="l10-100-25" value="0"> Bác sĩ</label>
+        <label><input type="radio" name="l10-100-25" value="1"> Dược sĩ</label>
+        <label><input type="radio" name="l10-100-25" value="2"> Giáo viên</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Dược sĩ.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Chị gái đã kết hôn chưa?</legend>
+        <label><input type="radio" name="l10-100-26" value="0"> Rồi</label>
+        <label><input type="radio" name="l10-100-26" value="1"> Không rõ</label>
+        <label><input type="radio" name="l10-100-26" value="2"> Chưa</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Chưa.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="0">
+        <legend>Em gái bao nhiêu tuổi?</legend>
+        <label><input type="radio" name="l10-100-27" value="0"> 17</label>
+        <label><input type="radio" name="l10-100-27" value="1"> 19</label>
+        <label><input type="radio" name="l10-100-27" value="2"> 20</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: 17.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Em gái học ở đâu?</legend>
+        <label><input type="radio" name="l10-100-28" value="0"> Đại học</label>
+        <label><input type="radio" name="l10-100-28" value="1"> Trường trung học phổ thông</label>
+        <label><input type="radio" name="l10-100-28" value="2"> Trường tiểu học</label>
+        <p class="kl-feedback" hidden>Thông tin cần nghe: Trường trung học phổ thông.</p>
+      </fieldset>
+      <div class="kl-actions"><button class="md-button md-button--primary" type="submit">✅ Kiểm tra đáp án</button> <button class="md-button" type="reset">🔄 Làm lại</button></div>
+      <p class="kl-score" role="status" aria-live="polite"></p>
+    </form>
+
+    ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
+        다섯 명 · 언니 · 여동생 · 약사
+
+    ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
+        Gia đình có mấy người: 5. Chị gái làm nghề gì: Dược sĩ. Chị gái đã kết hôn chưa: Chưa. Em gái bao nhiêu tuổi: 17. Em gái học ở đâu: Trường trung học phổ thông.
+
+    [🗂️ Xem bảng mapping audio](../listening/index.md).
 
 === "Luyện tập"
 

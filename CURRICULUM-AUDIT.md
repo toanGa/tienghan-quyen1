@@ -141,3 +141,11 @@ Phase 3: phát âm theo từng bài và luyện nghe; ưu tiên nguồn audio h�
 - [x] Cập nhật phát âm: căng hóa sau âm cuối tắc, mũi hóa ㅂ, bảy âm cuối, cách đọc nhẹ ㅎ.
 - [x] Tái sử dụng trình phát và logic chấm điểm của Bài 01; workflow #71 của Bài 01 thành công.
 - [ ] Chưa nghe trực tiếp từng file hoặc kiểm thử trình duyệt/build trên branch mới. Tóm tắt và từ khóa, không đăng toàn bộ transcript/bản dịch.
+
+### Phase 3 — Luyện nghe Bài 06–10
+
+- [x] Đối chiếu trang in 139–141, 148; 159–161, 168; 179–181, 188; 199–201, 208; 219–221, 228; lời nghe 336–339. CD2 dùng offset +84.
+- [x] Bài 06: 7 track/22 câu; Bài 07: 7 track/22 câu; Bài 08: 6 track/26 câu; Bài 09: 6 track/20 câu; Bài 10: 7 track/28 câu. Tổng 33 track, 118 câu mới; lũy kế 69 track/260 câu.
+- [x] Rà soát phát âm: bật hơi khi gặp ㅎ, âm bật hơi/căng, căng hóa sau âm cuối tắc, ba cách đọc ㄹ, mũi hóa nhóm [ㄷ].
+- [x] Tái sử dụng player và quiz hiện tại, không đổi MP3. PR #12 deploy workflow #72 thành công.
+- [ ] Nghe kiểm chứng từng file, kiểm thử browser/build branch này. Nội dung hỗ trợ không phải transcript đầy đủ.

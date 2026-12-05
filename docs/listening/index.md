@@ -17,9 +17,11 @@ Bộ audio tham chiếu: giáo trình Tiếng Hàn Tổng Hợp Sơ cấp 1. Có
 <div class="korean-audio" data-start="1" data-end="153"><p>Track 001–153. Chọn track và bấm Play.</p></div>
 
 !!! tip "🎯 Luyện nghe có câu hỏi"
-    Bài 01–05 đã có **36 track luyện nghe tương tác và 142 câu hỏi**. Mở tab 🎧 Luyện nghe để làm bài, xem điểm và ôn từ khóa.
+    Bài 01–10 đã có **69 track luyện nghe tương tác và 260 câu hỏi**. Mở tab 🎧 Luyện nghe để làm bài, xem điểm và ôn từ khóa.
 
     [01 – Giới thiệu](../lessons/bai-01.md) · [02 – Trường học](../lessons/bai-02.md) · [03 – Sinh hoạt](../lessons/bai-03.md) · [04 – Ngày và thứ](../lessons/bai-04.md) · [05 – Công việc trong ngày](../lessons/bai-05.md)
+
+    [06 – Cuối tuần](../lessons/bai-06.md) · [07 – Mua sắm](../lessons/bai-07.md) · [08 – Thức ăn](../lessons/bai-08.md) · [09 – Nhà cửa](../lessons/bai-09.md) · [10 – Gia đình](../lessons/bai-10.md)
 
 ## 🗂️ Bảng mapping { #bang-mapping }
 
