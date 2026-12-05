@@ -162,29 +162,29 @@ vietnamese: "Sinh nhật"
 
     B: 좋아요.
 
-=== "Phát âm"
+=== "🗣️ Phát âm"
 
     ## Vòm hóa — luyện tập bổ trợ
 
     ㄷ, ㅌ cuối thân từ khi gặp một số hậu tố bắt đầu bằng 이 có thể chuyển thành ㅈ, ㅊ.
 
-    **Ví dụ tự biên soạn:** 굳이 [구지]; 같이 [가치]; 밭이 [바치].
+    **📝 Ví dụ tự biên soạn:** 굳이 [구지]; 같이 [가치]; 밭이 [바치].
 
     Nghe track phát âm của bài, sau đó đọc chậm từng âm tiết rồi đọc liền. So sánh cách đọc với mẫu audio. Chủ điểm bổ trợ này chưa được xác nhận khớp chính xác nội dung track.
 
-    <div class="korean-audio" data-start="130" data-end="132"><p>Track 130–132. Chọn MP3 cá nhân để nghe; không tải file lên máy chủ.</p></div>
+    <div class="korean-audio" data-start="130" data-end="132"><p>Track 130–132. Chọn track và bấm Play để nghe trực tiếp.</p></div>
 
-=== "Luyện nghe"
+=== "🎧 Luyện nghe"
 
-    ## Nghe theo chủ đề: Sinh nhật
+    ## 🎧 Nghe theo chủ đề: Sinh nhật
 
     Track in sách (đĩa 2): 040–045. Tên file MP3 dự kiến: 124–129.
 
-    <div class="korean-audio" data-start="124" data-end="129"><p>Track 124–129. Chọn MP3 cá nhân để nghe; không tải file lên máy chủ.</p></div>
+    <div class="korean-audio" data-start="124" data-end="129"><p>Track 124–129. Chọn track và bấm Play để nghe trực tiếp.</p></div>
 
-    **Thực hành:** nghe lần đầu để nhận diện bối cảnh, lần hai ghi từ khóa và thông tin chính, lần ba đối chiếu bài nghe trong giáo trình. Hãy ghi lại ba từ nghe được và một câu hoàn chỉnh nếu có thể.
+    **🎯 Thực hành:** nghe lần đầu để nhận diện bối cảnh, lần hai ghi từ khóa và thông tin chính, lần ba đối chiếu bài nghe trong giáo trình. Hãy ghi lại ba từ nghe được và một câu hoàn chỉnh nếu có thể.
 
-    [Hướng dẫn chọn MP3 và bảng mapping](../listening/index.md). Chưa có transcript và đáp án xác thực theo từng file.
+    [🎧 Hướng dẫn luyện nghe và bảng mapping](../listening/index.md). Chưa có transcript và đáp án xác thực theo từng file.
 
 === "Luyện tập"
 

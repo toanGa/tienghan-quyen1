@@ -236,29 +236,29 @@ description: "Mô tả ngôi nhà, các phòng, đồ vật trong nhà và vị 
     A: 거실에서 뭐 해요?  
     B: 텔레비전을 봐요.
 
-=== "Phát âm"
+=== "🗣️ Phát âm"
 
     ## Âm ㄹ — luyện tập bổ trợ
 
     ㄹ cuối âm tiết thường là âm l; khi ㄴ và ㄹ tiếp giáp, nhiều trường hợp chuyển thành ㄹㄹ.
 
-    **Ví dụ tự biên soạn:** 물; 달; 신라 [실라]; 설날 [설랄].
+    **📝 Ví dụ tự biên soạn:** 물; 달; 신라 [실라]; 설날 [설랄].
 
     Nghe track phát âm của bài, sau đó đọc chậm từng âm tiết rồi đọc liền. So sánh cách đọc với mẫu audio. Chủ điểm bổ trợ này chưa được xác nhận khớp chính xác nội dung track.
 
-    <div class="korean-audio" data-start="91" data-end="93"><p>Track 091–093. Chọn MP3 cá nhân để nghe; không tải file lên máy chủ.</p></div>
+    <div class="korean-audio" data-start="91" data-end="93"><p>Track 091–093. Chọn track và bấm Play để nghe trực tiếp.</p></div>
 
-=== "Luyện nghe"
+=== "🎧 Luyện nghe"
 
-    ## Nghe theo chủ đề: Nhà cửa
+    ## 🎧 Nghe theo chủ đề: Nhà cửa
 
     Track in sách (đĩa 2): 001–006. Tên file MP3 dự kiến: 085–090.
 
-    <div class="korean-audio" data-start="85" data-end="90"><p>Track 085–090. Chọn MP3 cá nhân để nghe; không tải file lên máy chủ.</p></div>
+    <div class="korean-audio" data-start="85" data-end="90"><p>Track 085–090. Chọn track và bấm Play để nghe trực tiếp.</p></div>
 
-    **Thực hành:** nghe lần đầu để nhận diện bối cảnh, lần hai ghi từ khóa và thông tin chính, lần ba đối chiếu bài nghe trong giáo trình. Hãy ghi lại ba từ nghe được và một câu hoàn chỉnh nếu có thể.
+    **🎯 Thực hành:** nghe lần đầu để nhận diện bối cảnh, lần hai ghi từ khóa và thông tin chính, lần ba đối chiếu bài nghe trong giáo trình. Hãy ghi lại ba từ nghe được và một câu hoàn chỉnh nếu có thể.
 
-    [Hướng dẫn chọn MP3 và bảng mapping](../listening/index.md). Chưa có transcript và đáp án xác thực theo từng file.
+    [🎧 Hướng dẫn luyện nghe và bảng mapping](../listening/index.md). Chưa có transcript và đáp án xác thực theo từng file.
 
 === "Luyện tập"
 

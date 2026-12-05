@@ -62,14 +62,14 @@ Năm ký tự ㄱ, ㄴ, ㅁ, ㅅ, ㅇ mô phỏng cơ quan phát âm. Nguyên l�
 </div>
 
 !!! note "Cách sử dụng"
-    Phiên âm Latin và cách đọc gần đúng bằng tiếng Việt chỉ là cầu nối ban đầu, không thay thế âm thanh tiếng Hàn. Phần nghe và phát âm chuyên sâu sẽ được bổ sung ở giai đoạn sau.
+    Phiên âm Latin và cách đọc gần đúng bằng tiếng Việt chỉ là cầu nối ban đầu, không thay thế âm thanh tiếng Hàn. Nghe audio nhập môn bên dưới để làm quen với cách phát âm.
 
 *Định hướng theo phần Tiếng Hàn và chữ Hangeul, giáo trình Tiếng Hàn Tổng Hợp Sơ cấp 1, trang sách 19–30. Nội dung diễn giải và bài tập được tự biên soạn.*
 
 [Tiếp theo: Nguyên âm](vowels.md) · [Đã biết Hangeul? Vào Bài 01](../lessons/bai-01.md)
 
-## Audio nhập môn
+## 🔊 Audio nhập môn
 
-<div class="korean-audio" data-start="1" data-end="4"><p>Track 001–004. Chọn MP3 cá nhân để nghe; không tải file lên máy chủ.</p></div>
+<div class="korean-audio" data-start="1" data-end="4"><p>Track 001–004. Chọn track và bấm Play để nghe trực tiếp.</p></div>
 
-[Xem hướng dẫn chọn audio](../listening/index.md).
+[🎧 Xem hướng dẫn luyện nghe](../listening/index.md).

@@ -58,6 +58,9 @@ copyright: Tiếng Hàn Tổng Hợp Sơ Cấp 1
 extra:
   generator: false
 
+extra_css:
+  - stylesheets/korean-audio.css
+
 extra_javascript:
   - javascripts/korean-audio.js
 
