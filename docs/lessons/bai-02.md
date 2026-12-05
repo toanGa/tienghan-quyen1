@@ -37,6 +37,67 @@ vietnamese: "Trường học"
     | 공책 | vở |
     | 가방 | cặp sách |
 
+    ## Địa điểm và cơ sở trường học
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 식당 | nhà ăn, nhà hàng |
+    | 호텔 | khách sạn |
+    | 극장 | rạp chiếu phim, nhà hát |
+    | 우체국 | bưu điện |
+    | 병원 | bệnh viện |
+    | 은행 | ngân hàng |
+    | 백화점 | cửa hàng bách hóa |
+    | 약국 | hiệu thuốc |
+    | 가게 | cửa hàng |
+    | 강의실 | giảng đường, phòng học |
+    | 화장실 | nhà vệ sinh |
+    | 휴게실 | phòng nghỉ |
+    | 랩실(어학실) | phòng lab (phòng học ngoại ngữ) |
+    | 동아리방 | phòng câu lạc bộ |
+    | 체육관 | nhà thể thao |
+    | 강당 | hội trường |
+    | 학생 식당 | nhà ăn sinh viên |
+    | 세미나실 | phòng hội thảo |
+    | 서점 | hiệu sách |
+
+
+    ## Đồ vật trong lớp
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 칠판 | bảng |
+    | 문 | cửa |
+    | 창문 | cửa sổ |
+    | 시계 | đồng hồ |
+    | 컴퓨터 | máy tính |
+    | 지우개 | cục tẩy |
+    | 지도 | bản đồ |
+    | 펜 | bút |
+    | 필통 | hộp bút |
+
+    ## Từ mới cuối bài (새 단어) — bổ sung
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 거기 | ở đó |
+    | 그것 | cái đó |
+    | 라디오 | radio |
+    | 많이 | nhiều |
+    | 명동 | Myeongdong |
+    | 무엇 | cái gì |
+    | 어디 | ở đâu |
+    | 없다 | không có |
+    | 여기 | ở đây |
+    | 이것 | cái này |
+    | 있다 | có |
+    | 저것 | cái kia |
+    | 저기 | ở kia |
+    | 텔레비전 | tivi |
+    | 휴대전화 | điện thoại di động |
+
+    *Đối chiếu giáo trình Tiếng Hàn Tổng Hợp Sơ cấp 1, trang sách 52–53; 70.*
+
 === "Ngữ pháp"
 
     ## 1. 여기 / 거기 / 저기
