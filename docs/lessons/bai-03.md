@@ -47,6 +47,81 @@ vietnamese: "Sinh hoạt hằng ngày"
     | 어디 | đâu |
     | 무엇 / 뭐 | cái gì |
 
+    ## Động từ bổ sung
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 가다 | đi |
+    | 오다 | đến |
+    | 이야기하다 | trò chuyện |
+    | 일하다 | làm việc |
+    | 운동하다 | tập thể thao |
+    | 쉬다 | nghỉ ngơi |
+    | 만나다 | gặp |
+    | 사다 | mua |
+    | 좋아하다 | thích |
+
+
+    ## Tính từ
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 크다 | to |
+    | 작다 | nhỏ |
+    | 많다 | nhiều |
+    | 적다 | ít |
+    | 좋다 | tốt |
+    | 나쁘다 | xấu |
+    | 재미있다 | thú vị |
+    | 재미없다 | không thú vị |
+
+
+    ## Sinh hoạt và từ hỏi
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 차 | trà |
+    | 커피 | cà phê |
+    | 빵 | bánh mì |
+    | 우유 | sữa |
+    | 영화 | phim |
+    | 음악 | âm nhạc |
+    | 신문 | báo |
+    | 친구 | bạn bè |
+    | 언제 | khi nào |
+
+    ## Từ mới cuối bài (새 단어) — bổ sung
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 공원 | công viên |
+    | 노래 | bài hát |
+    | 대한빌딩 | tòa nhà Daehan |
+    | 방 | phòng |
+    | 사과 | quả táo |
+    | 산책하다 | đi dạo |
+    | 쇼핑하다 | mua sắm |
+    | 시내 | khu trung tâm thành phố |
+    | 시장 | chợ |
+    | 식사하다 | dùng bữa |
+    | 아이스크림 | kem |
+    | 아주 | rất |
+    | 여행 | du lịch |
+    | 옷 | quần áo |
+    | 이메일 | email |
+    | 위 | phía trên |
+    | 자주 | thường xuyên |
+    | 전화하다 | gọi điện |
+    | 지금 | bây giờ |
+    | 축구를 하다 | chơi bóng đá |
+    | 카페 | quán cà phê |
+    | 헬스클럽 | phòng tập thể hình |
+
+    !!! tip "Đại từ hỏi"
+        `누구` kết hợp với `가` thành `누가` (ai là người thực hiện hành động).
+
+    *Đối chiếu giáo trình Tiếng Hàn Tổng Hợp Sơ cấp 1, trang sách 72–73; 90.*
+
 === "Ngữ pháp"
 
     ## 1. -ㅂ/습니다

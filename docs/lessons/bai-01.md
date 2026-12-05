@@ -83,6 +83,36 @@ description: "Giới thiệu bản thân, quốc tịch, nghề nghiệp và l�
         - Người kia rời đi: `안녕히 가세요.`  
         - Người kia ở lại: `안녕히 계세요.`
 
+    ## Từ mới cuối bài (새 단어) — bổ sung
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 국어국문학과 | khoa ngôn ngữ và văn học Hàn Quốc |
+    | 국적 | quốc tịch |
+    | 네 | vâng |
+    | 대학교 | trường đại học |
+    | 대학생 | sinh viên đại học |
+    | 보기 | ví dụ mẫu |
+    | 사람 | người |
+    | 씨 | anh/chị (sau tên) |
+    | 아니요 | không |
+    | 은행 | ngân hàng |
+    | 이 | này |
+    | 이름 | tên |
+    | 이메일 | email |
+    | 저 | tôi (lịch sự) |
+    | 전화 | điện thoại |
+    | 제 | của tôi |
+    | 주소 | địa chỉ |
+    | 직업 | nghề nghiệp |
+    | 학과 | khoa, ngành học |
+    | 학번 | mã số sinh viên |
+    | 학생증 | thẻ sinh viên |
+    | 한국어 | tiếng Hàn |
+    | 한국어과 | khoa tiếng Hàn |
+
+    *Đối chiếu giáo trình Tiếng Hàn Tổng Hợp Sơ cấp 1, trang sách 32–33; 50.*
+
 === "Ngữ pháp"
 
     ## 1. 입니다

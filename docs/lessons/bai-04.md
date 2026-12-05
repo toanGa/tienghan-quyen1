@@ -39,6 +39,82 @@ vietnamese: "Ngày và thứ"
     | 내일 | ngày mai |
     | 어제 | hôm qua |
 
+    ## Tháng trong năm
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 일월 | tháng 1 |
+    | 이월 | tháng 2 |
+    | 삼월 | tháng 3 |
+    | 사월 | tháng 4 |
+    | 오월 | tháng 5 |
+    | 유월 | tháng 6 |
+    | 칠월 | tháng 7 |
+    | 팔월 | tháng 8 |
+    | 구월 | tháng 9 |
+    | 시월 | tháng 10 |
+    | 십일월 | tháng 11 |
+    | 십이월 | tháng 12 |
+
+
+    ## Mốc thời gian
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 시 | giờ |
+    | 그저께 | hôm kia |
+    | 모레 | ngày kia |
+    | 지난해 | năm ngoái |
+    | 작년 | năm ngoái |
+    | 올해 | năm nay |
+    | 금년 | năm nay |
+    | 다음 해 | năm sau |
+    | 내년 | năm sau |
+    | 지난달 | tháng trước |
+    | 이번 달 | tháng này |
+    | 다음 달 | tháng sau |
+    | 지난주 | tuần trước |
+    | 이번 주 | tuần này |
+    | 다음 주 | tuần sau |
+    | 평일 | ngày thường |
+    | 주중 | trong tuần |
+    | 주말 | cuối tuần |
+
+    ## Từ mới cuối bài (새 단어) — bổ sung
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 강사 | giảng viên |
+    | 계획표 | bảng kế hoạch |
+    | 구경하다 | đi xem, tham quan |
+    | 그리고 | và, rồi |
+    | 등산 | leo núi |
+    | 명절 | dịp lễ truyền thống |
+    | 방학 | kỳ nghỉ học |
+    | 산 | núi |
+    | 생일 파티 | tiệc sinh nhật |
+    | 설날 | Tết âm lịch |
+    | 숙제 | bài tập về nhà |
+    | 시험 | kỳ thi |
+    | 아르바이트 | việc làm thêm |
+    | 아름답다 | đẹp |
+    | 안내 | hướng dẫn |
+    | 전화번호 | số điện thoại |
+    | 졸업하다 | tốt nghiệp |
+    | 층 | tầng |
+    | 커피숍 | quán cà phê |
+    | 크리스마스 | Giáng sinh |
+    | 파티를 하다 | tổ chức tiệc |
+    | 한글날 | ngày Hangeul |
+    | 호 | số phòng |
+    | 회의하다 | họp |
+    | 휴가 | kỳ nghỉ |
+
+    !!! tip "Cách đọc tháng"
+        Tháng 6 đọc và viết là `유월`, tháng 10 là `시월`.
+
+    *Đối chiếu giáo trình Tiếng Hàn Tổng Hợp Sơ cấp 1, trang sách 92–93; 110.*
+
 === "Ngữ pháp"
 
     ## 1. 와/과

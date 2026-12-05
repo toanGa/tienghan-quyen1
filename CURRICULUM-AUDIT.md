@@ -28,3 +28,22 @@ Nguồn định hướng: Tiếng Hàn Tổng Hợp Dành Cho Người Việt Na
 - [ ] Hangeul và nhập môn.
 - [ ] Luyện nghe, phát âm, nói, đọc, viết, văn hóa.
 - [ ] Sách bài tập; kiểm tra quyền sử dụng audio và hình ảnh trước khi đăng công khai.
+
+## Phase 1 — Đối chiếu từ vựng (đợt 1)
+
+Đối chiếu trực tiếp các trang cơ bản (기본 어휘) và từ mới cuối bài (새 단어) của giáo trình PDF dạng scan với bảng từ vựng Markdown. Số trang dưới đây là số in trên sách, không phải chỉ số trang PDF. Không sao chép hình ảnh hay bài tập; giữ nội dung hiện có, bổ sung từ thiếu và tự diễn đạt nghĩa.
+
+| Bài | Trang sách đối chiếu | Mục từ thêm |
+|---|---|---:|
+| 01 | 32–33, 50 | 23 |
+| 02 | 52–53, 70 | 43 |
+| 03 | 72–73, 90 | 48 |
+| 04 | 92–93, 110 | 55 |
+| 05 | 112, 130 | 40 |
+| Tổng | | 209 |
+
+- [x] Đợt 1: các trang nêu trên của Bài 01–05.
+- [ ] Đợt 2: Bài 06–10.
+- [ ] Đợt 3: Bài 11–15.
+- [ ] Kiểm tra thêm từ xuất hiện trong hội thoại, bài tập và phụ lục toàn sách.
+- [ ] Kiểm tra build và giao diện sau khi merge.
