@@ -47,6 +47,67 @@ vietnamese: "Thời tiết"
     | 티셔츠 | áo thun |
     | 바지 | quần |
 
+    ## Thời tiết và nhiệt độ (bổ sung)
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 계절 | mùa |
+    | 쌀쌀하다 | se lạnh |
+    | 비가 내리다 | mưa rơi |
+    | 비가 그치다 | mưa tạnh |
+    | 눈이 내리다 | tuyết rơi |
+    | 눈이 그치다 | tuyết ngừng rơi |
+    | 맑다 | trời quang |
+    | 흐리다 | âm u |
+    | 구름이 끼다 | trời có mây |
+    | 해 | mặt trời |
+    | 태양 | mặt trời |
+    | 비 | mưa |
+    | 눈 | tuyết |
+    | 구름 | mây |
+    | 기온 | nhiệt độ không khí |
+    | 영상 | trên 0 độ |
+    | 영하 | dưới 0 độ |
+    | 도 | độ |
+
+    ## Từ mới cuối bài (새 단어) — bổ sung
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 가장 | nhất |
+    | 곱다 | xinh đẹp |
+    | 긴팔 옷 | áo dài tay |
+    | 깨끗하다 | sạch sẽ |
+    | 노란색 | màu vàng |
+    | 단풍 | lá đổi màu mùa thu |
+    | 답장 | hồi âm |
+    | 도와주다 | giúp đỡ ai |
+    | 돕다 | giúp |
+    | 목도리 | khăn quàng cổ |
+    | 반바지 | quần đùi |
+    | 반팔 옷 | áo ngắn tay |
+    | 부츠 | giày bốt |
+    | 비슷하다 | tương tự |
+    | 스노보드 | trượt ván tuyết |
+    | 스키 | trượt tuyết |
+    | 스키장 | khu trượt tuyết |
+    | 시끄럽다 | ồn ào |
+    | 아름답다 | đẹp |
+    | 우산 | ô, dù |
+    | 입다 | mặc |
+    | 장갑 | găng tay |
+    | 좁다 | hẹp |
+    | 추억 | kỷ niệm |
+    | 필요하다 | cần thiết |
+    | 하늘 | bầu trời |
+    | 하얀 눈 | tuyết trắng |
+    | 호수 | hồ |
+
+    !!! tip "Nhiệt độ"
+        `영하 5도` là âm 5 độ; `영상 5도` là dương 5 độ.
+
+    *Đối chiếu giáo trình Tiếng Hàn Tổng Hợp Sơ cấp 1, trang sách 232, 250.*
+
 === "Ngữ pháp"
 
     ## 1. -고
