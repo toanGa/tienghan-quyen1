@@ -1,11 +1,11 @@
 ---
-title: "Bài 15 - 교통 (1) (Giao thông)"
+title: "Bài 15 - 교통 (Giao thông)"
 lesson: 15
-korean: "교통 (1)"
+korean: "교통"
 vietnamese: "Giao thông"
 ---
 
-# Bài 15 - 교통 (1) (Giao thông)
+# Bài 15 - 교통 (Giao thông)
 
 !!! abstract "Mục tiêu bài học"
     Sau bài này, bạn có thể hỏi đường, nói phương tiện đi lại, mô tả lộ trình từ nơi này đến nơi khác và nói việc cần phải làm khi di chuyển.
