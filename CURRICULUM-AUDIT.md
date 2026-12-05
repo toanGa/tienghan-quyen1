@@ -26,7 +26,7 @@ Nguồn định hướng: Tiếng Hàn Tổng Hợp Dành Cho Người Việt Na
 - [x] Rà soát các bảng từ vựng cơ bản và từ mới cuối bài của 15 bài theo phạm vi ba đợt dưới đây.
 - [ ] Kiểm tra lại độ đầy đủ từng mục từ và các biểu hiện hội thoại trong giáo trình.
 - [ ] Kiểm tra build MkDocs và các liên kết nội bộ.
-- [ ] Hangeul và nhập môn.
+- [x] Hangeul và nhập môn: đã biên soạn nội dung cơ bản, xem Phase 2 bên dưới.
 - [ ] Luyện nghe, phát âm, nói, đọc, viết, văn hóa.
 - [ ] Sách bài tập; kiểm tra quyền sử dụng audio và hình ảnh trước khi đăng công khai.
 
@@ -83,6 +83,21 @@ Chưa đối chiếu toàn bộ hội thoại, bài tập hoặc phụ lục. Ch
 - [ ] Kiểm tra các biểu hiện hội thoại (đặc biệt mẫu câu gọi điện Bài 12), ví dụ, bài tập và phụ lục toàn sách; chưa xác nhận đầy đủ tuyệt đối từng mục từ.
 - [ ] Kiểm tra build và hiển thị sau khi merge.
 
+## Phase 2 — Nhập môn tiếng Hàn và Hangeul
+
+Đối chiếu trực tiếp phần Tiếng Hàn và chữ Hangeul của giáo trình, trang in 19–30 (PDF trang 20–31). Bố cục website chia thành các trang ngắn, giải thích và bài tập tự biên soạn; không sao chép hình minh họa hoặc audio gốc.
+
+- [x] [Tổng quan](docs/intro/index.md): nguồn gốc, cấu tạo 40 ký tự.
+- [x] [Nguyên âm](docs/intro/vowels.md): 10 cơ bản, 11 mở rộng.
+- [x] [Phụ âm](docs/intro/consonants.md): 14 cơ bản, 5 phụ âm căng; phân biệt nhẹ/bật hơi/căng.
+- [x] [Âm tiết](docs/intro/syllables.md): cách bố trí, bảng ghép và từ luyện đọc.
+- [x] [받침](docs/intro/batchim.md): bảy âm cuối, ví dụ phụ âm cuối kép, mở rộng nối âm.
+- [x] [Cấu trúc câu](docs/intro/sentence.md): chủ ngữ, tân ngữ, vị ngữ, biến đổi đuôi câu.
+- [x] [Luyện tập](docs/intro/practice.md): bài tự kiểm tra, đáp án thu gọn và liên kết đến Bài 01.
+- [x] Đăng ký mục Nhập môn trước Bài học; cập nhật trang chủ.
+- [ ] Kiểm thử build MkDocs và hiển thị trên website.
+- [ ] Bổ sung hình minh họa thứ tự nét viết, âm thanh và luyện phát âm chuyên sâu.
+
 ## Bước tiếp theo
 
-Phase 2: Nhập môn tiếng Hàn và Hangeul, đối chiếu phần mở đầu giáo trình; giữ cấu trúc MkDocs hiện tại.
+Phase 3: phát âm theo từng bài và luyện nghe; ưu tiên nguồn audio hợp pháp hoặc tự biên soạn/tạo âm thanh mới.
