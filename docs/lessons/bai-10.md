@@ -39,6 +39,82 @@ vietnamese: "Gia đình"
     | 교사 | giáo viên |
     | 학생 | học sinh |
 
+    ## Thành viên gia đình bổ sung
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 할아버지 | ông |
+    | 할머니 | bà |
+    | 외할아버지 | ông ngoại |
+    | 외할머니 | bà ngoại |
+    | 나 | tôi (thân mật) |
+
+    ## Nghề nghiệp (2)
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 교수 | giáo sư |
+    | 연구원 | nhân viên nghiên cứu |
+    | 군인 | quân nhân |
+    | 사업가 | doanh nhân |
+    | 변호사 | luật sư |
+    | 경찰관 | cảnh sát |
+    | 통역사 | phiên dịch viên |
+    | 농부 | nông dân |
+    | 사업을 하다 | kinh doanh |
+    | 장사를 하다 | buôn bán |
+    | 출장을 가다 | đi công tác |
+    | 농사를 짓다 | làm nông |
+
+    ## Từ mới cuối bài (새 단어) — bổ sung
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 강아지 | chó con |
+    | 결혼식 | lễ cưới |
+    | 계시다 | ở, có (kính ngữ) |
+    | 고모 | cô (chị/em gái của bố) |
+    | 고모부 | chồng của cô |
+    | 고양이 | mèo |
+    | 공항 | sân bay |
+    | 근무 | làm việc, công tác |
+    | 근처 | khu vực gần |
+    | 나중에 | sau này |
+    | 대가족 | đại gia đình |
+    | 댁 | nhà (kính ngữ) |
+    | 돌아가시다 | trở về, qua đời (kính ngữ) |
+    | 되다 | trở thành |
+    | 드시다 | dùng, ăn (kính ngữ) |
+    | 딸 | con gái |
+    | 말씀 | lời nói (kính ngữ) |
+    | 말씀하시다 | nói (kính ngữ) |
+    | 분 | vị, người (kính ngữ) |
+    | 사촌 | anh chị em họ |
+    | 삼촌 | chú, cậu |
+    | 생신 | sinh nhật (kính ngữ) |
+    | 성함 | tên (kính ngữ) |
+    | 술 | rượu |
+    | 아내 | vợ |
+    | 아들 | con trai |
+    | 연세 | tuổi (kính ngữ) |
+    | 열심히 | chăm chỉ |
+    | 올해 | năm nay |
+    | 외동딸 | con gái duy nhất |
+    | 외아들 | con trai duy nhất |
+    | 유치원생 | trẻ mẫu giáo |
+    | 잡수시다 | ăn, dùng (kính ngữ) |
+    | 전공하다 | học chuyên ngành |
+    | 주무시다 | ngủ (kính ngữ) |
+    | 진지 | cơm, bữa ăn (kính ngữ) |
+    | 초등학생 | học sinh tiểu học |
+    | 큰아버지 | bác trai (anh của bố) |
+    | 큰어머니 | bác gái (vợ của bác trai) |
+
+    !!! tip "Kính ngữ trong gia đình"
+        `연세` dùng để hỏi tuổi một cách kính trọng; `생신` là sinh nhật kính ngữ; `진지` là bữa ăn kính ngữ.
+
+    *Đối chiếu giáo trình Tiếng Hàn Tổng Hợp Sơ cấp 1, trang sách 212, 230.*
+
 === "Ngữ pháp"
 
     ## 1. Số thuần Hàn (tuổi)

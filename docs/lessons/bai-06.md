@@ -71,6 +71,46 @@ description: "Nói về hoạt động cuối tuần, kể việc đã làm và 
         - `어떤` hỏi đặc điểm/tính chất: `어떤 영화` - phim như thế nào  
         - `어느` hỏi trong nhiều lựa chọn: `어느 나라` - nước nào
 
+    ## Từ mới cuối bài (새 단어) — bổ sung
+
+    | Tiếng Hàn | Nghĩa |
+    |---|---|
+    | 가수 | ca sĩ |
+    | 갈비 | sườn nướng |
+    | 개 | chó |
+    | 고양이 | mèo |
+    | 골프 | golf |
+    | 공포 영화 | phim kinh dị |
+    | 과일 | trái cây |
+    | 김밥 | cơm cuộn rong biển |
+    | 나무 | cây |
+    | 낚시 | câu cá |
+    | 동물 | động vật |
+    | 드라마 | phim truyền hình |
+    | 딸기 | dâu tây |
+    | 라면 | mì ăn liền |
+    | 모자 | mũ |
+    | 바다 | biển |
+    | 바지 | quần |
+    | 배 | quả lê |
+    | 배구 | bóng chuyền |
+    | 보내다 | trải qua (thời gian) |
+    | 불고기 | thịt nướng Bulgogi |
+    | 비빔밥 | cơm trộn |
+    | 새 | chim |
+    | 선물 | quà |
+    | 싫어하다 | không thích |
+    | 액션 영화 | phim hành động |
+    | 야구 | bóng chày |
+    | 일찍 | sớm |
+    | 춤을 추다 | nhảy múa |
+    | 치다 | đánh, chơi (một số môn thể thao) |
+    | 치마 | váy |
+    | 포도 | nho |
+    | 피곤하다 | mệt |
+
+    *Đối chiếu giáo trình Tiếng Hàn Tổng Hợp Sơ cấp 1, trang sách 132, 150.*
+
 === "Ngữ pháp"
 
     ## 1. -았/었어요
