@@ -83,12 +83,14 @@ vietnamese: "Giao thông"
 
     ## 4. -(으)러 가다
 
-    Dùng để nói đi để làm gì.
+    Diễn tả mục đích di chuyển. Thân động từ có 받침 trừ ㄹ + 으러; không có 받침 hoặc có ㄹ + 러; theo sau là 가다, 오다 hoặc động từ di chuyển phù hợp.
 
-    Ví dụ:
+    - 밥을 먹으러 가요. → Tôi đi ăn cơm.
+    - 친구를 만나러 가요. → Tôi đi gặp bạn.
+    - 놀러 와요. → Hãy đến chơi.
 
-    - 한국어를 배우러 가요.
-    - 친구를 만나러 가요.
+    Xem thêm: [-(으)러 가다](../grammar/eureo-gada.md)
+
 
 === "Mẫu câu"
 
@@ -138,3 +140,7 @@ vietnamese: "Giao thông"
     3. 집에서 학교까지 얼마나 걸려요?
     4. 지하철을 타야 해요.
     5. 한국어를 배우러 가요.
+
+    ## Ngữ pháp trọng tâm bổ sung / củng cố
+
+    - [-(으)러 가다](../grammar/eureo-gada.md)
