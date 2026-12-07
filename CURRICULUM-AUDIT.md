@@ -179,3 +179,10 @@ Bỏ đoạn hướng dẫn lặp lại và khung đối chiếu ở đầu tab 
 - Bài 13: CD2 Track 040–045, trang in 279–281; lời nghe trang 341–342. Câu hỏi tự biên soạn dựa trên thông tin trong phần lời nghe; chuyển tranh, nối và điền khuyết thành lựa chọn. Chưa nghe xác nhận trực tiếp từng file MP3. Từ khóa và tóm tắt không phải transcript nguyên văn.
 - Bài 14: CD2 Track 049–055, trang in 299–301; lời nghe trang 342–343. Câu hỏi tự biên soạn dựa trên thông tin trong phần lời nghe; chuyển tranh, nối và điền khuyết thành lựa chọn. Chưa nghe xác nhận trực tiếp từng file MP3. Từ khóa và tóm tắt không phải transcript nguyên văn.
 - Bài 15: CD2 Track 059–066, trang in 319–321; lời nghe trang 343–345. Câu hỏi tự biên soạn dựa trên thông tin trong phần lời nghe; chuyển tranh, nối và điền khuyết thành lựa chọn. Chưa nghe xác nhận trực tiếp từng file MP3. Từ khóa và tóm tắt không phải transcript nguyên văn.
+
+
+### Sửa thiếu câu hỏi — Bài 02, Track 015
+
+- Đối chiếu giáo trình trang in 59 (bài nghe), 332 (lời nghe), 347 (đáp án): đủ 6 mục. Bổ sung mục 1 (가방 — cặp sách) và 3 (창문 — cửa sổ), theo dạng nhận diện đồ vật trắc nghiệm hiện có thay cho dạng so sánh tranh đúng/sai của sách. Phương án nhiễu tự biên soạn.
+- Giữ nguyên bốn câu còn lại, cập nhật từ khóa và tóm tắt. Bài 02 tăng từ 27 lên 29 câu; tổng 104 track/392 câu. Các mốc số lượng ở các phase cũ là lịch sử.
+- Chưa nghe trực tiếp MP3 hoặc kiểm thử trình duyệt; chưa rà soát toàn bộ các track khác.
