@@ -256,12 +256,26 @@ vietnamese: "Trường học"
     <div class="korean-audio" data-start="15" data-end="15"><p>Track 015. Bấm Play để nghe.</p></div>
 
     <form class="kl-quiz" data-track="015">
+      <fieldset class="kl-question" data-answer="1">
+        <legend>Câu 1 nói về vật nào?</legend>
+        <label><input type="radio" name="l02-015-q1" value="0"> Đồng hồ</label>
+        <label><input type="radio" name="l02-015-q1" value="1"> Cặp sách</label>
+        <label><input type="radio" name="l02-015-q1" value="2"> Ghế</label>
+        <p class="kl-feedback" hidden>가방 nghĩa là cặp sách.</p>
+      </fieldset>
       <fieldset class="kl-question" data-answer="2">
         <legend>Câu 2 nói về vật nào?</legend>
         <label><input type="radio" name="l02-015-6" value="0"> Ghế</label>
         <label><input type="radio" name="l02-015-6" value="1"> Cửa ra vào</label>
         <label><input type="radio" name="l02-015-6" value="2"> Bảng</label>
         <p class="kl-feedback" hidden>칠판 nghĩa là bảng.</p>
+      </fieldset>
+      <fieldset class="kl-question" data-answer="2">
+        <legend>Câu 3 nói về vật nào?</legend>
+        <label><input type="radio" name="l02-015-q3" value="0"> Cửa ra vào</label>
+        <label><input type="radio" name="l02-015-q3" value="1"> Bảng</label>
+        <label><input type="radio" name="l02-015-q3" value="2"> Cửa sổ</label>
+        <p class="kl-feedback" hidden>창문 nghĩa là cửa sổ.</p>
       </fieldset>
       <fieldset class="kl-question" data-answer="0">
         <legend>Câu 4 nói về vật nào?</legend>
@@ -289,10 +303,10 @@ vietnamese: "Trường học"
     </form>
 
     ??? note "📝 Từ khóa tiếng Hàn (không phải transcript nguyên văn)"
-        칠판 · 컴퓨터 · 문 · 책
+        가방 · 칠판 · 창문 · 컴퓨터 · 문 · 책
 
     ??? note "🇻🇳 Tóm tắt nghĩa tiếng Việt"
-        Câu 2 nói về vật nào: Bảng. Câu 4 nói về vật nào: Máy tính. Câu 5 nói về vật nào: Cửa ra vào. Câu 6 nói về vật nào: Sách.
+        Câu 1 nói về vật nào: Cặp sách. Câu 2 nói về vật nào: Bảng. Câu 3 nói về vật nào: Cửa sổ. Câu 4 nói về vật nào: Máy tính. Câu 5 nói về vật nào: Cửa ra vào. Câu 6 nói về vật nào: Sách.
 
     ### 🎵 Track 016 — Nhận diện sau lời phủ định
 
