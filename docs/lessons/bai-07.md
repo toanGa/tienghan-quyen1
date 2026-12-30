@@ -262,6 +262,8 @@ description: "Hỏi giá, mua hàng, sử dụng số đếm và nói mong muố
 
     ## 🎧 Mua sắm — 듣기
 
+    <div class="korean-audio" data-start="66" data-end="72" data-playlist="1"><p>Nghe liên tục</p></div>
+
     ### 🎵 Track 066 — Số lượng và đơn vị đếm
 
     Nghe và chọn thông tin phù hợp.

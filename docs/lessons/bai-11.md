@@ -202,6 +202,8 @@ vietnamese: "Thời tiết"
 
     ## 🎧 Thời tiết — 듣기
 
+    <div class="korean-audio" data-start="104" data-end="109" data-playlist="1"><p>Nghe liên tục</p></div>
+
     ### 🎵 Track 104 — Nghe dự báo theo ngày
 
     Nghe và chọn thông tin phù hợp.

@@ -17,9 +17,14 @@
       const end = Number(root.dataset.end);
       if (!Number.isInteger(start) || !Number.isInteger(end) || start < 1 || end > 153 || start > end) return;
       root.dataset.ready = "1";
-      const title = el("p", "🎧 Audio • Track " + fmt(start) + "–" + fmt(end), {class: "ka-title"});
+      const playlist = root.dataset.playlist === "1";
+      const groups = root.dataset.groups ? JSON.parse(root.dataset.groups) : null;
+      const tracks = groups ? groups.flatMap(g => Array.from({length:g[1]-g[0]+1},(_,i)=>g[0]+i)) : Array.from({length:end-start+1},(_,i)=>start+i);
+      let queue = tracks;
+      const title = el("p", playlist ? "🎧 Luyện nghe liên tục" : "🎧 Audio • Track " + fmt(start) + "–" + fmt(end), {class: "ka-title"});
       const select = el("select", null, {"aria-label": "Chọn track"});
-      for (let n = start; n <= end; n++) select.append(el("option", "Track " + fmt(n), {value: fmt(n)}));
+      function fill() { select.replaceChildren(...queue.map(n => el("option", "Track " + fmt(n), {value: fmt(n)}))); }
+      fill();
       const speed = el("select", null, {"aria-label": "Tốc độ phát"});
       [0.75, 1, 1.25, 1.5].forEach(n => speed.append(el("option", n + "×", {value: n})));
       speed.value = "1";
@@ -33,6 +38,46 @@
       trackField.append(select);
       speedField.append(speed);
       controls.append(trackField, speedField, replay);
+
+      const repeat = el("select", null, {"aria-label":"Lặp lại"});
+      [["off","Không lặp"],["one","Track hiện tại"],["all","Toàn danh sách"]].forEach(([v,t])=>repeat.append(el("option",t,{value:v})));
+      const auto = el("input",null,{type:"checkbox"});
+      auto.checked = true;
+      if (playlist) {
+        const repeatField = el("label","Lặp lại");
+        repeatField.append(repeat);
+        const autoField = el("label","Tự động phát tiếp");
+        autoField.append(auto);
+        const prev = el("button","⏮ Trước",{type:"button",class:"ka-replay"});
+        const next = el("button","Tiếp ⏭",{type:"button",class:"ka-replay"});
+        prev.addEventListener("click",()=>step(-1,false));
+        next.addEventListener("click",()=>step(1,false));
+        controls.append(repeatField,autoField,prev,next);
+        if(groups) {
+          const scope = el("select",null,{"aria-label":"Chọn bài"});
+          scope.append(el("option","Toàn giáo trình",{value:"all"}));
+          groups.forEach((g,i)=>scope.append(el("option","Bài "+fmt(i+1).slice(1),{value:String(i)})));
+          const field = el("label","Phạm vi");
+          field.append(scope);
+          controls.prepend(field);
+          scope.addEventListener("change",()=>{
+            const g=groups[Number(scope.value)];
+            queue=g?tracks.filter(n=>n>=g[0]&&n<=g[1]):tracks;
+            fill(); load();
+          });
+        }
+      }
+
+      async function play() {
+        try { await audio.play(); }
+        catch { report("⚠️ Chưa phát được. Bấm Play để thử lại.", "error"); }
+      }
+      function step(delta, wrap) {
+        let i=queue.indexOf(Number(select.value))+delta;
+        if(wrap) i=(i+queue.length)%queue.length;
+        if(i<0||i>=queue.length) return false;
+        select.value=fmt(queue[i]); load(); play(); return true;
+      }
 
       function report(message, state = "") {
         status.textContent = message;
@@ -63,7 +108,11 @@
       audio.addEventListener("pause", () => {
         if (!audio.ended && !audio.error) report("⏸️ Tạm dừng · Track " + select.value);
       });
-      audio.addEventListener("ended", () => report("✅ Đã nghe xong Track " + select.value));
+      audio.addEventListener("ended", () => {
+        if (playlist && repeat.value === "one") { audio.currentTime=0; play(); return; }
+        if (playlist && auto.checked && step(1,repeat.value==="all")) return;
+        report("✅ Đã nghe xong Track " + select.value);
+      });
       audio.addEventListener("error", () => report("⚠️ Không tải được Track " + select.value + ". Kiểm tra mạng rồi thử nghe lại.", "error"));
 
       players.add(audio);

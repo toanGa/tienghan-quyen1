@@ -180,6 +180,8 @@ vietnamese: "Sinh nhật"
 
     ## 🎧 Sinh nhật — 듣기
 
+    <div class="korean-audio" data-start="124" data-end="129" data-playlist="1"><p>Nghe liên tục</p></div>
+
     ### 🎵 Track 124 — Chọn quà theo người nhận
 
     Nghe và chọn thông tin phù hợp.

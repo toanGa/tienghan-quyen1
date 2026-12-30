@@ -179,6 +179,8 @@ vietnamese: "Điện thoại"
 
     ## 🎧 Điện thoại — 듣기
 
+    <div class="korean-audio" data-start="113" data-end="120" data-playlist="1"><p>Nghe liên tục</p></div>
+
     ### 🎵 Track 113 — Nghe dự định theo thời điểm
 
     Nghe và chọn thông tin phù hợp.

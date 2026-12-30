@@ -221,6 +221,8 @@ description: "Nói về lịch trình hằng ngày, giờ giấc và các hoạt
 
     ## 🎧 Công việc trong ngày — 듣기
 
+    <div class="korean-audio" data-start="45" data-end="52" data-playlist="1"><p>Nghe liên tục</p></div>
+
     ### 🎵 Track 045 — Buổi sáng và buổi tối
 
     Nghe và chọn thông tin phù hợp với từng câu hỏi.

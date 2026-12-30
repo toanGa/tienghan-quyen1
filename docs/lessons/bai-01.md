@@ -255,6 +255,8 @@ description: "Giới thiệu bản thân, quốc tịch, nghề nghiệp và l�
 
     ## 🎧 Giới thiệu — 듣기
 
+    <div class="korean-audio" data-start="5" data-end="10" data-playlist="1"><p>Nghe liên tục</p></div>
+
     ### 🎵 Track 005 — Nhận diện nghề nghiệp
 
     *Làm quen · tr. 39*

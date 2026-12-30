@@ -213,6 +213,8 @@ vietnamese: "Gia đình"
 
     ## 🎧 Gia đình — 듣기
 
+    <div class="korean-audio" data-start="94" data-end="100" data-playlist="1"><p>Nghe liên tục</p></div>
+
     ### 🎵 Track 094 — Nghề nghiệp của các thành viên
 
     Nghe và chọn thông tin phù hợp.
