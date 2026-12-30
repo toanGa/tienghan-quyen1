@@ -264,6 +264,8 @@ description: "Gọi món, nói về đồ ăn, khẩu vị và dùng cấu trúc
 
     ## 🎧 Thức ăn — 듣기
 
+    <div class="korean-audio" data-start="76" data-end="81" data-playlist="1"><p>Nghe liên tục</p></div>
+
     ### 🎵 Track 076 — Nhận diện vị
 
     Nghe và chọn thông tin phù hợp.

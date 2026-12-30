@@ -68,3 +68,5 @@
   .md-typeset .korean-audio { padding: .65rem; }
   .md-typeset .korean-audio .ka-replay { flex: 1 1 100%; }
 }
+
+.md-typeset .korean-audio[data-playlist] input[type="checkbox"] { width: 1rem; height: 1rem; accent-color: var(--md-primary-fg-color); }

@@ -254,6 +254,8 @@ description: "Mô tả ngôi nhà, các phòng, đồ vật trong nhà và vị 
 
     ## 🎧 Nhà cửa — 듣기
 
+    <div class="korean-audio" data-start="85" data-end="90" data-playlist="1"><p>Nghe liên tục</p></div>
+
     ### 🎵 Track 085 — Địa điểm và hướng đến
 
     Nghe và chọn thông tin phù hợp.

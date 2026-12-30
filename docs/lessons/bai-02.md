@@ -197,6 +197,8 @@ vietnamese: "Trường học"
 
     ## 🎧 Trường học — 듣기
 
+    <div class="korean-audio" data-start="14" data-end="20" data-playlist="1"><p>Nghe liên tục</p></div>
+
     ### 🎵 Track 014 — Nhận diện đồ vật
 
     Nghe và chọn thông tin phù hợp với từng câu hỏi.

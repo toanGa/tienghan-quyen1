@@ -262,6 +262,8 @@ description: "Nói về hoạt động cuối tuần, kể việc đã làm và 
 
     ## 🎧 Cuối tuần — 듣기
 
+    <div class="korean-audio" data-start="56" data-end="62" data-playlist="1"><p>Nghe liên tục</p></div>
+
     ### 🎵 Track 056 — Sở thích trái cây
 
     Nghe và chọn thông tin phù hợp.

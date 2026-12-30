@@ -14,6 +14,8 @@ Bộ audio tham chiếu: giáo trình Tiếng Hàn Tổng Hợp Sơ cấp 1. Có
 
 ## 🎧 Nghe theo track { #nghe-theo-track }
 
+<div class="korean-audio" data-start="5" data-end="150" data-playlist="1" data-groups='[[5,10],[14,20],[24,30],[34,41],[45,52],[56,62],[66,72],[76,81],[85,90],[94,100],[104,109],[113,120],[124,129],[133,139],[143,150]]'><p>Nghe liên tục</p></div>
+
 <div class="korean-audio" data-start="1" data-end="153"><p>Track 001–153. Chọn track và bấm Play.</p></div>
 
 !!! tip "🎯 Luyện nghe có câu hỏi"

@@ -204,6 +204,8 @@ vietnamese: "Giao thông"
 
     ## 🎧 Giao thông — 듣기
 
+    <div class="korean-audio" data-start="143" data-end="150" data-playlist="1"><p>Nghe liên tục</p></div>
+
     ### 🎵 Track 143 — Nhận diện phương tiện
 
     Nghe và chọn thông tin phù hợp.

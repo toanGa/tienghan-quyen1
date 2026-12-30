@@ -206,6 +206,8 @@ vietnamese: "Sinh hoạt hằng ngày"
 
     ## 🎧 Sinh hoạt hằng ngày — 듣기
 
+    <div class="korean-audio" data-start="24" data-end="30" data-playlist="1"><p>Nghe liên tục</p></div>
+
     ### 🎵 Track 024 — Nghe hành động
 
     Nghe và chọn thông tin phù hợp với từng câu hỏi.

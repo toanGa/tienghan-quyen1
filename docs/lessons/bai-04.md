@@ -192,6 +192,8 @@ vietnamese: "Ngày và thứ"
 
     ## 🎧 Ngày và thứ — 듣기
 
+    <div class="korean-audio" data-start="34" data-end="41" data-playlist="1"><p>Nghe liên tục</p></div>
+
     ### 🎵 Track 034 — Ghép ngày với hoạt động
 
     Nghe và chọn thông tin phù hợp với từng câu hỏi.

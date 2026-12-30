@@ -227,6 +227,8 @@ vietnamese: "Sở thích"
 
     ## 🎧 Sở thích — 듣기
 
+    <div class="korean-audio" data-start="133" data-end="139" data-playlist="1"><p>Nghe liên tục</p></div>
+
     ### 🎵 Track 133 — Nhận diện sở thích
 
     Nghe và chọn thông tin phù hợp.
