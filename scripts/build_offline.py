@@ -27,10 +27,10 @@ for p in root.rglob("*.html"):
     p.write_text(s,encoding="utf-8")
 files=[]
 for p in sorted(root.rglob("*")):
-    if not p.is_file() or p.name in ("CNAME",".nojekyll","offline-manifest.json","sw.js"): continue
+    if not p.is_file() or p.name in ("CNAME",".nojekyll","offline-manifest.json","404.html"): continue
     if p.suffix.lower() not in (".html",".js",".css",".json",".mp3",".png",".svg",".webp",".jpg",".jpeg",".woff",".woff2",".ico",".webmanifest",".map",".xml",".gz"): continue
     b=p.read_bytes()
     files.append({"path":p.relative_to(root).as_posix(),"size":len(b),"sha":hashlib.sha256(b).hexdigest()})
 assert sum(f["path"].endswith(".mp3") for f in files)==153
 version=hashlib.sha256(json.dumps(files,sort_keys=True).encode()).hexdigest()[:20]
-(root/"offline-manifest.json").write_text(json.dumps({"version":version,"files":files}),encoding="utf-8")
+(root/"offline-manifest.json").write_text(json.dumps({"version":version,"files":[{"path":f["path"],"size":f["size"]} for f in files if f["path"]!="sw.js"]}),encoding="utf-8")

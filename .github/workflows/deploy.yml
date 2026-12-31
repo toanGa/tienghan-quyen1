@@ -34,4 +34,9 @@ jobs:
           node --check site/javascripts/offline.js
 
       - name: Deploy to GitHub Pages
-        run: mkdocs gh-deploy --force --dirty --verbose
+        run: |
+          test -f site/CNAME
+          test -f site/offline-manifest.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          ghp-import -n -f -p -b gh-pages site
