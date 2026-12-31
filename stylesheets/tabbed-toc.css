@@ -1,0 +1,5 @@
+/* Filter both desktop and mobile Material table-of-contents lists.
+   Keep normal heading anchors and non-tabbed pages unchanged. */
+.md-nav--secondary [data-md-component="toc"] [data-kl-toc-hidden] {
+  display: none !important;
+}

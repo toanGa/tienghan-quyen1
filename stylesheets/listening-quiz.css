@@ -1,0 +1,23 @@
+.md-typeset .kl-quiz { margin: 1rem 0; }
+.md-typeset .kl-question {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: .5rem;
+  margin: 1rem 0;
+  padding: .65rem .85rem;
+  min-width: 0;
+}
+.md-typeset .kl-question legend { font-weight: 600; padding: 0 .3rem; max-width: 100%; }
+.md-typeset .kl-question label {
+  display: flex; gap: .5rem; align-items: center;
+  padding: .45rem .25rem; cursor: pointer;
+}
+.md-typeset .kl-question input[type="radio"] { appearance: auto; flex: 0 0 auto; accent-color: var(--md-primary-fg-color); }
+.md-typeset .kl-question input:focus-visible { outline: 2px solid var(--md-accent-fg-color); }
+.md-typeset .kl-question[data-result="correct"] { border-color: #2e9b62; }
+.md-typeset .kl-question[data-result="incorrect"] { border-color: #d45b45; }
+.md-typeset .kl-feedback { font-size: .75rem; margin: .4rem 0 0; }
+.md-typeset .kl-feedback[hidden] { display: none !important; }
+.md-typeset [data-result="correct"] .kl-feedback::before { content: "✅ Đúng — "; font-weight: 600; }
+.md-typeset [data-result="incorrect"] .kl-feedback::before { content: "❌ Chưa đúng — "; font-weight: 600; }
+.md-typeset .kl-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+.md-typeset .kl-score { font-weight: 600; }

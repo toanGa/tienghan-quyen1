@@ -1,0 +1,6 @@
+.offline-gear{font-size:1.2rem;cursor:pointer;line-height:1}
+.offline-settings{color:var(--md-default-fg-color);background:var(--md-default-bg-color);border:1px solid var(--md-default-fg-color--lightest);border-radius:12px;padding:1.2rem;width:min(92vw,440px);max-height:85vh;overflow:auto;font-size:.8rem}
+.offline-settings::backdrop{background:#0008}
+.offline-settings button{display:block;width:100%;margin:.65rem 0;padding:.65rem;border:1px solid var(--md-default-fg-color--light);border-radius:6px;cursor:pointer}
+.offline-settings button:disabled{opacity:.45;cursor:default}
+.offline-settings progress{width:100%;accent-color:var(--md-primary-fg-color)}
