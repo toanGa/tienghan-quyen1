@@ -36,12 +36,15 @@ async function init(){
   if(busy||!manifest)return;busy=true;download.disabled=clear.disabled=true;
   const m=manifest;
   try{
+   if(stored()&&stored()!==m.version)throw Error("Clear Cache rồi tải lại.");
    const c=await caches.open(cacheName);let done=0,bytes=0;
    for(const f of m.files){
     const k=url(f.path);let r=await c.match(k);
-    // Verify existing data before resuming a partial download.
-    async function valid(res){if(!res||res.status!==200)return false;const b=await res.clone().arrayBuffer();if(b.byteLength!==f.size)return false;const hash=Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",b)),x=>x.toString(16).padStart(2,"0")).join("");return hash===f.sha;}
-    if(!await valid(r)){r=await fetch(k+"?offline_version="+m.version,{cache:"no-store"});if(!await valid(r))throw Error("Dữ liệu không khớp: "+f.path);await c.put(k,r);}
+    if(!r||r.status!==200){
+     r=await fetch(k+"?offline_version="+m.version,{cache:"no-store"});
+     if(r.status!==200)throw Error("Không tải được: "+f.path+" (HTTP "+r.status+")");
+     await c.put(k,r);
+    }
     done++;bytes+=f.size;progress.max=m.files.length;progress.value=done;status.textContent="Đang tải "+done+"/"+m.files.length+" · "+mib(bytes);
    }
    localStorage.setItem(metaKey,m.version);
