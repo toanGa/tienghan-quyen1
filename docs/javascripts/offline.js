@@ -31,7 +31,7 @@ async function init(){
   await new Promise((resolve,reject)=>{const ch=new MessageChannel(),timer=setTimeout(()=>reject(Error("Timeout")),30000);ch.port1.onmessage=()=>{clearTimeout(timer);resolve();};worker.postMessage("clear",[ch.port2]);});
   localStorage.removeItem(metaKey);
  }
- clear.onclick=async()=>{if(busy||!confirm("Xóa dữ liệu offline và cache của ứng dụng?"))return;busy=true;download.disabled=clear.disabled=true;try{await clearCache();status.textContent="Đã xóa cache.";}catch{status.textContent="Không xóa được cache.";}finally{busy=false;await refresh();}};
+ clear.onclick=async()=>{if(busy)return;if(!navigator.onLine){status.textContent="Vui lòng kết nối Internet trước khi xóa cache.";return;}if(!confirm("Xóa dữ liệu offline và cache của ứng dụng?"))return;busy=true;download.disabled=clear.disabled=true;try{await clearCache();window.location.reload();}catch{status.textContent="Không xóa được cache.";busy=false;download.disabled=clear.disabled=false;}};
  download.onclick=async()=>{
   if(busy||!manifest)return;busy=true;download.disabled=clear.disabled=true;
   const m=manifest;
