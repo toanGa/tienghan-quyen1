@@ -32,5 +32,19 @@ self.addEventListener("fetch",e=>{
   const task=(async()=>{const c=await caches.open(CACHE),hit=await c.match(k);if(hit)return {response:r.headers.has("Range")?await ranged(hit,r.headers.get("Range")):hit,save:Promise.resolve()};const response=await fetch(r);return {response,save:response.status===200||response.status===206?audioFull(k).catch(()=>{}):Promise.resolve()};})();
   e.respondWith(task.then(x=>x.response));e.waitUntil(task.then(x=>x.save).catch(()=>{}));return;
  }
- e.respondWith((async()=>{const c=await caches.open(CACHE),g=generation;try{const response=await fetch(r);if(response.status===200&&g===generation)await c.put(k,response.clone()).catch(()=>{});return response;}catch(err){const hit=await c.match(k)|| (r.mode==="navigate"?await c.match(k+"/index.html"):null);if(hit)return hit;return new Response("Chưa có dữ liệu offline. Vui lòng kết nối Internet.",{status:503,headers:{"Content-Type":"text/plain; charset=utf-8"}});}})());
+ e.respondWith((async()=>{
+  const c=await caches.open(CACHE),g=generation;
+  const hit=await c.match(k);
+  if(hit)return hit;
+  if(r.mode==="navigate"&&!u.pathname.endsWith("/")&&await c.match(k+"/index.html")){
+   const target=new URL(r.url);target.pathname+="/";return Response.redirect(target.href,302);
+  }
+  try{
+   const response=await fetch(r,{cache:"no-cache"});
+   if(response.status===200&&g===generation)await c.put(key(response.url||r.url),response.clone()).catch(()=>{});
+   return response;
+  }catch{
+   return new Response("Chưa có dữ liệu offline. Vui lòng kết nối Internet.",{status:503,headers:{"Content-Type":"text/plain; charset=utf-8"}});
+  }
+ })());
 });
