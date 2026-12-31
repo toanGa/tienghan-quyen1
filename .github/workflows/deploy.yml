@@ -34,4 +34,4 @@ jobs:
           node --check site/javascripts/offline.js
 
       - name: Deploy to GitHub Pages
-        run: mkdocs gh-deploy --force --no-build --verbose
+        run: mkdocs gh-deploy --force --dirty --verbose
