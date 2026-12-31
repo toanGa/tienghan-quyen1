@@ -26,5 +26,12 @@ jobs:
           python -m pip install --upgrade pip
           pip install "mkdocs-material<10"
 
+      - name: Build and prepare offline manifest
+        run: |
+          mkdocs build --clean
+          python scripts/build_offline.py
+          node --check site/sw.js
+          node --check site/javascripts/offline.js
+
       - name: Deploy to GitHub Pages
-        run: mkdocs gh-deploy --force --clean --verbose
+        run: mkdocs gh-deploy --force --no-build --verbose

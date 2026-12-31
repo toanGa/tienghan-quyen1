@@ -12,6 +12,7 @@ exclude_docs: |
 theme:
   name: material
   language: vi
+  font: false
   icon:
     logo: material/school
   features:
@@ -59,12 +60,14 @@ extra:
   generator: false
 
 extra_css:
+  - stylesheets/offline.css
   - stylesheets/korean-audio.css
   - stylesheets/listening-quiz.css
   - stylesheets/readable-tables.css
   - stylesheets/tabbed-toc.css
 
 extra_javascript:
+  - javascripts/offline.js
   - javascripts/korean-audio.js
   - javascripts/listening-quiz.js
   - javascripts/tabbed-toc.js
