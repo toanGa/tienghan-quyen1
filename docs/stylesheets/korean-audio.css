@@ -70,3 +70,48 @@
 }
 
 .md-typeset .korean-audio[data-playlist] input[type="checkbox"] { width: 1rem; height: 1rem; accent-color: var(--md-primary-fg-color); }
+
+/* Playlist layout: settings, native audio, navigation, footer. */
+.md-typeset .korean-audio[data-playlist="1"] .ka-controls,
+.md-typeset .korean-audio[data-playlist="1"] .ka-actions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .5rem;
+}
+.md-typeset .korean-audio[data-playlist="1"] .ka-controls label { min-width: 0; }
+.md-typeset .korean-audio[data-playlist="1"] .ka-scope { grid-column: 1 / -1; }
+.md-typeset .korean-audio[data-playlist="1"] .ka-actions { margin-top: .65rem; }
+.md-typeset .korean-audio[data-playlist="1"] .ka-actions button { min-width: 0; padding: .35rem .2rem; }
+.md-typeset .korean-audio[data-playlist="1"] .ka-actions button:disabled {
+  opacity: .45;
+  cursor: default;
+  color: var(--md-default-fg-color);
+  border-color: var(--md-default-fg-color--light);
+}
+.md-typeset .korean-audio[data-playlist="1"] .ka-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-top: .65rem;
+}
+.md-typeset .korean-audio[data-playlist="1"] .ka-auto {
+  display: flex;
+  flex: 0 1 auto;
+  flex-direction: row;
+  align-items: center;
+  min-height: 44px;
+  cursor: pointer;
+}
+.md-typeset .korean-audio[data-playlist="1"] .ka-progress {
+  font-size: .7rem;
+  color: var(--md-default-fg-color--light);
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 480px) {
+  .md-typeset .korean-audio[data-playlist="1"] .ka-controls select {
+    font-size: .65rem;
+    padding-inline: .25rem;
+  }
+}
